@@ -1,0 +1,3238 @@
+{
+ "title": "Spanish · On the farm",
+ "language": "es-MX",
+ "subdecks": [
+  {
+   "slug": "vocabulary",
+   "name": "Vocabulary",
+   "cards": [
+    {
+     "id": "demo-vocabulary-001",
+     "front": "sembrar",
+     "gloss": "to sow, to plant (seeds)",
+     "note": "Stem-changing e→ie: siembro, siembras. <b>Sembrar</b> = scatter seed; <b>plantar</b> = put a plant in the ground.",
+     "example": "Tomás me enseñó a sembrar nabos el primer día.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-002",
+     "front": "la semilla",
+     "gloss": "the seed",
+     "note": "<b>La semilla</b> is the seed you plant. <b>La pepita</b> is the one you spit out — and in Mexico, a pumpkin-seed snack.",
+     "example": "Compré semillas de jitomate antes de que cerrara Leo.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-003",
+     "front": "cosechar",
+     "gloss": "to harvest",
+     "note": "Regular -ar. The crop is the direct object: cosechar jitomates.",
+     "example": "En otoño cosechamos las calabazas del campo grande.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-004",
+     "front": "la cosecha",
+     "gloss": "the harvest; the crop",
+     "note": "Noun to the verb <b>cosechar</b>. Also figurative: 'una buena cosecha de recuerdos'.",
+     "example": "La primera cosecha fue pequeña, pero era mía.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-005",
+     "front": "regar",
+     "gloss": "to water (plants)",
+     "note": "Stem-changing e→ie: riego, riegas. Also 'to irrigate'.",
+     "example": "Hay que regar el campo todas las mañanas.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-006",
+     "front": "la regadera",
+     "gloss": "the watering can",
+     "note": "In Mexico <b>regadera</b> also means <i>shower</i> — context decides.",
+     "example": "Llené la regadera en el arroyo detrás del establo.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-007",
+     "front": "arar",
+     "gloss": "to plow",
+     "note": "Regular. The tool is <b>el arado</b>.",
+     "example": "Aré la tierra antes de sembrar el maíz.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-008",
+     "front": "la azada",
+     "gloss": "the hoe",
+     "note": "Also <b>el azadón</b> (bigger, MX common).",
+     "example": "Rompí la azada golpeando una piedra enterrada.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-009",
+     "front": "el campo",
+     "gloss": "the field; the countryside",
+     "note": "Both 'a field' and 'the countryside' as opposed to the city.",
+     "example": "El campo detrás del establo estaba lleno de maleza.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-010",
+     "front": "la tierra",
+     "gloss": "the soil; the land",
+     "note": "Lowercase = soil/land. Capitalized <b>la Tierra</b> = the planet.",
+     "example": "Esta tierra da buenos jitomates, me dijo Vera.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-011",
+     "front": "el establo",
+     "gloss": "the barn; the stable",
+     "note": "For cattle and horses. <b>La cuadra</b> is specifically for horses.",
+     "example": "Las vacas duermen en el establo cuando hiela.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-012",
+     "front": "el gallinero",
+     "gloss": "the henhouse; the coop",
+     "note": "From <b>gallina</b>. Figurative: a noisy, chaotic place.",
+     "example": "Recogí los huevos del gallinero al amanecer.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-013",
+     "front": "madurar",
+     "gloss": "to ripen; to mature",
+     "note": "Works for fruit and for people — 'ese niño maduró mucho'.",
+     "example": "Los jitomates tardan casi tres semanas en madurar.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-014",
+     "front": "el abono",
+     "gloss": "the fertilizer",
+     "note": "Verb: <b>abonar</b>. Also means a season ticket / a payment — different word, same spelling.",
+     "example": "Le eché abono al campo de arriba antes de sembrar las fresas.",
+     "tags": [
+      "granja",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-015",
+     "front": "la vaca",
+     "gloss": "the cow",
+     "note": "<b>El toro</b> = bull, <b>el ternero</b> = calf.",
+     "example": "Mi primera vaca la compré con lo que me dejó mi padre.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-016",
+     "front": "ordeñar",
+     "gloss": "to milk",
+     "note": "Regular -ar. Takes the animal as object: ordeñar a la vaca.",
+     "example": "Ordeño a la vaca antes de desayunar.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-017",
+     "front": "la oveja",
+     "gloss": "the sheep",
+     "note": "<b>Oveja</b> is the default word and the female; <b>el carnero</b> = ram, <b>el cordero</b> = lamb. In Mexico <b>el borrego</b> is also very common.",
+     "example": "Compré dos ovejas en cuanto tuve corral.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-018",
+     "front": "esquilar",
+     "gloss": "to shear",
+     "note": "Only for shearing animals — not for cutting hair (that's <b>cortar</b>).",
+     "example": "Esquilamos a las ovejas al final de la primavera.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-019",
+     "front": "la cabra",
+     "gloss": "the goat",
+     "note": "<b>El chivo</b> / <b>el macho cabrío</b> = male goat. <b>Cabrón</b> comes from the same root and also means male goat, but it's mostly a strong insult.",
+     "example": "La cabra se comió las flores de Rosa.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-020",
+     "front": "la gallina",
+     "gloss": "the hen",
+     "note": "<b>El gallo</b> = rooster, <b>el pollo</b> = chicken as meat, <b>el pollito</b> = chick.",
+     "example": "Las gallinas ponen mejor en verano.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-021",
+     "front": "el pato",
+     "gloss": "the duck",
+     "note": "<b>La pata</b> = female duck (and also 'leg' — context decides).",
+     "example": "Solté los patos en el estanque del valle.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-022",
+     "front": "el caballo",
+     "gloss": "the horse",
+     "note": "<b>La yegua</b> = mare, <b>el potro</b> = colt.",
+     "example": "Tomás me regaló un caballo por mi cumpleaños.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-023",
+     "front": "el perro",
+     "gloss": "the dog",
+     "note": "<b>La perra</b> = female dog, but it's also an insult — many say <b>la perrita</b>.",
+     "example": "El perro me siguió por todo el valle.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-024",
+     "front": "el gato",
+     "gloss": "the cat",
+     "note": "Also 'car jack' and, in Mexico, an old word for a servant.",
+     "example": "Un gato callejero se metió en el establo.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-025",
+     "front": "el forraje",
+     "gloss": "the fodder; animal feed",
+     "note": "The word to use in Mexico, alongside <b>el alimento</b>. Spain says <b>el pienso</b>, which is also 'I think'.",
+     "example": "Se acabó el forraje de las vacas.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-026",
+     "front": "el cencerro",
+     "gloss": "the cowbell",
+     "note": "Idiom: <b>estar como un cencerro</b> = to be nuts (Spain).",
+     "example": "Oigo el cencerro desde la cocina y sé que volvieron.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-027",
+     "front": "el ganado",
+     "gloss": "the livestock; cattle",
+     "note": "Collective and normally singular: 'el ganado está'. The plural <b>los ganados</b> is rare.",
+     "example": "Tomás cuida el ganado cuando salgo del valle.",
+     "tags": [
+      "animales",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-028",
+     "front": "la leche",
+     "gloss": "the milk",
+     "note": "In Mexico <b>tener leche</b> = to be lucky. <b>A toda leche</b> (very fast) is Spain, not Mexico.",
+     "example": "Vendo la leche cada mañana en el mercado.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-029",
+     "front": "el queso",
+     "gloss": "the cheese",
+     "note": "<b>Queso fresco</b>, <b>queso añejo</b> — aging vocabulary you'll reuse.",
+     "example": "Con la leche de la cabra hice mi primer queso.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-030",
+     "front": "la lana",
+     "gloss": "the wool",
+     "note": "Also very common Mexican slang for <b>money</b> — 'no traigo lana'.",
+     "example": "La lana de esa oveja se vende bien en invierno.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-031",
+     "front": "el huevo",
+     "gloss": "the egg",
+     "note": "Plural <b>los huevos</b> is also crude slang for testicles — normal in a kitchen, risky elsewhere.",
+     "example": "Junté seis huevos y le llevé tres a Rocío.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-032",
+     "front": "la mantequilla",
+     "gloss": "the butter",
+     "note": "Mexico: <b>mantequilla</b>. <b>Manteca</b> is lard (or butter in Argentina).",
+     "example": "Batí la crema hasta que se hizo mantequilla.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-033",
+     "front": "la crema",
+     "gloss": "the cream",
+     "note": "Mexico says <b>crema</b>; Spain says <b>nata</b> for the dairy sense.",
+     "example": "Le puse crema a las fresas del verano.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-034",
+     "front": "batir",
+     "gloss": "to whip; to beat (eggs, cream)",
+     "note": "Also 'to beat' an opponent or a record.",
+     "example": "Hay que batir la crema hasta que espese.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-035",
+     "front": "el corral",
+     "gloss": "the pen; the yard",
+     "note": "The fenced area animals live in. Also <b>el corral de gallinas</b>.",
+     "example": "Amplié el corral cuando llegaron las cabras.",
+     "tags": [
+      "productos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-036",
+     "front": "el tomate",
+     "gloss": "the tomato",
+     "note": "From Nahuatl <i>tomatl</i>. In much of Mexico the red one is <b>jitomate</b> and <b>tomate</b> can mean the green tomatillo. Northern Mexico often says <b>tomate</b> for the red one.",
+     "example": "Sembré jitomates en el campo de arriba.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-037",
+     "front": "el nabo",
+     "gloss": "the turnip",
+     "note": "A cheap, fast-growing root crop.",
+     "example": "Los nabos crecen rápido, pero se venden baratos.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-038",
+     "front": "la sandía",
+     "gloss": "the watermelon",
+     "note": "Feminine. <b>El melón</b> is masculine — easy pair to mix up.",
+     "example": "La sandía de verano fue lo mejor que coseché.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-039",
+     "front": "la fresa",
+     "gloss": "the strawberry",
+     "note": "In Mexico <b>fresa</b> is also slang for a preppy, posh person.",
+     "example": "Una helada me mató todas las fresas.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-040",
+     "front": "el maíz",
+     "gloss": "the corn",
+     "note": "From Taíno. Note the accent: ma-ÍZ, two syllables.",
+     "example": "El maíz creció más alto que yo ese año.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-041",
+     "front": "la zanahoria",
+     "gloss": "the carrot",
+     "note": "Spelled with z-, then -h- in the middle. Commonly misspelled.",
+     "example": "Le di una zanahoria al caballo cada mañana.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-042",
+     "front": "la cebolla",
+     "gloss": "the onion",
+     "note": "Double l. <b>El cebollín</b> = spring onion.",
+     "example": "Corté cebolla hasta que me lloraron los ojos.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-043",
+     "front": "el pepino",
+     "gloss": "the cucumber",
+     "note": "Idiom: <b>me importa un pepino</b> = I couldn't care less.",
+     "example": "Los pepinos se dan bien junto al arroyo.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-044",
+     "front": "la calabaza",
+     "gloss": "the pumpkin; squash",
+     "note": "Idiom, mainly in Spain: <b>dar calabazas a alguien</b> = to turn someone down.",
+     "example": "Coseché calabazas hasta que llegó la nieve.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-045",
+     "front": "la papa",
+     "gloss": "the potato",
+     "note": "Mexico and most of Latin America: <b>papa</b>. Spain: <b>patata</b>. Masculine <b>el papa</b> = the Pope.",
+     "example": "Guardé las papas en el sótano para el invierno.",
+     "tags": [
+      "cultivos",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-046",
+     "front": "la primavera",
+     "gloss": "spring",
+     "note": "Seasons are lowercase in Spanish and usually take <b>en</b>: en primavera.",
+     "example": "En primavera el valle huele a tierra mojada.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-047",
+     "front": "el verano",
+     "gloss": "summer",
+     "note": "<b>En pleno verano</b> = in the height of summer.",
+     "example": "El verano en el valle es corto y muy verde.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-048",
+     "front": "el otoño",
+     "gloss": "autumn, fall",
+     "note": "Note the ñ. <b>Otoñal</b> = autumnal.",
+     "example": "El otoño es cuando más trabajo hay en el campo.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-049",
+     "front": "el invierno",
+     "gloss": "winter",
+     "note": "<b>En pleno invierno</b> = in the dead of winter.",
+     "example": "El primer invierno casi me hace vender la granja.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-050",
+     "front": "la lluvia",
+     "gloss": "the rain",
+     "note": "Noun to <b>llover</b>. <b>Lluvioso</b> = rainy.",
+     "example": "La lluvia me ahorró una mañana de riego.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-051",
+     "front": "llover",
+     "gloss": "to rain",
+     "note": "Impersonal — only third person singular: <b>llueve</b>, <b>llovió</b>, <b>llovía</b>. Never 'yo lluevo'.",
+     "example": "Llovió toda la semana y no salí de la casa.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-052",
+     "front": "nevar",
+     "gloss": "to snow",
+     "note": "Impersonal like llover, and stem-changing: <b>nieva</b>, <b>nevó</b>.",
+     "example": "Cuando nieva, el valle se queda en silencio.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-053",
+     "front": "la tormenta",
+     "gloss": "the storm",
+     "note": "<b>Tormenta</b> = storm; <b>tempestad</b> is heavier and more literary.",
+     "example": "Una tormenta tiró la cerca del corral.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-054",
+     "front": "el amanecer",
+     "gloss": "dawn; sunrise",
+     "note": "Also a verb: <b>amanecer</b> = to wake up / to be somewhere at daybreak.",
+     "example": "Salgo al establo antes del amanecer.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-055",
+     "front": "el atardecer",
+     "gloss": "dusk; late afternoon",
+     "note": "The stretch before sunset. <b>El anochecer</b> is later still.",
+     "example": "Gabriel toca la guitarra al atardecer.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-056",
+     "front": "la helada",
+     "gloss": "the frost",
+     "note": "From <b>helar</b> (to freeze), which is impersonal: <b>hiela</b>.",
+     "example": "Una helada temprana me arruinó la cosecha.",
+     "tags": [
+      "clima",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-057",
+     "front": "casarse (con)",
+     "gloss": "to get married (to)",
+     "note": "Always <b>casarse CON</b> someone — never 'casarse a'. <b>Casar</b> alone is what the officiant does.",
+     "example": "Me casé con Clara al final del segundo invierno.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-058",
+     "front": "la boda",
+     "gloss": "the wedding",
+     "note": "The ceremony. <b>El matrimonio</b> = the marriage as an institution or a married couple.",
+     "example": "La boda fue pequeña, solo el valle entero.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-059",
+     "front": "la esposa",
+     "gloss": "the wife",
+     "note": "<b>Esposo/esposa</b> is the neutral pair; <b>marido</b> and <b>mujer</b> are common but <b>mujer</b> is ambiguous.",
+     "example": "Mi esposa se levantaba antes que yo.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-060",
+     "front": "el hijo",
+     "gloss": "the son",
+     "note": "<b>Los hijos</b> covers 'children' of mixed or unknown gender.",
+     "example": "Mi hijo nació en el invierno del tercer año.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-061",
+     "front": "criar",
+     "gloss": "to raise (a child or animals)",
+     "note": "<b>Criar</b> = to bring up. <b>Crecer</b> = to grow, which is what the child does.",
+     "example": "Criar a un hijo en el valle no fue fácil.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-062",
+     "front": "crecer",
+     "gloss": "to grow (get bigger)",
+     "note": "Intransitive — people, plants, towns grow. To grow crops deliberately is <b>cultivar</b>.",
+     "example": "Mi hijo creció más rápido que los árboles que planté.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-063",
+     "front": "envejecer",
+     "gloss": "to grow old; to age",
+     "note": "-zc- in the yo form: <b>envejezco</b>.",
+     "example": "Tomás envejeció mucho entre un capítulo y otro.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-064",
+     "front": "la infancia",
+     "gloss": "childhood",
+     "note": "<b>La niñez</b> is a close synonym. <b>Infantil</b> = childish / for children.",
+     "example": "De su infancia recuerdo sobre todo el ruido.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-065",
+     "front": "el recuerdo",
+     "gloss": "the memory (a particular one)",
+     "note": "<b>El recuerdo</b> = a memory you have. <b>La memoria</b> = the faculty of remembering.",
+     "example": "Guardo el recuerdo de esa primera cosecha.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-066",
+     "front": "heredar",
+     "gloss": "to inherit",
+     "note": "Also 'to pass down': 'le heredé la granja' works in Mexico.",
+     "example": "Heredé la granja de un padre al que casi no conocí.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-067",
+     "front": "la herencia",
+     "gloss": "the inheritance; the legacy",
+     "note": "Both the money and the non-material legacy.",
+     "example": "La herencia no era dinero, era tierra y trabajo.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-068",
+     "front": "el nieto",
+     "gloss": "the grandson",
+     "note": "<b>Los nietos</b> = grandchildren. <b>El bisnieto</b> = great-grandson.",
+     "example": "Nunca imaginé que vería a mi nieto en este valle.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-069",
+     "front": "el abuelo",
+     "gloss": "the grandfather",
+     "note": "<b>Los abuelos</b> = grandparents.",
+     "example": "Germán es el abuelo que todos quisieran tener.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-070",
+     "front": "parecerse (a)",
+     "gloss": "to look like; to resemble",
+     "note": "Reflexive and takes <b>a</b>: <b>se parece a su madre</b>. Without the reflexive, <b>parecer</b> = to seem.",
+     "example": "Mi hijo se parece a su madre, por suerte.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-071",
+     "front": "el apellido",
+     "gloss": "the surname",
+     "note": "Spanish-speakers normally carry two: father's then mother's.",
+     "example": "Mi hijo lleva el apellido de mi padre.",
+     "tags": [
+      "familia",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-072",
+     "front": "el valle",
+     "gloss": "the valley",
+     "note": "The valley the farm sits in.",
+     "example": "Llegué al valle sin saber nada de granjas.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-073",
+     "front": "el vecino",
+     "gloss": "the neighbor",
+     "note": "Also 'resident of a town'. <b>El barrio</b> = the neighborhood.",
+     "example": "Vera fue la primera vecina que me habló.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-074",
+     "front": "el pueblo",
+     "gloss": "the town; the people",
+     "note": "Two senses: a small town, and 'the people' of a nation.",
+     "example": "En un pueblo así, todos saben lo que sembraste.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-075",
+     "front": "la taberna",
+     "gloss": "the tavern",
+     "note": "The village bar. Mexico would more likely say <b>la cantina</b> or <b>el bar</b>.",
+     "example": "Marisol atiende la taberna hasta tarde.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-076",
+     "front": "la posada",
+     "gloss": "the inn",
+     "note": "In Mexico <b>las posadas</b> are also the December Christmas parties.",
+     "example": "Iván y Rocío llevan la posada del valle.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-077",
+     "front": "el taller",
+     "gloss": "the workshop",
+     "note": "Where things are made or repaired — also 'a workshop' in the class sense.",
+     "example": "Pablo trabaja el metal en su taller.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-078",
+     "front": "la excavación",
+     "gloss": "the excavation; the dig",
+     "note": "Verb: <b>excavar</b>. <b>El yacimiento</b> = the archaeological site.",
+     "example": "Carlos lleva años con la excavación y no se rinde.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-079",
+     "front": "el arqueólogo",
+     "gloss": "the archaeologist",
+     "note": "Note the stress: ar-que-Ó-lo-go.",
+     "example": "El arqueólogo me pidió ayuda con unas piedras.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-080",
+     "front": "el músico",
+     "gloss": "the musician",
+     "note": "<b>La música</b> = music, and also a female musician.",
+     "example": "Gabriel es el músico del valle y vive en una carpa.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-081",
+     "front": "la casa de campaña",
+     "gloss": "the tent",
+     "note": "The usual word in Mexico. Spain says <b>la tienda de campaña</b>. <b>La carpa</b> is also common, and can mean a bigger marquee.",
+     "example": "Carlos vive en una casa de campaña junto a la excavación.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-082",
+     "front": "el comerciante",
+     "gloss": "the merchant; the trader",
+     "note": "<b>Leo</b> is one. <b>El vendedor</b> is more everyday.",
+     "example": "El comerciante llega al valle cada pocos días.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-083",
+     "front": "la granja",
+     "gloss": "the farm",
+     "note": "<b>La granja</b> = farm. <b>El rancho</b> is the more Mexican word for a working spread.",
+     "example": "La granja era de mi padre antes de ser mía.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-084",
+     "front": "el arroyo",
+     "gloss": "the stream; the creek",
+     "note": "Smaller than <b>el río</b>. Common in place names.",
+     "example": "El arroyo baja del bosque y cruza mi campo.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-085",
+     "front": "el estanque",
+     "gloss": "the pond",
+     "note": "Still water. <b>La laguna</b> is bigger, <b>el charco</b> is a puddle.",
+     "example": "Los patos pasan el día en el estanque.",
+     "tags": [
+      "deckdrill-demo",
+      "valle"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-086",
+     "front": "extrañar",
+     "gloss": "to miss (someone)",
+     "note": "Mexico and most of Latin America. Spain says <b>echar de menos</b>.",
+     "example": "Extraño a la gente que ya no está en el valle.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-087",
+     "front": "despedirse (de)",
+     "gloss": "to say goodbye (to)",
+     "note": "Stem-changing e→i: <b>me despido</b>. Takes <b>de</b>: despedirse de alguien.",
+     "example": "Nunca supe despedirme bien de nadie.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-088",
+     "front": "la nostalgia",
+     "gloss": "nostalgia; homesickness",
+     "note": "<b>Sentir nostalgia de algo</b> = to miss something.",
+     "example": "Me da nostalgia ver crecer a mi hijo.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-089",
+     "front": "quedarse",
+     "gloss": "to stay; to remain",
+     "note": "Reflexive. <b>Quedar</b> without it = to be left over, or to arrange to meet.",
+     "example": "Me quedé en el valle cuando pude haberme ido.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-090",
+     "front": "irse",
+     "gloss": "to leave; to go away",
+     "note": "Reflexive of <b>ir</b>, and stronger: <b>me voy</b> = I'm off.",
+     "example": "Nadia se iba y volvía sin avisarle a nadie.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-091",
+     "front": "la promesa",
+     "gloss": "the promise",
+     "note": "Verb: <b>prometer</b>. <b>Cumplir una promesa</b> = to keep one.",
+     "example": "Le hice una promesa a mi padre sin decírsela.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-092",
+     "front": "el luto",
+     "gloss": "mourning",
+     "note": "<b>Estar de luto</b> = to be in mourning. <b>El duelo</b> = grief (also 'duel').",
+     "example": "El valle entero se puso de luto ese invierno.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-093",
+     "front": "la despedida",
+     "gloss": "the farewell; the goodbye",
+     "note": "Noun to <b>despedirse</b>. Also 'a send-off party'.",
+     "example": "La despedida fue corta porque así la quiso él.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-094",
+     "front": "acostumbrarse (a)",
+     "gloss": "to get used to",
+     "note": "Takes <b>a</b>. <b>Estar acostumbrado a</b> = to be used to.",
+     "example": "Me acostumbré al silencio del invierno.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-095",
+     "front": "arrepentirse (de)",
+     "gloss": "to regret",
+     "note": "Stem-changing e→ie. Takes <b>de</b>: <b>arrepentirse de algo</b>.",
+     "example": "No me arrepiento de haberme quedado.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-096",
+     "front": "valer la pena",
+     "gloss": "to be worth it",
+     "note": "Agrees with its subject: <b>vale la pena</b>, <b>valen la pena</b>. Often takes an infinitive: <b>vale la pena intentarlo</b>.",
+     "example": "Valió la pena cada invierno que aguanté aquí.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-097",
+     "front": "echar raíces",
+     "gloss": "to put down roots",
+     "note": "Fixed expression. Literally 'to throw roots'.",
+     "example": "Sin darme cuenta, eché raíces en este valle.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-098",
+     "front": "con el tiempo",
+     "gloss": "over time; eventually",
+     "note": "Fixed adverbial. Not the same as <b>a tiempo</b> (on time).",
+     "example": "Con el tiempo dejé de contar los días.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-099",
+     "front": "el paso del tiempo",
+     "gloss": "the passing of time",
+     "note": "Also <b>con el paso del tiempo</b> = as time goes by.",
+     "example": "Aquí el paso del tiempo se mide en cosechas.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    },
+    {
+     "id": "demo-vocabulary-100",
+     "front": "al final",
+     "gloss": "in the end; at the end",
+     "note": "<b>Al final</b> = in the end. <b>Al fin</b> = at last, finally.",
+     "example": "Al final, una vida buena fue esto: tierra, hijos, inviernos.",
+     "tags": [
+      "deckdrill-demo",
+      "tiempo"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "coulda-woulda-shoulda",
+   "name": "Coulda Woulda Shoulda",
+   "cards": [
+    {
+     "id": "demo-coulda-woulda-shoulda-001",
+     "front": "si hubiera vendido la granja aquel primer invierno, hoy estaría en la ciudad",
+     "gloss": "if I'd sold the farm that first winter, I'd be in the city today",
+     "note": "Mixed conditional: pluscuamperfecto de subjuntivo in the <i>si</i>-clause, plain conditional for a result that is still true now.",
+     "example": "Tomás me convenció de aguantar. Si hubiera vendido la granja aquel primer invierno, hoy estaría en la ciudad.",
+     "speak": "Si hubiera vendido la granja aquel primer invierno, hoy estaría en la ciudad.",
+     "chunks": [
+      "en la ciudad",
+      "hoy estaría en la ciudad",
+      "la granja aquel primer invierno, hoy estaría en la ciudad"
+     ],
+     "tags": [
+      "mixto",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-002",
+     "front": "si me hubiera ido del valle, nunca habría conocido a Clara",
+     "gloss": "if I'd left the valley, I'd never have met Clara",
+     "note": "Full third conditional — both halves land in the past. The mixed version puts the result in the present instead.",
+     "example": "Estuve a punto de tomar el barco. Si me hubiera ido del valle, nunca habría conocido a Clara.",
+     "speak": "Si me hubiera ido del valle, nunca habría conocido a Clara.",
+     "chunks": [
+      "habría conocido a Clara",
+      "nunca habría conocido a Clara",
+      "del valle, nunca habría conocido a Clara"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-003",
+     "front": "si no fuera por Tomás, la granja de mi padre ya no existiría",
+     "gloss": "if it weren't for Tomás, my father's farm wouldn't exist any more",
+     "note": "<b>Si no fuera por</b> + persona — unreal <i>present</i>, not past. Imperfecto de subjuntivo, no <i>haber</i>.",
+     "example": "Él se conocía cada surco de memoria. Si no fuera por Tomás, la granja de mi padre ya no existiría.",
+     "speak": "Si no fuera por Tomás, la granja de mi padre ya no existiría.",
+     "chunks": [
+      "ya no existiría",
+      "de mi padre ya no existiría",
+      "por Tomás, la granja de mi padre ya no existiría"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-004",
+     "front": "Pablo tenía que haber revisado el techo antes de la tormenta",
+     "gloss": "Pablo should have checked the roof before the storm",
+     "note": "<b>Tenía que haber</b> + participio — an everyday way to say 'should have', blunter than <b>debería haber</b> because it frames the obligation as one that already existed at the time.",
+     "example": "Se le llovió el taller entero. Pablo tenía que haber revisado el techo antes de la tormenta.",
+     "speak": "Pablo tenía que haber revisado el techo antes de la tormenta.",
+     "chunks": [
+      "de la tormenta",
+      "el techo antes de la tormenta",
+      "que haber revisado el techo antes de la tormenta"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-005",
+     "front": "Vera debía haberme dicho que vendía el campo de arriba",
+     "gloss": "Vera should have told me she was selling the upper field",
+     "note": "Imperfect <b>debía</b> + haber as reproach — softer than <b>debió</b> and very common in speech.",
+     "example": "Me enteré por Clara dos semanas después. Vera debía haberme dicho que vendía el campo de arriba.",
+     "speak": "Vera debía haberme dicho que vendía el campo de arriba.",
+     "chunks": [
+      "de arriba",
+      "que vendía el campo de arriba",
+      "debía haberme dicho que vendía el campo de arriba"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-006",
+     "front": "Martín podía haber pedido ayuda con los costales",
+     "gloss": "Martín could have asked for help with the sacks",
+     "note": "<b>Podía haber</b> + participio — the chance was there and he didn't take it.",
+     "example": "Terminó agotado por no decir nada. Martín podía haber pedido ayuda con los costales.",
+     "speak": "Martín podía haber pedido ayuda con los costales.",
+     "chunks": [
+      "con los costales",
+      "ayuda con los costales",
+      "podía haber pedido ayuda con los costales"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-007",
+     "front": "si necesitabas ayuda con la cosecha, me hubieras dicho",
+     "gloss": "if you needed help with the harvest, you should have told me",
+     "note": "Bare <b>hubieras</b> + participio as a reproach — in Mexico the pluscuamperfecto de subjuntivo does the whole job of 'should have', with no <i>deber</i> and no <i>haber</i> infinitive anywhere.",
+     "example": "Marisol se pasó el día sola en el campo. Si necesitabas ayuda con la cosecha, me hubieras dicho.",
+     "speak": "Si necesitabas ayuda con la cosecha, me hubieras dicho.",
+     "chunks": [
+      "me hubieras dicho",
+      "con la cosecha, me hubieras dicho",
+      "ayuda con la cosecha, me hubieras dicho"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-008",
+     "front": "la fiesta estuvo buenísima, hubieras venido",
+     "gloss": "the party was great, you should have come",
+     "note": "Same <b>hubieras</b> reproach, this time with no clitic at all — and note it stands alone, with no <i>si</i>-clause to lean on.",
+     "example": "Rodrigo lo repite cada vez que alguien se pierde algo. La fiesta estuvo buenísima, hubieras venido.",
+     "speak": "La fiesta estuvo buenísima, hubieras venido.",
+     "chunks": [
+      "hubieras venido",
+      "buenísima, hubieras venido",
+      "estuvo buenísima, hubieras venido"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-009",
+     "front": "no te costaba nada avisarme que llegaba Leo",
+     "gloss": "it wouldn't have killed you to tell me Leo was coming",
+     "note": "Imperfecto de indicativo doing counterfactual work: <b>no te costaba nada</b> where the textbook form would be <i>no te habría costado nada</i>. Spoken Mexican reaches for the plain imperfect.",
+     "example": "Me quedé con toda la leche sin vender. No te costaba nada avisarme que llegaba Leo.",
+     "speak": "No te costaba nada avisarme que llegaba Leo.",
+     "chunks": [
+      "que llegaba Leo",
+      "avisarme que llegaba Leo",
+      "nada avisarme que llegaba Leo"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-010",
+     "front": "Hugo no debió salir a correr con esa lluvia",
+     "gloss": "Hugo shouldn't have gone out running in that rain",
+     "note": "<b>No debió</b> + infinitivo, with <i>haber</i> dropped entirely — what you will actually hear in Mexico.",
+     "example": "Volvió empapado y amaneció con fiebre. Hugo no debió salir a correr con esa lluvia.",
+     "speak": "Hugo no debió salir a correr con esa lluvia.",
+     "chunks": [
+      "con esa lluvia",
+      "a correr con esa lluvia",
+      "no debió salir a correr con esa lluvia"
+     ],
+     "tags": [
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-011",
+     "front": "de haber sabido que venía la helada, no siembro las fresas",
+     "gloss": "had I known the frost was coming, I wouldn't have planted the strawberries",
+     "note": "<b>De haber</b> + participio replaces the whole <i>si</i>-clause, and the result collapses into plain present — pure spoken Mexican.",
+     "example": "Perdí el campo de arriba en una noche. De haber sabido que venía la helada, no siembro las fresas.",
+     "speak": "De haber sabido que venía la helada, no siembro las fresas.",
+     "chunks": [
+      "no siembro las fresas",
+      "la helada, no siembro las fresas",
+      "que venía la helada, no siembro las fresas"
+     ],
+     "tags": [
+      "coulda",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-012",
+     "front": "de no ser por el arroyo, en este valle no crecería nada",
+     "gloss": "if it weren't for the stream, nothing would grow in this valley",
+     "note": "<b>De no ser por</b> — same job as <b>si no fuera por</b>, one register up.",
+     "example": "Carlos lo explica cada vez que alguien pregunta. De no ser por el arroyo, en este valle no crecería nada.",
+     "speak": "De no ser por el arroyo, en este valle no crecería nada.",
+     "chunks": [
+      "no crecería nada",
+      "en este valle no crecería nada",
+      "por el arroyo, en este valle no crecería nada"
+     ],
+     "tags": [
+      "coulda",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-013",
+     "front": "me hubiera gustado que Nadia se quedara un invierno más",
+     "gloss": "I'd have liked Nadia to stay one more winter",
+     "note": "<b>Hubiera gustado</b> is the counterfactual form of <b>gustar</b>; <b>se quedara</b> is subjunctive because <i>que</i> introduces a new subject.",
+     "example": "Hizo la maleta en cuanto se derritió la nieve. Me hubiera gustado que Nadia se quedara un invierno más.",
+     "speak": "Me hubiera gustado que Nadia se quedara un invierno más.",
+     "chunks": [
+      "un invierno más",
+      "se quedara un invierno más",
+      "que Nadia se quedara un invierno más"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-014",
+     "front": "habría preferido que Clara me contara lo del viaje ella misma",
+     "gloss": "I'd have preferred Clara tell me about the trip herself",
+     "note": "<b>Habría preferido que</b> + imperfecto de subjuntivo — the same two-verb shape as <b>me hubiera gustado que</b>.",
+     "example": "Me enteré por Vera en plena tienda. Habría preferido que Clara me contara lo del viaje ella misma.",
+     "speak": "Habría preferido que Clara me contara lo del viaje ella misma.",
+     "chunks": [
+      "ella misma",
+      "me contara lo del viaje ella misma",
+      "que Clara me contara lo del viaje ella misma"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-015",
+     "front": "no creí que Leo hubiera llegado tan temprano",
+     "gloss": "I didn't think Leo had arrived so early",
+     "note": "Negated <b>creer</b> pulls the clause that follows into pluscuamperfecto de subjuntivo.",
+     "example": "La carreta ya estaba en la plaza a las siete. No creí que Leo hubiera llegado tan temprano.",
+     "speak": "No creí que Leo hubiera llegado tan temprano.",
+     "chunks": [
+      "tan temprano",
+      "hubiera llegado tan temprano",
+      "que Leo hubiera llegado tan temprano"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-016",
+     "front": "por más que Vera hubiera regado, esa cosecha se habría perdido igual",
+     "gloss": "no matter how much Vera had watered, that harvest would have been lost anyway",
+     "note": "<b>Por más que</b> + pluscuamperfecto de subjuntivo — a concession about the past.",
+     "example": "Cayó granizo tres días seguidos. Por más que Vera hubiera regado, esa cosecha se habría perdido igual.",
+     "speak": "Por más que Vera hubiera regado, esa cosecha se habría perdido igual.",
+     "chunks": [
+      "se habría perdido igual",
+      "esa cosecha se habría perdido igual",
+      "hubiera regado, esa cosecha se habría perdido igual"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-017",
+     "front": "no vendo la tierra ni aunque me lo pidiera Leo de rodillas",
+     "gloss": "I won't sell the land, not even if Leo begged me on his knees",
+     "note": "<b>Ni aunque</b> + imperfecto de subjuntivo — the strongest refusal shape in the language.",
+     "example": "Me ofreció el doble de lo que vale. No vendo la tierra ni aunque me lo pidiera Leo de rodillas.",
+     "speak": "No vendo la tierra ni aunque me lo pidiera Leo de rodillas.",
+     "chunks": [
+      "Leo de rodillas",
+      "me lo pidiera Leo de rodillas",
+      "la tierra ni aunque me lo pidiera Leo de rodillas"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-018",
+     "front": "faltó poco para que Nadia se fuera del valle ese otoño",
+     "gloss": "Nadia came close to leaving the valley that autumn",
+     "note": "<b>Faltó poco para que</b> + imperfecto de subjuntivo. <i>Para que</i> always takes subjunctive.",
+     "example": "Ya tenía el boleto del barco comprado. Faltó poco para que Nadia se fuera del valle ese otoño.",
+     "speak": "Faltó poco para que Nadia se fuera del valle ese otoño.",
+     "chunks": [
+      "del valle ese otoño",
+      "se fuera del valle ese otoño",
+      "para que Nadia se fuera del valle ese otoño"
+     ],
+     "tags": [
+      "casi",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-019",
+     "front": "Tomás estuvo cerca de perder la granja dos veces",
+     "gloss": "Tomás came close to losing the farm twice",
+     "note": "<b>Estar cerca de</b> + infinitivo. No subjunctive here, because the subject doesn't change.",
+     "example": "Nunca me lo contó él, me lo contó Vera. Tomás estuvo cerca de perder la granja dos veces.",
+     "speak": "Tomás estuvo cerca de perder la granja dos veces.",
+     "chunks": [
+      "dos veces",
+      "la granja dos veces",
+      "cerca de perder la granja dos veces"
+     ],
+     "tags": [
+      "casi",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-020",
+     "front": "por poco no llego al festival de la cosecha",
+     "gloss": "I almost didn't make it to the harvest festival",
+     "note": "<b>Por poco</b> + presente for a past near-miss. Here the <b>no</b> is doing real work: <i>por poco no llego</i> = I only just made it.",
+     "example": "Se me soltó la vaca a media tarde. Por poco no llego al festival de la cosecha.",
+     "speak": "Por poco no llego al festival de la cosecha.",
+     "chunks": [
+      "de la cosecha",
+      "al festival de la cosecha",
+      "no llego al festival de la cosecha"
+     ],
+     "tags": [
+      "casi",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-021",
+     "front": "capaz que Nadia ya se fue en el barco de la mañana",
+     "gloss": "Nadia may well have left on the morning boat",
+     "note": "<b>Capaz que</b> + indicativo — Mexican for 'chances are'. Spain would need <i>a lo mejor</i> or <i>igual</i>.",
+     "example": "No está en la posada ni en la playa. Capaz que Nadia ya se fue en el barco de la mañana.",
+     "speak": "Capaz que Nadia ya se fue en el barco de la mañana.",
+     "chunks": [
+      "de la mañana",
+      "en el barco de la mañana",
+      "ya se fue en el barco de la mañana"
+     ],
+     "tags": [
+      "mexicano",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-022",
+     "front": "guarda la leche, no vaya a ser que se eche a perder",
+     "gloss": "put the milk away, in case it goes off",
+     "note": "<b>No vaya a ser que</b> + subjuntivo — a warning about something you want to head off.",
+     "example": "Rocío lo dice cada verano sin falta. Guarda la leche, no vaya a ser que se eche a perder.",
+     "speak": "Guarda la leche, no vaya a ser que se eche a perder.",
+     "chunks": [
+      "a perder",
+      "a ser que se eche a perder",
+      "no vaya a ser que se eche a perder"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-023",
+     "front": "mete las herramientas, no sea cosa que llueva",
+     "gloss": "bring the tools in, just in case it rains",
+     "note": "<b>No sea cosa que</b> — same job as <b>no vaya a ser que</b>, a little more old-fashioned.",
+     "example": "Tomás mira el cielo y decide por los dos. Mete las herramientas, no sea cosa que llueva.",
+     "speak": "Mete las herramientas, no sea cosa que llueva.",
+     "chunks": [
+      "que llueva",
+      "no sea cosa que llueva",
+      "las herramientas, no sea cosa que llueva"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-024",
+     "front": "quién iba a decir que Germán terminaría solo en la colina",
+     "gloss": "who would have thought Germán would end up alone on the hill",
+     "note": "<b>Quién iba a decir que</b> + condicional — hindsight about something nobody saw coming.",
+     "example": "Nora y él no se separaban ni para ir al pueblo. Quién iba a decir que Germán terminaría solo en la colina.",
+     "speak": "Quién iba a decir que Germán terminaría solo en la colina.",
+     "chunks": [
+      "en la colina",
+      "que Germán terminaría solo en la colina",
+      "iba a decir que Germán terminaría solo en la colina"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-025",
+     "front": "Iván dijo que Rocío habría venido si le avisaban a tiempo",
+     "gloss": "Iván said Rocío would have come if they'd told her in time",
+     "note": "Condicional compuesto inside reported speech, with the <i>si</i>-clause in plain imperfect — spoken Mexican skips the subjunctive there.",
+     "example": "Nadie tocó la puerta de la posada esa noche. Iván dijo que Rocío habría venido si le avisaban a tiempo.",
+     "speak": "Iván dijo que Rocío habría venido si le avisaban a tiempo.",
+     "chunks": [
+      "a tiempo",
+      "habría venido si le avisaban a tiempo",
+      "que Rocío habría venido si le avisaban a tiempo"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-026",
+     "front": "Nora debe de haberse ido sin despedirse de nadie",
+     "gloss": "Nora must have left without saying goodbye to anyone",
+     "note": "<b>Deber de</b> + haber = conjecture. <b>Debe haber</b> without <b>de</b> is also widely used this way. For 'should have', use <b>debió haber</b> or <b>debería haber</b>.",
+     "example": "Germán encontró la casa vacía al volver del huerto. Nora debe de haberse ido sin despedirse de nadie.",
+     "speak": "Nora debe de haberse ido sin despedirse de nadie.",
+     "chunks": [
+      "de nadie",
+      "sin despedirse de nadie",
+      "debe de haberse ido sin despedirse de nadie"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-027",
+     "front": "si Nora siguiera aquí, vaya que la colina sería otra cosa",
+     "gloss": "if Nora were still here, the hill would sure be a different place",
+     "note": "<b>Vaya que</b> in front of the result adds weight, the way English adds 'sure would'.",
+     "example": "Germán ya casi no baja al pueblo. Si Nora siguiera aquí, vaya que la colina sería otra cosa.",
+     "speak": "Si Nora siguiera aquí, vaya que la colina sería otra cosa.",
+     "chunks": [
+      "sería otra cosa",
+      "vaya que la colina sería otra cosa",
+      "aquí, vaya que la colina sería otra cosa"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-028",
+     "front": "nomás de acordarme de aquel primer invierno se me hace un nudo",
+     "gloss": "just remembering that first winter puts a lump in my throat",
+     "note": "<b>Nomás de</b> + infinitivo — Mexican for 'just from doing'. <b>Nomás</b> is doing the work of <i>solo</i>.",
+     "example": "No tenía leña, ni dinero, ni idea de nada. Nomás de acordarme de aquel primer invierno se me hace un nudo.",
+     "speak": "Nomás de acordarme de aquel primer invierno se me hace un nudo.",
+     "chunks": [
+      "un nudo",
+      "invierno se me hace un nudo",
+      "de aquel primer invierno se me hace un nudo"
+     ],
+     "tags": [
+      "mexicano",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-029",
+     "front": "reclamarle a Mauro después de tantos años ya qué caso tiene",
+     "gloss": "there's no point complaining to Mauro after all these years",
+     "note": "<b>Ya qué caso tiene</b> — the resignation phrase that closes off a regret.",
+     "example": "Se llevó media despensa aquel otoño. Reclamarle a Mauro después de tantos años ya qué caso tiene.",
+     "speak": "Reclamarle a Mauro después de tantos años ya qué caso tiene.",
+     "chunks": [
+      "ya qué caso tiene",
+      "de tantos años ya qué caso tiene",
+      "después de tantos años ya qué caso tiene"
+     ],
+     "tags": [
+      "mexicano",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-030",
+     "front": "lo que hubiera dado Rosa por otro verano como aquel",
+     "gloss": "what Rosa would have given for another summer like that one",
+     "note": "<b>Lo que hubiera dado por</b> + sustantivo — the strongest way to say you wanted something back.",
+     "example": "Mira las fotos de Lucía de niña y se queda callada. Lo que hubiera dado Rosa por otro verano como aquel.",
+     "speak": "Lo que hubiera dado Rosa por otro verano como aquel.",
+     "chunks": [
+      "como aquel",
+      "por otro verano como aquel",
+      "Rosa por otro verano como aquel"
+     ],
+     "tags": [
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-031",
+     "front": "ojalá y Elena se hubiera quedado en la excavación",
+     "gloss": "I wish Elena had stayed at the dig",
+     "note": "Mexican <b>ojalá y</b> — that <i>y</i> is normal in speech there, not a mistake.",
+     "example": "Carlos se quedó sin ayudante a media temporada. Ojalá y Elena se hubiera quedado en la excavación.",
+     "speak": "Ojalá y Elena se hubiera quedado en la excavación.",
+     "chunks": [
+      "en la excavación",
+      "se hubiera quedado en la excavación",
+      "y Elena se hubiera quedado en la excavación"
+     ],
+     "tags": [
+      "escenario",
+      "mexicano",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-032",
+     "front": "Mauro saludó a Rocío como si nada hubiera pasado",
+     "gloss": "Mauro greeted Rocío as if nothing had happened",
+     "note": "<b>Como si</b> always takes past subjunctive, never indicative, whoever the subject is.",
+     "example": "Le vació la despensa el jueves. El viernes Mauro saludó a Rocío como si nada hubiera pasado.",
+     "speak": "Mauro saludó a Rocío como si nada hubiera pasado.",
+     "chunks": [
+      "hubiera pasado",
+      "como si nada hubiera pasado",
+      "a Rocío como si nada hubiera pasado"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-033",
+     "front": "a Tomás nunca se le ocurrió contarme lo de mi padre",
+     "gloss": "it never occurred to Tomás to tell me about my father",
+     "note": "<b>Ocurrírsele a alguien</b>: the idea is the subject and the person is the indirect object — <i>se le ocurrió</i>, never <i>él ocurrió</i>.",
+     "example": "Trabajaron veinte años en la misma granja. A Tomás nunca se le ocurrió contarme lo de mi padre.",
+     "speak": "A Tomás nunca se le ocurrió contarme lo de mi padre.",
+     "chunks": [
+      "lo de mi padre",
+      "contarme lo de mi padre",
+      "se le ocurrió contarme lo de mi padre"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-034",
+     "front": "cómo no se dio cuenta Clara de que Martín la quería",
+     "gloss": "how did Clara not realize Martín was in love with her",
+     "note": "<b>Darse cuenta DE</b> + que — the <b>de</b> is obligatory. The subject can follow the verb in this kind of question.",
+     "example": "Se lo acabó diciendo Vera delante de todos. ¿Cómo no se dio cuenta Clara de que Martín la quería?",
+     "speak": "¿Cómo no se dio cuenta Clara de que Martín la quería?",
+     "chunks": [
+      "la quería",
+      "Clara de que Martín la quería",
+      "no se dio cuenta Clara de que Martín la quería"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-035",
+     "front": "de haber querido, Rodrigo se quedaba con la posada",
+     "gloss": "if he'd wanted to, Rodrigo would have taken over the inn",
+     "note": "<b>De haber</b> + participio, with the result in plain imperfect indicative — the Mexican collapse, here in third person.",
+     "example": "Iván nunca se la ofreció a nadie más. De haber querido, Rodrigo se quedaba con la posada.",
+     "speak": "De haber querido, Rodrigo se quedaba con la posada.",
+     "chunks": [
+      "con la posada",
+      "se quedaba con la posada",
+      "Rodrigo se quedaba con la posada"
+     ],
+     "tags": [
+      "escenario",
+      "mexicano",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-036",
+     "front": "si le hubieran dicho a Gerardo que Marisol se quedaría diez años, no lo habría creído",
+     "gloss": "if they'd told Gerardo Marisol would stay ten years, he wouldn't have believed it",
+     "note": "Impersonal third person plural — <i>hubieran dicho</i> with nobody named — plus a dative saying who was told.",
+     "example": "Ella llegó al bar por una noche. Si le hubieran dicho a Gerardo que Marisol se quedaría diez años, no lo habría creído.",
+     "speak": "Si le hubieran dicho a Gerardo que Marisol se quedaría diez años, no lo habría creído.",
+     "chunks": [
+      "no lo habría creído",
+      "se quedaría diez años, no lo habría creído",
+      "a Gerardo que Marisol se quedaría diez años, no lo habría creído"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-037",
+     "front": "Rodrigo nunca se perdonó haber dejado solo a su padre",
+     "gloss": "Rodrigo never forgave himself for leaving his father alone",
+     "note": "<b>Perdonarse</b> + infinitivo compuesto. The thing forgiven is spelled out instead of hiding inside a <b>lo</b>.",
+     "example": "Se fue a la playa el verano entero. Rodrigo nunca se perdonó haber dejado solo a su padre.",
+     "speak": "Rodrigo nunca se perdonó haber dejado solo a su padre.",
+     "chunks": [
+      "a su padre",
+      "haber dejado solo a su padre",
+      "se perdonó haber dejado solo a su padre"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-038",
+     "front": "Beto dio por hecho que Hugo querría ser atleta",
+     "gloss": "Beto took it for granted Hugo would want to be an athlete",
+     "note": "<b>Dar por hecho</b> + que. The clause that follows stays in the indicative.",
+     "example": "Le compró los tenis antes de preguntarle nada. Beto dio por hecho que Hugo querría ser atleta.",
+     "speak": "Beto dio por hecho que Hugo querría ser atleta.",
+     "chunks": [
+      "ser atleta",
+      "que Hugo querría ser atleta",
+      "dio por hecho que Hugo querría ser atleta"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-039",
+     "front": "Vera dio por sentado que Leo llegaría el jueves",
+     "gloss": "Vera took it for granted Leo would arrive on Thursday",
+     "note": "<b>Dar por sentado</b> — the same shape as <b>dar por hecho</b>, and interchangeable with it.",
+     "example": "Dejó la cosecha empacada desde el miércoles. Vera dio por sentado que Leo llegaría el jueves.",
+     "speak": "Vera dio por sentado que Leo llegaría el jueves.",
+     "chunks": [
+      "el jueves",
+      "que Leo llegaría el jueves",
+      "dio por sentado que Leo llegaría el jueves"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-040",
+     "front": "nadie se imaginó que Nora se fuera tan pronto",
+     "gloss": "nobody imagined Nora would go so soon",
+     "note": "The negative subject <b>nadie</b> still pulls the subordinate clause into imperfecto de subjuntivo.",
+     "example": "El doctor Herrera la visitaba cada semana. Nadie se imaginó que Nora se fuera tan pronto.",
+     "speak": "Nadie se imaginó que Nora se fuera tan pronto.",
+     "chunks": [
+      "tan pronto",
+      "se fuera tan pronto",
+      "se imaginó que Nora se fuera tan pronto"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-041",
+     "front": "a Pablo se le quiebra la voz de solo pensar en esa pieza",
+     "gloss": "Pablo's voice breaks just thinking about that piece",
+     "note": "<b>De solo</b> + infinitivo, with a dative naming who it happens to.",
+     "example": "La dejó a medio terminar en el taller. A Pablo se le quiebra la voz de solo pensar en esa pieza.",
+     "speak": "A Pablo se le quiebra la voz de solo pensar en esa pieza.",
+     "chunks": [
+      "en esa pieza",
+      "de solo pensar en esa pieza",
+      "se le quiebra la voz de solo pensar en esa pieza"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-042",
+     "front": "a lo mejor a Martín le hubiera ido mejor en la ciudad",
+     "gloss": "maybe Martín would have been better off in the city",
+     "note": "<b>A lo mejor</b> normally takes indicative; pairing it with <b>hubiera</b> turns it counterfactual. <b>Irle a alguien</b> = how things go for someone.",
+     "example": "Vino al valle por su salud y no mejoró. A lo mejor a Martín le hubiera ido mejor en la ciudad.",
+     "speak": "A lo mejor a Martín le hubiera ido mejor en la ciudad.",
+     "chunks": [
+      "en la ciudad",
+      "le hubiera ido mejor en la ciudad",
+      "a Martín le hubiera ido mejor en la ciudad"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-043",
+     "front": "Martín se quedó con las ganas de decirle la verdad a Clara",
+     "gloss": "Martín never got to tell Clara the truth",
+     "note": "<b>Quedarse con las ganas de</b> + infinitivo — the thing you wanted and never did.",
+     "example": "Ensayó la frase todo el invierno. Martín se quedó con las ganas de decirle la verdad a Clara.",
+     "speak": "Martín se quedó con las ganas de decirle la verdad a Clara.",
+     "chunks": [
+      "la verdad a Clara",
+      "de decirle la verdad a Clara",
+      "con las ganas de decirle la verdad a Clara"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-044",
+     "front": "Nora se nos fue de un día para otro",
+     "gloss": "Nora passed on us from one day to the next",
+     "note": "The dative <b>nos</b> marks who the loss belongs to. <b>Irse</b> is the gentle way of saying <i>morir</i>.",
+     "example": "Carmen fue la que tocó las puertas esa mañana. Nora se nos fue de un día para otro.",
+     "speak": "Nora se nos fue de un día para otro.",
+     "chunks": [
+      "para otro",
+      "de un día para otro",
+      "se nos fue de un día para otro"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-045",
+     "front": "Germán no alcanzó a despedirse de Nora",
+     "gloss": "Germán didn't manage to say goodbye to Nora",
+     "note": "<b>Alcanzar a</b> + infinitivo = to manage to, often only just. Very common in the negative.",
+     "example": "Volvió del huerto y ya era demasiado tarde. Germán no alcanzó a despedirse de Nora.",
+     "speak": "Germán no alcanzó a despedirse de Nora.",
+     "chunks": [
+      "de Nora",
+      "a despedirse de Nora",
+      "no alcanzó a despedirse de Nora"
+     ],
+     "tags": [
+      "casi",
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-046",
+     "front": "mi hijo no llegó a conocer a su abuelo",
+     "gloss": "my son never got to meet his grandfather",
+     "note": "<b>Llegar a</b> + infinitivo = to get as far as doing something. <b>Alcanzar a</b> is the near-miss version of the same idea.",
+     "example": "Tomás le cuenta cómo era cada vez que puede. Mi hijo no llegó a conocer a su abuelo.",
+     "speak": "Mi hijo no llegó a conocer a su abuelo.",
+     "chunks": [
+      "a su abuelo",
+      "a conocer a su abuelo",
+      "no llegó a conocer a su abuelo"
+     ],
+     "tags": [
+      "casi",
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-047",
+     "front": "Rocío hubiera jurado que ya le había dado la llave a Rodrigo",
+     "gloss": "Rocío could have sworn she'd already given Rodrigo the key",
+     "note": "<b>Jurar</b> in past subjunctive, for a memory that turns out to be wrong.",
+     "example": "La encontró en el bolsillo de su propio delantal. Rocío hubiera jurado que ya le había dado la llave a Rodrigo.",
+     "speak": "Rocío hubiera jurado que ya le había dado la llave a Rodrigo.",
+     "chunks": [
+      "la llave a Rodrigo",
+      "que ya le había dado la llave a Rodrigo",
+      "hubiera jurado que ya le había dado la llave a Rodrigo"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-048",
+     "front": "Gabriel dice que cualquiera hubiera hecho lo mismo",
+     "gloss": "Gabriel says anyone would have done the same",
+     "note": "<b>Cualquiera</b> + hubiera. The standard way to wave off a thank-you.",
+     "example": "Le dio de cenar a Mauro sin preguntarle nada. Gabriel dice que cualquiera hubiera hecho lo mismo.",
+     "speak": "Gabriel dice que cualquiera hubiera hecho lo mismo.",
+     "chunks": [
+      "lo mismo",
+      "hubiera hecho lo mismo",
+      "que cualquiera hubiera hecho lo mismo"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-049",
+     "front": "de haber sido por Rosa, Lucía nunca habría dejado el piano",
+     "gloss": "if it had been up to Rosa, Lucía would never have left the piano",
+     "note": "<b>De haber sido por</b> + persona = about who decided, not about what caused it.",
+     "example": "La sentaba a tocar cada tarde del verano. De haber sido por Rosa, Lucía nunca habría dejado el piano.",
+     "speak": "De haber sido por Rosa, Lucía nunca habría dejado el piano.",
+     "chunks": [
+      "habría dejado el piano",
+      "Lucía nunca habría dejado el piano",
+      "por Rosa, Lucía nunca habría dejado el piano"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-050",
+     "front": "si por Simón hubiera sido, nadie habría entrado a la mansión",
+     "gloss": "if it had been up to Simón, nobody would have set foot in the mansion",
+     "note": "The same meaning as <b>de haber sido por</b>, with the person fronted instead. Both are common.",
+     "example": "Abrió la puerta porque Rosa se lo ordenó. Si por Simón hubiera sido, nadie habría entrado a la mansión.",
+     "speak": "Si por Simón hubiera sido, nadie habría entrado a la mansión.",
+     "chunks": [
+      "a la mansión",
+      "nadie habría entrado a la mansión",
+      "hubiera sido, nadie habría entrado a la mansión"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-051",
+     "front": "Rosa la ve correr y dice: quién pudiera volver a tener esa edad",
+     "gloss": "Rosa watches her run and says: if only one could be that age again",
+     "note": "<b>Quién</b> + imperfecto de subjuntivo = a wish you know is impossible. Impersonal — no <i>yo</i> anywhere.",
+     "example": "Ana no para quieta en todo el salón. Rosa la ve correr y dice: quién pudiera volver a tener esa edad.",
+     "speak": "Rosa la ve correr y dice: quién pudiera volver a tener esa edad.",
+     "chunks": [
+      "a tener esa edad",
+      "pudiera volver a tener esa edad",
+      "correr y dice: quién pudiera volver a tener esa edad"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-052",
+     "front": "ya era hora de que Hugo se tomara un día de descanso",
+     "gloss": "it was about time Hugo took a day off",
+     "note": "<b>Ya era hora de que</b> + imperfecto de subjuntivo.",
+     "example": "Llevaba meses corriendo sin parar un solo día. Ya era hora de que Hugo se tomara un día de descanso.",
+     "speak": "Ya era hora de que Hugo se tomara un día de descanso.",
+     "chunks": [
+      "un día de descanso",
+      "se tomara un día de descanso",
+      "de que Hugo se tomara un día de descanso"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "subjuntivo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-053",
+     "front": "Mauro acabó quedándose todo el invierno detrás de la posada",
+     "gloss": "Mauro ended up staying behind the inn all winter",
+     "note": "<b>Acabar</b> + gerundio = to end up doing something.",
+     "example": "Nadie lo corrió y nadie le preguntó nada. Mauro acabó quedándose todo el invierno detrás de la posada.",
+     "speak": "Mauro acabó quedándose todo el invierno detrás de la posada.",
+     "chunks": [
+      "de la posada",
+      "el invierno detrás de la posada",
+      "quedándose todo el invierno detrás de la posada"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-054",
+     "front": "Tomás terminó por venderle la vaca a Leo",
+     "gloss": "Tomás ended up selling the cow to Leo",
+     "note": "<b>Terminar por</b> + infinitivo. Same idea as <b>acabar</b> + gerundio, different shape.",
+     "example": "Llevaba dos estaciones sin dar leche. Tomás terminó por venderle la vaca a Leo.",
+     "speak": "Tomás terminó por venderle la vaca a Leo.",
+     "chunks": [
+      "a Leo",
+      "la vaca a Leo",
+      "por venderle la vaca a Leo"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-055",
+     "front": "a Carmen ni le pasó por la cabeza que Beto se tomara el entrenamiento tan en serio",
+     "gloss": "it never crossed Carmen's mind that Beto would take the training so seriously",
+     "note": "<b>Pasar por la cabeza</b> carries a dative. <b>Que</b> takes the subjunctive here because <b>ni</b> negates the idea.",
+     "example": "Se lo dijo medio en broma durante la cena. A Carmen ni le pasó por la cabeza que Beto se tomara el entrenamiento tan en serio.",
+     "speak": "A Carmen ni le pasó por la cabeza que Beto se tomara el entrenamiento tan en serio.",
+     "chunks": [
+      "el entrenamiento tan en serio",
+      "que Beto se tomara el entrenamiento tan en serio",
+      "por la cabeza que Beto se tomara el entrenamiento tan en serio"
+     ],
+     "tags": [
+      "escenario",
+      "reproche",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-056",
+     "front": "Tomás estuvo así de regalarme a Canela aquel invierno",
+     "gloss": "Tomás was this close to giving me Canela that winter",
+     "note": "<b>Así de</b> + infinitivo, said while holding up two fingers. Very spoken. <b>Canela</b> is his mare.",
+     "example": "Lo encontré en el establo cuando estaba de buenas. Tomás estuvo así de regalarme a Canela aquel invierno.",
+     "speak": "Tomás estuvo así de regalarme a Canela aquel invierno.",
+     "chunks": [
+      "aquel invierno",
+      "a Canela aquel invierno",
+      "así de regalarme a Canela aquel invierno"
+     ],
+     "tags": [
+      "casi",
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-057",
+     "front": "por poco y Marisol se regresa a la ciudad",
+     "gloss": "Marisol very nearly went back to the city",
+     "note": "<b>Por poco y</b> + presente de indicativo for a past near-miss — the present is the norm here, not a slip, and that <i>y</i> is standard in Mexico.",
+     "example": "Gerardo la encontró con la maleta hecha en la puerta. Por poco y Marisol se regresa a la ciudad.",
+     "speak": "Por poco y Marisol se regresa a la ciudad.",
+     "chunks": [
+      "a la ciudad",
+      "se regresa a la ciudad",
+      "y Marisol se regresa a la ciudad"
+     ],
+     "tags": [
+      "casi",
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-058",
+     "front": "para cuando llegué a la colina, Germán ya se había ido",
+     "gloss": "by the time I got to the hill, Germán had already left",
+     "note": "<b>Para cuando</b> + pretérito, then pluscuamperfecto for whatever happened first.",
+     "example": "Subí con las verduras que me había encargado. Para cuando llegué a la colina, Germán ya se había ido.",
+     "speak": "Para cuando llegué a la colina, Germán ya se había ido.",
+     "chunks": [
+      "ya se había ido",
+      "Germán ya se había ido",
+      "a la colina, Germán ya se había ido"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo",
+      "woulda"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-059",
+     "front": "cuando Vera quiso reaccionar, Martín ya llevaba dos días en cama",
+     "gloss": "by the time Vera reacted, Martín had been in bed two days",
+     "note": "<b>Cuando</b> + querer in the preterite = by the time someone tried to. <b>Llevar</b> + tiempo for how long something had been going on.",
+     "example": "Lo veía cansado y no le dijo nada. Cuando Vera quiso reaccionar, Martín ya llevaba dos días en cama.",
+     "speak": "Cuando Vera quiso reaccionar, Martín ya llevaba dos días en cama.",
+     "chunks": [
+      "días en cama",
+      "Martín ya llevaba dos días en cama",
+      "reaccionar, Martín ya llevaba dos días en cama"
+     ],
+     "tags": [
+      "casi",
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-coulda-woulda-shoulda-060",
+     "front": "Rosa se lo repite a Germán: lo hecho, hecho está",
+     "gloss": "Rosa says it to him again: what's done is done",
+     "note": "Proverb. Closes off a regret the way <b>ya ni modo</b> does, but flatter and more final.",
+     "example": "Lo ve mirando la casa vacía desde la colina. Rosa se lo repite a Germán: lo hecho, hecho está.",
+     "speak": "Rosa se lo repite a Germán: lo hecho, hecho está.",
+     "chunks": [
+      "hecho está",
+      "a Germán: lo hecho, hecho está",
+      "se lo repite a Germán: lo hecho, hecho está"
+     ],
+     "tags": [
+      "escenario",
+      "cws",
+      "deckdrill-demo"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "quedar",
+   "name": "Quedar",
+   "cards": [
+    {
+     "id": "demo-quedar-001",
+     "front": "¿dónde queda...?",
+     "gloss": "where is ... (located)?",
+     "note": "<b>Quedar</b> = to be situated. Everyday in Mexico and Latin America; Spain prefers <b>estar</b>.",
+     "example": "¿Dónde queda la posada de Iván?",
+     "speak": "¿Dónde queda?",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "deckdrill-demo",
+      "ubicacion"
+     ]
+    },
+    {
+     "id": "demo-quedar-002",
+     "front": "quedan tres nabos",
+     "gloss": "there are three turnips left",
+     "note": "<b>Quedar</b> agrees with the thing remaining, not with you: <i>queda uno</i>, <i>quedan tres</i>.",
+     "example": "En el campo solo quedan tres nabos.",
+     "speak": "Quedan tres nabos.",
+     "chunks": [
+      "nabos",
+      "tres nabos"
+     ],
+     "tags": [
+      "quedar",
+      "restar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-003",
+     "front": "me quedan dos semillas",
+     "gloss": "I have two seeds left",
+     "note": "Indirect object + <b>quedar</b>. The verb still agrees with the seeds, not with <i>me</i>.",
+     "example": "Me quedan dos semillas de jitomate.",
+     "speak": "Me quedan dos semillas.",
+     "chunks": [
+      "semillas",
+      "dos semillas"
+     ],
+     "tags": [
+      "quedar",
+      "restar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-004",
+     "front": "no me queda nada",
+     "gloss": "I have nothing left",
+     "note": "<b>Nada</b> is singular, so the verb is singular too.",
+     "example": "Después de ese invierno no me quedaba nada.",
+     "speak": "No me queda nada.",
+     "chunks": [
+      "nada"
+     ],
+     "tags": [
+      "quedar",
+      "restar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-005",
+     "front": "quedamos en vernos",
+     "gloss": "we agreed to meet",
+     "note": "<b>Quedar en</b> + infinitivo = to agree to do something.",
+     "example": "Quedamos en vernos en la taberna al atardecer.",
+     "speak": "Quedamos en vernos.",
+     "chunks": [
+      "en vernos"
+     ],
+     "tags": [
+      "acuerdo",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-006",
+     "front": "quedé de ir",
+     "gloss": "I said I'd go",
+     "note": "<b>Quedar de</b> + infinitivo is the Mexican variant of <b>quedar en</b>. Both are correct there.",
+     "example": "Quedé de ir con Vera a sembrar el lunes.",
+     "speak": "Quedé de ir.",
+     "chunks": [
+      "de ir"
+     ],
+     "tags": [
+      "acuerdo",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-007",
+     "front": "¿en qué quedamos?",
+     "gloss": "so what did we decide?",
+     "note": "Fixed phrase, used when someone keeps changing the plan.",
+     "example": "Primero sí, luego no. ¿En qué quedamos?",
+     "speak": "¿En qué quedamos?",
+     "chunks": [
+      "quedamos"
+     ],
+     "tags": [
+      "acuerdo",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-008",
+     "front": "quedé con Marisol",
+     "gloss": "I arranged to meet Marisol",
+     "note": "<b>Quedar con</b> + person. Far more common in Spain than in Mexico.",
+     "example": "Quedé con Marisol después de cerrar el bar.",
+     "speak": "Quedé con Marisol.",
+     "chunks": [
+      "con Marisol"
+     ],
+     "tags": [
+      "acuerdo",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-009",
+     "front": "la cerca quedó torcida",
+     "gloss": "the fence ended up crooked",
+     "note": "<b>Quedar</b> + adjetivo describes how something turned out, not how it is by nature.",
+     "example": "Le puse clavos de más y la cerca quedó torcida.",
+     "speak": "La cerca quedó torcida.",
+     "chunks": [
+      "torcida",
+      "quedó torcida"
+     ],
+     "tags": [
+      "quedar",
+      "resultado",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-010",
+     "front": "quedó claro",
+     "gloss": "it was made clear",
+     "note": "<b>Quedar claro</b> — the adjective stays masculine singular here.",
+     "example": "Quedó claro que no iba a vender la granja.",
+     "speak": "Quedó claro.",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "resultado",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-011",
+     "front": "quedarse con algo",
+     "gloss": "to keep (something)",
+     "note": "Opposite of <b>quedarse sin</b>. Also 'to be left with'.",
+     "example": "Me quedé con el sombrero de mi padre.",
+     "speak": "Quedarse con algo.",
+     "chunks": [
+      "con algo"
+     ],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-012",
+     "front": "quedarse sin algo",
+     "gloss": "to run out of; to be left without",
+     "note": "Takes the thing directly, no article needed: <i>sin luz</i>, <i>sin dinero</i>.",
+     "example": "Me quedé sin forraje a media semana.",
+     "speak": "Quedarse sin algo.",
+     "chunks": [
+      "sin algo"
+     ],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-013",
+     "front": "quedarse dormido",
+     "gloss": "to fall asleep; to oversleep",
+     "note": "Both senses. <b>Dormirse</b> also covers both.",
+     "example": "Me quedé dormido y no ordeñé a tiempo.",
+     "speak": "Quedarse dormido.",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-014",
+     "front": "quedarse callado",
+     "gloss": "to go quiet; to say nothing",
+     "note": "<b>Quedarse</b> + adjetivo = to end up in a state.",
+     "example": "Cuando le pregunté por Nora, se quedó callado.",
+     "speak": "Quedarse callado.",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-015",
+     "front": "quedarse atrás",
+     "gloss": "to fall behind",
+     "note": "Literal and figurative — on a walk, or in life.",
+     "example": "No te quedes atrás, ya casi llegamos al valle.",
+     "speak": "Quedarse atrás.",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-016",
+     "front": "quedarse helado",
+     "gloss": "to be stunned",
+     "note": "Literally 'to be left frozen'. <b>Quedarse frío</b> works too.",
+     "example": "Me quedé helado cuando me dijo que se iba.",
+     "speak": "Quedarse helado.",
+     "chunks": [],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-017",
+     "front": "quedarse de a seis",
+     "gloss": "to be completely stunned",
+     "note": "Mexican, informal. Roughly 'left speechless'.",
+     "example": "Me quedé de a seis con la noticia.",
+     "speak": "Quedarse de a seis.",
+     "chunks": [
+      "de a seis"
+     ],
+     "tags": [
+      "quedar",
+      "quedarse",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-018",
+     "front": "quedar bien con alguien",
+     "gloss": "to get on someone's good side",
+     "note": "About the impression you make. Not the same as <b>caer bien</b>, which is about being liked.",
+     "example": "Le llevé flores a Rosa para quedar bien.",
+     "speak": "Quedar bien con alguien.",
+     "chunks": [
+      "con alguien",
+      "bien con alguien"
+     ],
+     "tags": [
+      "impresion",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-019",
+     "front": "quedar mal",
+     "gloss": "to let someone down; to look bad",
+     "note": "The flip side of quedar bien.",
+     "example": "Si no voy mañana, quedo mal con Vera.",
+     "speak": "Quedar mal.",
+     "chunks": [],
+     "tags": [
+      "impresion",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-020",
+     "front": "te queda bien",
+     "gloss": "it suits you; it fits you",
+     "note": "Clothes and haircuts. Indirect object: <i>me queda</i>, <i>te queda</i>.",
+     "example": "Ese sombrero te queda bien.",
+     "speak": "Te queda bien.",
+     "chunks": [
+      "bien"
+     ],
+     "tags": [
+      "impresion",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-021",
+     "front": "quedar en ridículo",
+     "gloss": "to end up looking foolish",
+     "note": "Fixed. <b>Dejar en ridículo</b> = to make someone else look foolish.",
+     "example": "Bailé en la fiesta y quedé en ridículo.",
+     "speak": "Quedar en ridículo.",
+     "chunks": [
+      "en ridículo"
+     ],
+     "tags": [
+      "impresion",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-022",
+     "front": "quedar en nada",
+     "gloss": "to come to nothing",
+     "note": "Used for plans and promises that evaporated.",
+     "example": "El invento de Darío quedó en nada.",
+     "speak": "Quedar en nada.",
+     "chunks": [
+      "en nada"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-023",
+     "front": "no queda más remedio",
+     "gloss": "there's no choice",
+     "note": "Slightly formal. Followed by <b>que</b> + infinitivo.",
+     "example": "No queda más remedio que vender la vaca.",
+     "speak": "No queda más remedio.",
+     "chunks": [
+      "más remedio"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-024",
+     "front": "no queda de otra",
+     "gloss": "there's no other way",
+     "note": "The everyday Mexican version of <b>no queda más remedio</b>.",
+     "example": "Llueve y hay que trabajar; no queda de otra.",
+     "speak": "No queda de otra.",
+     "chunks": [
+      "de otra"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-025",
+     "front": "queda por hacer",
+     "gloss": "it remains to be done",
+     "note": "<b>Quedar por</b> + infinitivo = still outstanding.",
+     "example": "Queda por arreglar el techo del establo.",
+     "speak": "Queda por hacer.",
+     "chunks": [
+      "por hacer"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-026",
+     "front": "queda pendiente",
+     "gloss": "it's still outstanding",
+     "note": "Common in work and in conversation.",
+     "example": "La plática con Carlos queda pendiente.",
+     "speak": "Queda pendiente.",
+     "chunks": [],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-027",
+     "front": "quedarse corto",
+     "gloss": "to fall short; to understate",
+     "note": "Also used when you underestimate something.",
+     "example": "Dije que era grande, pero me quedé corto.",
+     "speak": "Quedarse corto.",
+     "chunks": [],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-028",
+     "front": "quedar a deber",
+     "gloss": "to end up owing",
+     "note": "Mexican. <b>Quedar a deber</b> money, or a favor.",
+     "example": "Le quedé a deber a Leo por las semillas.",
+     "speak": "Quedar a deber.",
+     "chunks": [
+      "a deber"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-029",
+     "front": "quedarse en el aire",
+     "gloss": "to be left hanging",
+     "note": "For questions and plans nobody answered.",
+     "example": "Mi pregunta se quedó en el aire.",
+     "speak": "Quedarse en el aire.",
+     "chunks": [
+      "en el aire"
+     ],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-quedar-030",
+     "front": "donde nos quedamos",
+     "gloss": "where we left off",
+     "note": "As a question when resuming: <b>¿dónde nos quedamos?</b>",
+     "example": "Sigamos donde nos quedamos ayer.",
+     "speak": "Donde nos quedamos.",
+     "chunks": [],
+     "tags": [
+      "pendiente",
+      "quedar",
+      "deckdrill-demo"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "recetas",
+   "name": "Recetas",
+   "cards": [
+    {
+     "id": "demo-recetas-001",
+     "front": "si Rocío le hubiera dado su especia a Marco, el curry le habría salido el primer año",
+     "gloss": "if Rocío had given Marco her spice, his curry would have come out in year one",
+     "note": "Third conditional. <b>Salirle a alguien</b> = how a dish turns out for someone. <b>La especia</b> = spice.",
+     "example": "Rocío no la suelta hasta que te tiene confianza. Si Rocío le hubiera dado su especia a Marco, el curry le habría salido el primer año.",
+     "speak": "Si Rocío le hubiera dado su especia a Marco, el curry le habría salido el primer año.",
+     "chunks": [
+      "el primer año",
+      "el curry le habría salido el primer año",
+      "su especia a Marco, el curry le habría salido el primer año"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-002",
+     "front": "si Vera no le hubiera dado las fresas a Clara, se queda sin pastel",
+     "gloss": "if Vera hadn't given Clara the strawberries, she's left without a cake",
+     "note": "Negative <i>si</i>-clause with the result collapsed into the plain present, and <b>quedarse sin</b> = to be left without.",
+     "example": "Las tenía de sobra en el campo grande. Si Vera no le hubiera dado las fresas a Clara, se queda sin pastel.",
+     "speak": "Si Vera no le hubiera dado las fresas a Clara, se queda sin pastel.",
+     "chunks": [
+      "se queda sin pastel",
+      "las fresas a Clara, se queda sin pastel",
+      "no le hubiera dado las fresas a Clara, se queda sin pastel"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-003",
+     "front": "Tomás debió haberle llevado la leche a Rocío antes del gratinado",
+     "gloss": "Tomás should have taken Rocío the milk before the gratin",
+     "note": "<b>Debió haber</b> + participio = should have. <b>El gratinado</b> is a dish baked under a browned cheese topping.",
+     "example": "Se quedó esperando en la cocina toda la tarde. Tomás debió haberle llevado la leche a Rocío antes del gratinado.",
+     "speak": "Tomás debió haberle llevado la leche a Rocío antes del gratinado.",
+     "chunks": [
+      "antes del gratinado",
+      "la leche a Rocío antes del gratinado",
+      "debió haberle llevado la leche a Rocío antes del gratinado"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-004",
+     "front": "Leo pudo haberle vendido la mantequilla a Marisol y el omelette sale solo",
+     "gloss": "Leo could have sold Marisol the butter and the omelette makes itself",
+     "note": "<b>Pudo haber</b> + participio, with the result in the present. Careful: in Mexico <b>tortilla</b> means the corn kind, so this is an <b>omelette</b>.",
+     "example": "La traía en la carreta ese jueves. Leo pudo haberle vendido la mantequilla a Marisol y el omelette sale solo.",
+     "speak": "Leo pudo haberle vendido la mantequilla a Marisol y el omelette sale solo.",
+     "chunks": [
+      "sale solo",
+      "a Marisol y el omelette sale solo",
+      "la mantequilla a Marisol y el omelette sale solo"
+     ],
+     "tags": [
+      "aprender",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-005",
+     "front": "de haberle dado Germán las zanahorias a Rosa, el pastel le queda mejor",
+     "gloss": "had Germán given Rosa the carrots, her cake comes out better",
+     "note": "<b>De haber</b> + participio with the subject after it, and a present-tense result. <b>Quedarle</b> + adverb = how something turns out for someone.",
+     "example": "Tenía el huerto lleno y no dijo nada. De haberle dado Germán las zanahorias a Rosa, el pastel le queda mejor.",
+     "speak": "De haberle dado Germán las zanahorias a Rosa, el pastel le queda mejor.",
+     "chunks": [
+      "le queda mejor",
+      "el pastel le queda mejor",
+      "Germán las zanahorias a Rosa, el pastel le queda mejor"
+     ],
+     "tags": [
+      "aprender",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-006",
+     "front": "Martín le habría subido las papas a Vera si no se hubiera enfermado",
+     "gloss": "Martín would have taken Vera the potatoes up if he hadn't fallen ill",
+     "note": "Condicional compuesto with the <i>si</i>-clause after the result. <b>Subirle algo a alguien</b> = to take something up to someone.",
+     "example": "La olla llevaba dos días en la lumbre. Martín le habría subido las papas a Vera si no se hubiera enfermado.",
+     "speak": "Martín le habría subido las papas a Vera si no se hubiera enfermado.",
+     "chunks": [
+      "si no se hubiera enfermado",
+      "a Vera si no se hubiera enfermado",
+      "las papas a Vera si no se hubiera enfermado"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-007",
+     "front": "si Clara le hubiera dado un solo nabo a Martín, le salen los encurtidos",
+     "gloss": "if Clara had given Martín one single turnip, the pickles come out",
+     "note": "<b>Si</b> + pluscuamperfecto with the result in the present. <b>Un solo</b> = just one. <b>Los encurtidos</b> = pickles.",
+     "example": "No hacía falta nada más. Si Clara le hubiera dado un solo nabo a Martín, le salen los encurtidos.",
+     "speak": "Si Clara le hubiera dado un solo nabo a Martín, le salen los encurtidos.",
+     "chunks": [
+      "le salen los encurtidos",
+      "nabo a Martín, le salen los encurtidos",
+      "un solo nabo a Martín, le salen los encurtidos"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-008",
+     "front": "Gabriel tendría que haberle llevado los champiñones a Iván, como habían quedado",
+     "gloss": "Gabriel should have taken Iván the mushrooms, the way they'd agreed",
+     "note": "<b>Tendría que haber</b> + participio = should have, and <b>quedar en/de</b> = to agree on something.",
+     "example": "Los juntó en la colina y se los quedó. Gabriel tendría que haberle llevado los champiñones a Iván, como habían quedado.",
+     "speak": "Gabriel tendría que haberle llevado los champiñones a Iván, como habían quedado.",
+     "chunks": [
+      "como habían quedado",
+      "los champiñones a Iván, como habían quedado",
+      "que haberle llevado los champiñones a Iván, como habían quedado"
+     ],
+     "tags": [
+      "recetas",
+      "deckdrill-demo",
+      "utensilios"
+     ]
+    },
+    {
+     "id": "demo-recetas-009",
+     "front": "si Carlos le hubiera pasado el pescado a Elena, el sashimi sale sin más",
+     "gloss": "if Carlos had passed Elena the fish, the sashimi comes out with nothing else",
+     "note": "The same collapse into the present. <b>Sin más</b> = with nothing else, just like that.",
+     "example": "Lo sacó del arroyo esa misma mañana. Si Carlos le hubiera pasado el pescado a Elena, el sashimi sale sin más.",
+     "speak": "Si Carlos le hubiera pasado el pescado a Elena, el sashimi sale sin más.",
+     "chunks": [
+      "el sashimi sale sin más",
+      "a Elena, el sashimi sale sin más",
+      "el pescado a Elena, el sashimi sale sin más"
+     ],
+     "tags": [
+      "recetas",
+      "deckdrill-demo",
+      "utensilios"
+     ]
+    },
+    {
+     "id": "demo-recetas-010",
+     "front": "Mauro pudo haberle dado los camotes a Iván y la sopa queda lista",
+     "gloss": "Mauro could have given Iván the sweet potatoes and the soup is ready",
+     "note": "<b>Pudo haber</b> + participio, with the result in the present. <b>El camote</b> = sweet potato; Spain says <b>la batata</b> or <b>el boniato</b>.",
+     "example": "Se los había llevado de la despensa de todos modos. Mauro pudo haberle dado los camotes a Iván y la sopa queda lista.",
+     "speak": "Mauro pudo haberle dado los camotes a Iván y la sopa queda lista.",
+     "chunks": [
+      "queda lista",
+      "a Iván y la sopa queda lista",
+      "los camotes a Iván y la sopa queda lista"
+     ],
+     "tags": [
+      "recetas",
+      "deckdrill-demo",
+      "utensilios"
+     ]
+    },
+    {
+     "id": "demo-recetas-011",
+     "front": "Rodrigo ya debería haberle llevado las uvas a Marisol para no quedarle mal",
+     "gloss": "Rodrigo should have taken Marisol the grapes by now so as not to let her down",
+     "note": "<b>Debería haber</b> + participio, and <b>quedarle mal a alguien</b> = to let someone down. In Mexico a fruit pie is a <b>pay</b>.",
+     "example": "Lleva tres días con la bolsa en el bar. Rodrigo ya debería haberle llevado las uvas a Marisol para no quedarle mal.",
+     "speak": "Rodrigo ya debería haberle llevado las uvas a Marisol para no quedarle mal.",
+     "chunks": [
+      "para no quedarle mal",
+      "a Marisol para no quedarle mal",
+      "ya debería haberle llevado las uvas a Marisol para no quedarle mal"
+     ],
+     "tags": [
+      "recetas",
+      "deckdrill-demo",
+      "utensilios"
+     ]
+    },
+    {
+     "id": "demo-recetas-012",
+     "front": "si Nadia no le hubiera llevado el pescado a Gerardo, el guiso queda en nada",
+     "gloss": "if Nadia hadn't taken Gerardo the fish, the stew comes to nothing",
+     "note": "Negative <i>si</i>-clause with a present result, and <b>quedar en nada</b> = to come to nothing. <b>El guiso</b> = stew.",
+     "example": "Llegó al bar con la caña todavía mojada. Si Nadia no le hubiera llevado el pescado a Gerardo, el guiso queda en nada.",
+     "speak": "Si Nadia no le hubiera llevado el pescado a Gerardo, el guiso queda en nada.",
+     "chunks": [
+      "el guiso queda en nada",
+      "el pescado a Gerardo, el guiso queda en nada",
+      "no le hubiera llevado el pescado a Gerardo, el guiso queda en nada"
+     ],
+     "tags": [
+      "recetas",
+      "deckdrill-demo",
+      "utensilios"
+     ]
+    },
+    {
+     "id": "demo-recetas-013",
+     "front": "si Ana le hubiera dado los huevos a Carmen, el omelette ya le habría quedado",
+     "gloss": "if Ana had given Carmen the eggs, her omelette would have turned out by now",
+     "note": "<b>Quedarle a alguien</b> = how something turns out for someone. In Mexico <b>tortilla</b> means the corn kind, so this is an <b>omelette</b>.",
+     "example": "Los tenía en la canasta desde la mañana. Si Ana le hubiera dado los huevos a Carmen, el omelette ya le habría quedado.",
+     "speak": "Si Ana le hubiera dado los huevos a Carmen, el omelette ya le habría quedado.",
+     "chunks": [
+      "ya le habría quedado",
+      "a Carmen, el omelette ya le habría quedado",
+      "los huevos a Carmen, el omelette ya le habría quedado"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-014",
+     "front": "de no haberle hecho Pablo el sartén a Marco, no habría frito nada en dos años",
+     "gloss": "if Pablo hadn't made Marco the frying pan, he wouldn't have fried anything in two years",
+     "note": "<b>De no haber</b> + participio + condicional compuesto. In Mexico it is <b>el sartén</b>; Spain says <b>la sartén</b>.",
+     "example": "Se lo trabajó en el taller sin cobrarle. De no haberle hecho Pablo el sartén a Marco, no habría frito nada en dos años.",
+     "speak": "De no haberle hecho Pablo el sartén a Marco, no habría frito nada en dos años.",
+     "chunks": [
+      "nada en dos años",
+      "no habría frito nada en dos años",
+      "Pablo el sartén a Marco, no habría frito nada en dos años"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-015",
+     "front": "Herrera no debió llevarle el helado a Nora solo por quedar bien",
+     "gloss": "Herrera shouldn't have taken Nora the ice cream just to make a good impression",
+     "note": "<b>No debió</b> + infinitivo, with <i>haber</i> dropped. <b>Quedar bien</b> = to make a good impression, which isn't the same as <b>caer bien</b>.",
+     "example": "Con ese frío ella ni lo probó. Herrera no debió llevarle el helado a Nora solo por quedar bien.",
+     "speak": "Herrera no debió llevarle el helado a Nora solo por quedar bien.",
+     "chunks": [
+      "por quedar bien",
+      "a Nora solo por quedar bien",
+      "el helado a Nora solo por quedar bien"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-016",
+     "front": "Simón le habría dado las uvas a Rosa sin que se lo pidiera",
+     "gloss": "Simón would have given Rosa the grapes without her asking",
+     "note": "<b>Habría</b> + participio, then <b>sin que</b> + imperfecto de subjuntivo because the subject changes.",
+     "example": "Las tenía cortadas desde la mañana. Simón le habría dado las uvas a Rosa sin que se lo pidiera.",
+     "speak": "Simón le habría dado las uvas a Rosa sin que se lo pidiera.",
+     "chunks": [
+      "sin que se lo pidiera",
+      "a Rosa sin que se lo pidiera",
+      "las uvas a Rosa sin que se lo pidiera"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-017",
+     "front": "a Lucía más le habría valido darle los jitomates a Rosa",
+     "gloss": "Lucía would have been better off giving Rosa the tomatoes",
+     "note": "<b>Más le habría valido</b> + infinitivo = someone would have been better off. In much of Mexico the red one is <b>jitomate</b>.",
+     "example": "Se le echaron a perder en la ventana. A Lucía más le habría valido darle los jitomates a Rosa.",
+     "speak": "A Lucía más le habría valido darle los jitomates a Rosa.",
+     "chunks": [
+      "los jitomates a Rosa",
+      "darle los jitomates a Rosa",
+      "más le habría valido darle los jitomates a Rosa"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-018",
+     "front": "a Hugo le hubiera gustado que Beto no se quedara corto con el maíz",
+     "gloss": "Hugo would have liked Beto not to come up short on the corn",
+     "note": "<b>Hubiera gustado</b> is the counterfactual form of <b>gustar</b>; <b>se quedara</b> is subjunctive because <i>que</i> introduces a new subject. <b>Quedarse corto</b> = to come up short.",
+     "example": "Se quedó mirando el plato a medias. A Hugo le hubiera gustado que Beto no se quedara corto con el maíz.",
+     "speak": "A Hugo le hubiera gustado que Beto no se quedara corto con el maíz.",
+     "chunks": [
+      "corto con el maíz",
+      "no se quedara corto con el maíz",
+      "que Beto no se quedara corto con el maíz"
+     ],
+     "tags": [
+      "recetas",
+      "sazon",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-019",
+     "front": "de no haberle dado Darío el champiñón a Carlos, no le sale el curry de hongos",
+     "gloss": "if Darío hadn't given Carlos the mushroom, his mushroom curry doesn't come out",
+     "note": "<b>De no haber</b> + participio, present result. <b>Salirle a alguien</b> = how a dish turns out for someone. <b>Los hongos</b> = mushrooms.",
+     "example": "Lo sacó de su propio invernadero. De no haberle dado Darío el champiñón a Carlos, no le sale el curry de hongos.",
+     "speak": "De no haberle dado Darío el champiñón a Carlos, no le sale el curry de hongos.",
+     "chunks": [
+      "el curry de hongos",
+      "no le sale el curry de hongos",
+      "Darío el champiñón a Carlos, no le sale el curry de hongos"
+     ],
+     "tags": [
+      "recetas",
+      "sazon",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-020",
+     "front": "Carmen no tenía que haberle dado a Beto los huevos que le quedaban",
+     "gloss": "Carmen shouldn't have given Beto the eggs she had left",
+     "note": "Imperfect <b>tenía que</b> + haber = should have, and <b>quedarle a alguien</b> = to have left: los huevos que le quedaban.",
+     "example": "Con uno bastaba para el pastel. Carmen no tenía que haberle dado a Beto los huevos que le quedaban.",
+     "speak": "Carmen no tenía que haberle dado a Beto los huevos que le quedaban.",
+     "chunks": [
+      "que le quedaban",
+      "a Beto los huevos que le quedaban",
+      "que haberle dado a Beto los huevos que le quedaban"
+     ],
+     "tags": [
+      "recetas",
+      "sazon",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-021",
+     "front": "ya era hora de que Iván le diera el queso a Rocío para el gratinado",
+     "gloss": "it was about time Iván gave Rocío the cheese for the gratin",
+     "note": "<b>Ya era hora de que</b> + imperfecto de subjuntivo. <b>El gratinado</b> is a dish baked under a browned cheese topping.",
+     "example": "Llevaba semanas madurando en la bodega. Ya era hora de que Iván le diera el queso a Rocío para el gratinado.",
+     "speak": "Ya era hora de que Iván le diera el queso a Rocío para el gratinado.",
+     "chunks": [
+      "a Rocío para el gratinado",
+      "le diera el queso a Rocío para el gratinado",
+      "de que Iván le diera el queso a Rocío para el gratinado"
+     ],
+     "tags": [
+      "platillos",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-022",
+     "front": "a lo mejor a Marisol le hubiera ido mejor dándole los duraznos a Gerardo",
+     "gloss": "maybe Marisol would have been better off giving Gerardo the peaches",
+     "note": "<b>A lo mejor</b> + <b>hubiera</b> turns it counterfactual; <b>irle a alguien</b> = how things go for someone.",
+     "example": "Se quedó sin postre esa noche. A lo mejor a Marisol le hubiera ido mejor dándole los duraznos a Gerardo.",
+     "speak": "A lo mejor a Marisol le hubiera ido mejor dándole los duraznos a Gerardo.",
+     "chunks": [
+      "los duraznos a Gerardo",
+      "mejor dándole los duraznos a Gerardo",
+      "a Marisol le hubiera ido mejor dándole los duraznos a Gerardo"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-023",
+     "front": "aunque hubiera querido negarse, a Marco no le quedaba de otra que cocinar veintitrés platillos",
+     "gloss": "even if he'd wanted to refuse, Marco had no choice but to cook twenty-three dishes",
+     "note": "<b>Aunque</b> + pluscuamperfecto de subjuntivo, and <b>no quedar de otra</b> = to have no alternative, very Mexican. <b>El platillo</b> = dish.",
+     "example": "Era la boda de medio valle y nadie más sabía cocinar. Aunque hubiera querido negarse, a Marco no le quedaba de otra que cocinar veintitrés platillos.",
+     "speak": "Aunque hubiera querido negarse, a Marco no le quedaba de otra que cocinar veintitrés platillos.",
+     "chunks": [
+      "que cocinar veintitrés platillos",
+      "no le quedaba de otra que cocinar veintitrés platillos",
+      "a Marco no le quedaba de otra que cocinar veintitrés platillos"
+     ],
+     "tags": [
+      "platillos",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-024",
+     "front": "si Marco hubiera respetado el orden, el platillo no le queda crudo",
+     "gloss": "if Marco had respected the order, his dish doesn't come out raw",
+     "note": "The collapse into the present again, and <b>quedar</b> + adjective = how something turns out: <i>queda crudo, queda seco, queda aguado</i>.",
+     "example": "Tenía todo lo necesario sobre la mesa. Si Marco hubiera respetado el orden, el platillo no le queda crudo.",
+     "speak": "Si Marco hubiera respetado el orden, el platillo no le queda crudo.",
+     "chunks": [
+      "no le queda crudo",
+      "el platillo no le queda crudo",
+      "hubiera respetado el orden, el platillo no le queda crudo"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-025",
+     "front": "sin la especia de Rocío, a nadie le saldría un curry en todo el valle",
+     "gloss": "without Rocío's spice, nobody in the whole valley would get a curry",
+     "note": "<b>Sin</b> + noun standing in for a whole <i>si</i>-clause.",
+     "example": "Nadie más sabe prepararla. Sin la especia de Rocío, a nadie le saldría un curry en todo el valle.",
+     "speak": "Sin la especia de Rocío, a nadie le saldría un curry en todo el valle.",
+     "chunks": [
+      "en todo el valle",
+      "le saldría un curry en todo el valle",
+      "a nadie le saldría un curry en todo el valle"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-026",
+     "front": "aunque no le quede nada en la despensa, Iván la vuelve a llenar",
+     "gloss": "even if he has nothing left in the pantry, Iván fills it up again",
+     "note": "<b>Aunque</b> + present subjunctive with a present result, and <b>no quedarle nada a alguien</b> = to have nothing left. Compare <b>quedarse sin</b>.",
+     "example": "Cocinan para medio valle y nunca falta nada. Aunque no le quede nada en la despensa, Iván la vuelve a llenar.",
+     "speak": "Aunque no le quede nada en la despensa, Iván la vuelve a llenar.",
+     "chunks": [
+      "Iván la vuelve a llenar",
+      "en la despensa, Iván la vuelve a llenar",
+      "nada en la despensa, Iván la vuelve a llenar"
+     ],
+     "tags": [
+      "platillos",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-027",
+     "front": "quién iba a decirle a Marco que las entradas le quedarían pendientes tanto tiempo",
+     "gloss": "who would have thought the starters would stay unfinished for Marco for so long",
+     "note": "<b>Quién iba a decirle a alguien que</b> + condicional = who'd have thought. <b>Quedar pendiente</b> = to stay unresolved. <b>Las entradas</b> are starters, not main courses (<b>los platos fuertes</b>).",
+     "example": "Las dejó para después del plato fuerte. Quién iba a decirle a Marco que las entradas le quedarían pendientes tanto tiempo.",
+     "speak": "Quién iba a decirle a Marco que las entradas le quedarían pendientes tanto tiempo.",
+     "chunks": [
+      "le quedarían pendientes tanto tiempo",
+      "que las entradas le quedarían pendientes tanto tiempo",
+      "a Marco que las entradas le quedarían pendientes tanto tiempo"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-028",
+     "front": "a Clara le habría bastado un solo nabo para los encurtidos",
+     "gloss": "one single turnip would have been enough for Clara's pickles",
+     "note": "<b>Bastarle a alguien</b> in the condicional compuesto. The subject is the turnip, not Clara. <b>Los encurtidos</b> = pickles.",
+     "example": "Ni horno ni sartén ni nada. A Clara le habría bastado un solo nabo para los encurtidos.",
+     "speak": "A Clara le habría bastado un solo nabo para los encurtidos.",
+     "chunks": [
+      "para los encurtidos",
+      "un solo nabo para los encurtidos",
+      "le habría bastado un solo nabo para los encurtidos"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-029",
+     "front": "si Iván hubiera sembrado más camotes, ya tendría la sopa hecha",
+     "gloss": "if Iván had planted more sweet potatoes, he'd have the soup made by now",
+     "note": "Mixed conditional with <b>ya</b>: the planting is past, the missing soup is now.",
+     "example": "Sembró media hilera y se quedó corto. Si Iván hubiera sembrado más camotes, ya tendría la sopa hecha.",
+     "speak": "Si Iván hubiera sembrado más camotes, ya tendría la sopa hecha.",
+     "chunks": [
+      "la sopa hecha",
+      "ya tendría la sopa hecha",
+      "hubiera sembrado más camotes, ya tendría la sopa hecha"
+     ],
+     "tags": [
+      "conseguir",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    },
+    {
+     "id": "demo-recetas-030",
+     "front": "Rocío habría perdido todas las recetas si no se las hubiera aprendido",
+     "gloss": "Rocío would have lost every recipe if she hadn't learned them by heart",
+     "note": "Condicional compuesto with the <i>si</i>-clause in the pluscuamperfecto de subjuntivo. <b>Aprenderse algo</b> = to learn something by heart.",
+     "example": "Por eso cocina siempre de memoria. Rocío habría perdido todas las recetas si no se las hubiera aprendido.",
+     "speak": "Rocío habría perdido todas las recetas si no se las hubiera aprendido.",
+     "chunks": [
+      "si no se las hubiera aprendido",
+      "las recetas si no se las hubiera aprendido",
+      "todas las recetas si no se las hubiera aprendido"
+     ],
+     "tags": [
+      "cocinar",
+      "recetas",
+      "deckdrill-demo"
+     ]
+    }
+   ]
+  }
+ ]
+}

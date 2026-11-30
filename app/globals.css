@@ -1,0 +1,365 @@
+@import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk/wght.css";
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/newsreader/opsz-italic.css";
+
+:root {
+  --paper: #e7ece4;
+  --paper-2: #dde4da;
+  --panel: #f6f8f4;
+  --ink: #1e2a2b;
+  --ink-2: #3c4a49;
+  --slate: #586863;
+  --rule: #c5cfc4;
+  --rule-strong: #9fada3;
+  --pine: #2e5b4f;
+  --pine-hover: #24493f;
+  --pine-ink: #f3f6f1;
+  --pine-soft: #d5e3dc;
+  --reel: #e8b931;
+  --reel-hover: #dcab1f;
+  --reel-ink: #1e2a2b;
+  --reel-soft: #f6e9bf;
+  --danger: #9b2c2c;
+  --danger-soft: #f4dfdc;
+  --shadow: 0 1px 2px rgb(30 42 43 / 0.06), 0 8px 24px -12px rgb(30 42 43 / 0.18);
+
+  /* Drill strip. Validated together for colorblind separation against --panel, light and dark. */
+  --seg-you: #c98500;
+  --seg-say: #0a8a68;
+  --seg-chunk: #3d74d6;
+  --seg-cue: #b84a78;
+
+  /* Roadmap levels, A1 to C1. */
+  --lv-a1: #0e7f7c;
+  --lv-a2: #2f68c4;
+  --lv-b1: #7349c2;
+  --lv-b2: #c0462b;
+  --lv-c1: #946806;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141a1a;
+    --paper-2: #1b2322;
+    --panel: #1d2625;
+    --ink: #e2e8e0;
+    --ink-2: #c3ccc4;
+    --slate: #93a29c;
+    --rule: #2f3b3a;
+    --rule-strong: #4c5c5a;
+    --pine: #7fb6a3;
+    --pine-hover: #94c5b4;
+    --pine-ink: #10201b;
+    --pine-soft: #22352f;
+    --reel: #e8b931;
+    --reel-hover: #f0c850;
+    --reel-ink: #1a1a12;
+    --reel-soft: #3a3217;
+    --danger: #f08b8b;
+    --danger-soft: #3a2222;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+
+    --seg-you: #b98a00;
+    --seg-say: #10a07c;
+    --seg-chunk: #5b8ae0;
+    --seg-cue: #d0668f;
+
+    --lv-a1: #3cc3be;
+    --lv-a2: #6ea1f0;
+    --lv-b1: #ad8bef;
+    --lv-b2: #f0805f;
+    --lv-c1: #e0b24a;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-slate: var(--slate);
+  --color-rule: var(--rule);
+  --color-rule-strong: var(--rule-strong);
+  --color-pine: var(--pine);
+  --color-pine-ink: var(--pine-ink);
+  --color-pine-soft: var(--pine-soft);
+  --color-reel: var(--reel);
+  --color-reel-ink: var(--reel-ink);
+  --color-reel-soft: var(--reel-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --shadow-lift: var(--shadow);
+  --color-seg-you: var(--seg-you);
+  --color-seg-say: var(--seg-say);
+  --color-seg-chunk: var(--seg-chunk);
+  --color-seg-cue: var(--seg-cue);
+  --font-sans: "Schibsted Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-target: "Newsreader Variable", Georgia, serif;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.55;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* Target-language text is always set in the serif. */
+@layer components {
+  .target {
+    font-family: var(--font-target);
+    font-optical-sizing: auto;
+    line-height: 1.4;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 2px;
+}
+
+a:not([class]) { text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.link { color: var(--pine); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.link:hover { color: var(--ink); }
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+
+/* Tabular figures keep clocks and counts from jittering as they change. */
+.nums { font-variant-numeric: tabular-nums; }
+
+/* In a layer so Tailwind utilities on an element can override these. */
+@layer components {
+.field {
+  width: 100%;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 0.5rem 0.7rem;
+  font: inherit;
+  transition: border-color 0.12s;
+}
+.field:hover { border-color: var(--rule-strong); }
+.field:focus-visible { outline-offset: 0; border-color: var(--pine); }
+.field::placeholder { color: var(--slate); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  padding: 0.55rem 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+  border: 1px solid var(--rule-strong);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.12s, border-color 0.12s, transform 0.08s;
+}
+.btn:hover:not(:disabled) { background: var(--paper-2); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn-sm { padding: 0.35rem 0.8rem; font-size: 0.875rem; }
+.btn-primary { background: var(--reel); color: var(--reel-ink); border-color: var(--reel); }
+.btn-primary:hover:not(:disabled) { background: var(--reel-hover); border-color: var(--reel-hover); }
+.btn-pine { background: var(--pine); color: var(--pine-ink); border-color: var(--pine); }
+.btn-pine:hover:not(:disabled) { background: var(--pine-hover); border-color: var(--pine-hover); }
+
+/* Small square controls: play, remove, expand. */
+.icon-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: background-color 0.12s, color 0.12s;
+}
+.icon-btn:hover:not(:disabled) { background: var(--paper-2); color: var(--ink); }
+.icon-btn:disabled { opacity: 0.4; cursor: default; }
+.icon-btn[aria-pressed="true"] { background: var(--pine); color: var(--pine-ink); }
+
+.panel {
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  background: var(--paper-2);
+  color: var(--ink-2);
+}
+.badge-pine { background: var(--pine-soft); color: var(--ink); }
+.badge-reel { background: var(--reel-soft); color: var(--ink); }
+
+/* Pick one of a few: sources, filters. */
+.segmented {
+  display: flex;
+  gap: 0.15rem;
+  border-radius: 10px;
+  padding: 0.2rem;
+  background: var(--paper-2);
+}
+.segmented > button, .segmented > a {
+  flex: 1 1 auto;
+  border-radius: 8px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.segmented > button:hover, .segmented > a:hover { color: var(--ink); }
+.segmented > [aria-selected="true"], .segmented > [aria-pressed="true"], .segmented > [aria-current="page"] {
+  background: var(--panel);
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.12);
+}
+
+/* A choice that takes up a card: drill styles, card audio, card sources. */
+.choice {
+  display: block;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--panel);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+.choice:hover { border-color: var(--rule-strong); }
+.choice:has(input:checked), .choice[aria-selected="true"] { border-color: var(--pine); box-shadow: inset 0 0 0 1px var(--pine); }
+.choice:has(input:focus-visible) { outline: 2px solid var(--pine); outline-offset: 2px; }
+.choice:has(input:disabled) { opacity: 0.55; cursor: default; }
+
+input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color: var(--pine); }
+
+/* An inline-editable table cell: quiet until you point at it. */
+.cell {
+  display: block;
+  width: 100%;
+  resize: none;
+  field-sizing: content;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  padding: 0.25rem 0.45rem;
+  color: var(--ink);
+  font: inherit;
+}
+.cell:hover { background: var(--paper-2); }
+.cell:focus-visible { outline-offset: 0; background: var(--paper); border-color: var(--pine); }
+.cell.target { font-family: var(--font-target); line-height: 1.35; }
+@supports not (field-sizing: content) {
+  .cell { min-height: 3.2em; }
+}
+
+/* Long decks: let the browser skip laying out rows that are off screen. */
+.lazy-row { content-visibility: auto; contain-intrinsic-size: auto 3.5rem; }
+
+.meter {
+  height: 0.375rem;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--paper-2);
+}
+.meter > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--pine);
+  transition: width 0.2s;
+}
+
+/* Drill strip segments. Slowed lines keep the sentence's hue, striped. */
+.strip-you { background: var(--seg-you); }
+.strip-say { background: var(--seg-say); }
+.strip-chunk { background: var(--seg-chunk); }
+.strip-cue { background: var(--seg-cue); }
+.strip-slow { background: repeating-linear-gradient(135deg, var(--seg-say) 0 2px, transparent 2px 4px); box-shadow: inset 0 0 0 1px var(--seg-say); }
+.strip-rest { background: transparent; }
+
+/* Disclosure rows with a chevron of our own. */
+details.disclose > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; cursor: pointer; list-style: none; }
+details.disclose > summary::-webkit-details-marker { display: none; }
+details.disclose > summary::after {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.2rem;
+  border-right: 2px solid var(--slate);
+  border-bottom: 2px solid var(--slate);
+  transform: rotate(45deg) translate(-2px, -2px);
+  transition: transform 0.15s;
+}
+details.disclose[open] > summary::after { transform: rotate(-135deg) translate(-2px, -2px); }
+
+/* Inputs that hold target-language text keep the serif (.field resets font). */
+.field.target { font-family: var(--font-target); }
+}
+
+/* Audio players pick up the page's light or dark scheme. */
+audio { color-scheme: light; border-radius: 999px; height: 2.5rem; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) audio { color-scheme: dark; }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(0.35em); }
+  to { opacity: 1; transform: none; }
+}
+.rise { animation: rise 0.5s ease-out both; }
+
+/* The hero's "your turn" bar: fills over a speaking pause, rests, and repeats. */
+@keyframes fill-pause {
+  0%, 30% { width: 0; }
+  75%, 100% { width: 100%; }
+}
+.fill-pause { animation: fill-pause 4.5s ease-in-out 1.6s infinite both; }
+
+@keyframes pulse-rec {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.pulse { animation: pulse-rec 1.2s ease-in-out infinite; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+.spin { animation: spin 0.8s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .pulse { animation: none; }
+  .fill-pause { animation: none; width: 60%; }
+  .btn, .meter > span { transition: none; }
+}
+

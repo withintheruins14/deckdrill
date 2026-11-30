@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+_src
+desktop/node_modules
+desktop/dist
+desktop/release
+_to_delete
+.DS_Store
