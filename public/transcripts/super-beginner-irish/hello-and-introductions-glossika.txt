@@ -1,0 +1,237 @@
+========================================================================
+Super Beginner Irish · Hello and Introductions
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → Irish
+Level:    Pre-A1 (everyday spoken Irish (An Caighdeán Oifigiúil spelling))
+Video:    https://youtu.be/y_xu_K6W_gs
+Pimsleur: https://youtu.be/BBzby1ACZFM
+Short:    https://youtube.com/shorts/T2vJjdfKCbI
+Series:   https://www.deckdrill.app/transcripts/super-beginner-irish
+
+Learn 30 everyday Irish expressions for saying hello in Galway and the
+Gaeltacht, from "Dia duit" and "Conas atá an aimsir?" to "Is as Gaillimh
+mé", "Deas bualadh leat" and "Slán go fóill".
+
+The sentences (30)
+------------------
+
+ 1. Dia duit!
+    Hello!
+    Key expression: Dia duit — Hello (to one)
+
+ 2. Dia daoibh!
+    Hello, everyone!
+    Key expression: Dia daoibh — Hello (to several)
+
+ 3. Dia duit, a Sheáin!
+    Hello, Seán!
+    Key expression: Dia duit — Hello
+
+ 4. Dia is Muire duit!
+    Hello to you too!
+    Key expression: Dia is Muire duit — Hello (reply)
+
+ 5. Maidin mhaith!
+    Good morning!
+    Key expression: Maidin mhaith — Good morning
+
+ 6. Maidin mhaith, a Mháire!
+    Good morning, Máire!
+    Key expression: Maidin mhaith — Good morning
+
+ 7. Conas atá tú?
+    How are you?
+    Key expression: Conas atá — How is / are
+
+ 8. Conas atá sibh?
+    How are you all?
+    Key expression: Conas atá — How is / are
+
+ 9. Conas atá an aimsir?
+    How is the weather?
+    Key expression: Conas atá — How is / are
+
+10. Tá mé go maith.
+    I'm fine.
+    Key expression: go maith — well, fine
+
+11. Tá muid go maith.
+    We're fine.
+    Key expression: go maith — well, fine
+
+12. Go raibh maith agat.
+    Thank you.
+    Key expression: Go raibh maith agat — Thank you
+
+13. Cad is ainm duit?
+    What's your name?
+    Key expression: Cad is ainm — What's the name
+
+14. Cad is ainm don mhadra?
+    What's the dog's name?
+    Key expression: Cad is ainm — What's the name
+
+15. Is mise Seán.
+    I'm Seán.
+    Key expression: Is mise — I am
+
+16. Is mise Máire.
+    I'm Máire.
+    Key expression: Is mise — I am
+
+17. Bran is ainm don mhadra.
+    The dog's name is Bran.
+    Key expression: is ainm — is the name
+
+18. Cad as duit?
+    Where are you from?
+    Key expression: Cad as — From where
+
+19. Cad as daoibh?
+    Where are you all from?
+    Key expression: Cad as — From where
+
+20. Is as Gaillimh mé.
+    I'm from Galway.
+    Key expression: Is as — I'm from
+
+21. Is as Corcaigh mé.
+    I'm from Cork.
+    Key expression: Is as — I'm from
+
+22. Is as Meiriceá mé.
+    I'm from America.
+    Key expression: Is as — I'm from
+
+23. Deas bualadh leat.
+    Nice to meet you.
+    Key expression: Deas bualadh leat — Nice to meet you
+
+24. Deas bualadh libh.
+    Nice to meet you all.
+    Key expression: Deas bualadh libh — Nice meeting you all
+
+25. Slán!
+    Goodbye!
+    Key expression: Slán — Goodbye
+
+26. Slán, a Mháire!
+    Goodbye, Máire!
+    Key expression: Slán — Goodbye
+
+27. Slán go fóill!
+    Bye for now!
+    Key expression: Slán go fóill — Bye for now
+
+28. Uisce, le do thoil.
+    Water, please.
+    Key expression: le do thoil — please
+
+29. Tae, le do thoil.
+    Tea, please.
+    Key expression: le do thoil — please
+
+30. Go raibh maith agaibh.
+    Thank you all.
+    Key expression: Go raibh maith agaibh — Thank you all
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · GA = Irish
+
+00:04  EN  Hello!
+00:04  GA  Dia duit!
+00:06  GA  Dia duit!
+00:08  EN  Hello, everyone!
+00:09  GA  Dia daoibh!
+00:11  GA  Dia daoibh!
+00:12  EN  Hello, Seán!
+00:14  GA  Dia duit, a Sheáin!
+00:15  GA  Dia duit, a Sheáin!
+00:18  EN  Hello to you too!
+00:20  GA  Dia is Muire duit!
+00:22  GA  Dia is Muire duit!
+00:24  EN  Good morning!
+00:26  GA  Maidin mhaith!
+00:27  GA  Maidin mhaith!
+00:29  EN  Good morning, Máire!
+00:30  GA  Maidin mhaith, a Mháire!
+00:32  GA  Maidin mhaith, a Mháire!
+00:35  EN  How are you?
+00:36  GA  Conas atá tú?
+00:38  GA  Conas atá tú?
+00:40  EN  How are you all?
+00:41  GA  Conas atá sibh?
+00:43  GA  Conas atá sibh?
+00:45  EN  How is the weather?
+00:47  GA  Conas atá an aimsir?
+00:48  GA  Conas atá an aimsir?
+00:51  EN  I'm fine.
+00:52  GA  Tá mé go maith.
+00:53  GA  Tá mé go maith.
+00:55  EN  We're fine.
+00:56  GA  Tá muid go maith.
+00:58  GA  Tá muid go maith.
+01:00  EN  Thank you.
+01:01  GA  Go raibh maith agat.
+01:03  GA  Go raibh maith agat.
+01:05  EN  What's your name?
+01:06  GA  Cad is ainm duit?
+01:08  GA  Cad is ainm duit?
+01:10  EN  What's the dog's name?
+01:12  GA  Cad is ainm don mhadra?
+01:14  GA  Cad is ainm don mhadra?
+01:17  EN  I'm Seán.
+01:18  GA  Is mise Seán.
+01:19  GA  Is mise Seán.
+01:22  EN  I'm Máire.
+01:23  GA  Is mise Máire.
+01:24  GA  Is mise Máire.
+01:27  EN  The dog's name is Bran.
+01:29  GA  Bran is ainm don mhadra.
+01:31  GA  Bran is ainm don mhadra.
+01:33  EN  Where are you from?
+01:35  GA  Cad as duit?
+01:36  GA  Cad as duit?
+01:39  EN  Where are you all from?
+01:40  GA  Cad as daoibh?
+01:41  GA  Cad as daoibh?
+01:43  EN  I'm from Galway.
+01:45  GA  Is as Gaillimh mé.
+01:47  GA  Is as Gaillimh mé.
+01:49  EN  I'm from Cork.
+01:50  GA  Is as Corcaigh mé.
+01:52  GA  Is as Corcaigh mé.
+01:54  EN  I'm from America.
+01:55  GA  Is as Meiriceá mé.
+01:57  GA  Is as Meiriceá mé.
+02:00  EN  Nice to meet you.
+02:01  GA  Deas bualadh leat.
+02:02  GA  Deas bualadh leat.
+02:05  EN  Nice to meet you all.
+02:06  GA  Deas bualadh libh.
+02:08  GA  Deas bualadh libh.
+02:11  EN  Goodbye!
+02:12  GA  Slán!
+02:13  GA  Slán!
+02:14  EN  Goodbye, Máire!
+02:16  GA  Slán, a Mháire!
+02:18  GA  Slán, a Mháire!
+02:20  EN  Bye for now!
+02:21  GA  Slán go fóill!
+02:23  GA  Slán go fóill!
+02:25  EN  Water, please.
+02:27  GA  Uisce, le do thoil.
+02:28  GA  Uisce, le do thoil.
+02:31  EN  Tea, please.
+02:33  GA  Tae, le do thoil.
+02:34  GA  Tae, le do thoil.
+02:36  EN  Thank you all.
+02:38  GA  Go raibh maith agaibh.
+02:39  GA  Go raibh maith agaibh.
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

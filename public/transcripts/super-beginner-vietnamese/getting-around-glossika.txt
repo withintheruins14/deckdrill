@@ -1,0 +1,386 @@
+========================================================================
+Super Beginner Vietnamese · Getting Around
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → Vietnamese
+Level:    Pre-A1 (everyday spoken Northern (Hanoi) Vietnamese)
+Video:    https://youtu.be/m4YyUC89iAA
+Pimsleur: https://youtu.be/sR5k2niEh1Q
+Series:   https://www.deckdrill.app/transcripts/super-beginner-vietnamese
+
+Learn 30 everyday Vietnamese expressions on the streets of Hanoi, from
+finding the bathroom and Hồ Gươm to hopping on a xe ôm, asking the fare
+and saying 'Dừng ở đây!' to stop.
+
+The sentences (30)
+------------------
+
+ 1. Xin lỗi anh!
+    Excuse me! (to a man)
+    Key expression: Xin lỗi — excuse me
+
+ 2. Nhà vệ sinh ở đâu?
+    Where is the bathroom?
+    Key expression: ở đâu — where is
+
+ 3. Xin lỗi chị!
+    Excuse me! (to a woman)
+    Key expression: Xin lỗi — excuse me
+
+ 4. Ga Hà Nội ở đâu?
+    Where is Hanoi Station?
+    Key expression: ở đâu — where is
+
+ 5. Khách sạn ở đâu ạ?
+    Where is the hotel, please?
+    Key expression: ở đâu — where is
+
+ 6. Chợ Đồng Xuân ở đâu?
+    Where is Dong Xuan Market?
+    Key expression: ở đâu — where is
+
+ 7. Hồ Gươm ở đâu?
+    Where is Hoan Kiem Lake?
+    Key expression: ở đâu — where is
+
+ 8. Có xa không?
+    Is it far?
+    Key expression: Có xa không — is it far
+
+ 9. Rẽ trái.
+    Turn left.
+    Key expression: Rẽ trái — turn left
+
+10. Rẽ phải.
+    Turn right.
+    Key expression: Rẽ phải — turn right
+
+11. Đi thẳng.
+    Go straight.
+    Key expression: Đi thẳng — go straight
+
+12. Ở đây.
+    Here.
+    Key expression: Ở đây — here
+
+13. Ở kia.
+    Over there.
+    Key expression: Ở kia — over there
+
+14. Cảm ơn anh!
+    Thank you! (to a man)
+    Key expression: Cảm ơn — thank you
+
+15. Xe ôm ở đâu?
+    Where is a motorbike taxi?
+    Key expression: ở đâu — where is
+
+16. Tôi muốn đi xe ôm.
+    I want to take a motorbike taxi.
+    Key expression: Tôi muốn — I want
+
+17. Tôi muốn đi tắc xi.
+    I want to take a taxi.
+    Key expression: Tôi muốn — I want
+
+18. Cho tôi đến Hồ Gươm.
+    Take me to Hoan Kiem Lake.
+    Key expression: Cho tôi đến — take me to
+
+19. Cho tôi đến chợ.
+    Take me to the market.
+    Key expression: Cho tôi đến — take me to
+
+20. Cho tôi đến ga.
+    Take me to the station.
+    Key expression: Cho tôi đến — take me to
+
+21. Có xa không anh?
+    Is it far? (to a man)
+    Key expression: Có xa không — is it far
+
+22. Rẽ phải ạ!
+    Turn right, please!
+    Key expression: Rẽ phải — turn right
+
+23. Đi thẳng ạ!
+    Go straight, please!
+    Key expression: Đi thẳng — go straight
+
+24. Dừng ở đây.
+    Stop here.
+    Key expression: ở đây — here
+
+25. Bao nhiêu tiền?
+    How much?
+    Key expression: Bao nhiêu tiền — how much
+
+26. Năm mươi nghìn.
+    Fifty thousand.
+    Key expression: Năm mươi nghìn — fifty thousand
+
+27. Ba mươi nghìn ạ?
+    Thirty thousand?
+    Key expression: Ba mươi nghìn — thirty thousand
+
+28. Tôi muốn xuống đây.
+    I want to get off here.
+    Key expression: Tôi muốn — I want
+
+29. Nhà vệ sinh ở kia.
+    The bathroom is over there.
+    Key expression: ở kia — over there
+
+30. Cảm ơn chị!
+    Thank you! (to a woman)
+    Key expression: Cảm ơn — thank you
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · VI = Vietnamese
+
+00:04  EN  Excuse me! (to a man)
+00:06  VI  Xin lỗi anh!
+00:09  VI  Xin lỗi anh!
+00:11  VI  Xin lỗi anh!
+00:14  EN  Where is the bathroom?
+00:15  VI  Nhà vệ sinh ở đâu?
+00:18  VI  Nhà vệ sinh ở đâu?
+00:21  VI  Nhà vệ sinh ở đâu?
+00:24  EN  Excuse me! (to a woman)
+00:26  VI  Xin lỗi chị!
+00:28  VI  Xin lỗi chị!
+00:31  VI  Xin lỗi chị!
+00:33  EN  Where is Hanoi Station?
+00:35  VI  Ga Hà Nội ở đâu?
+00:37  VI  Ga Hà Nội ở đâu?
+00:40  VI  Ga Hà Nội ở đâu?
+00:43  EN  Where is the hotel, please?
+00:45  VI  Khách sạn ở đâu ạ?
+00:48  VI  Khách sạn ở đâu ạ?
+00:51  VI  Khách sạn ở đâu ạ?
+00:54  EN  Where is Dong Xuan Market?
+00:55  VI  Chợ Đồng Xuân ở đâu?
+00:58  VI  Chợ Đồng Xuân ở đâu?
+01:02  VI  Chợ Đồng Xuân ở đâu?
+01:05  EN  Where is Hoan Kiem Lake?
+01:06  VI  Hồ Gươm ở đâu?
+01:09  VI  Hồ Gươm ở đâu?
+01:12  VI  Hồ Gươm ở đâu?
+01:15  EN  Is it far?
+01:16  VI  Có xa không?
+01:18  VI  Có xa không?
+01:20  VI  Có xa không?
+01:23  EN  Turn left.
+01:24  VI  Rẽ trái.
+01:26  VI  Rẽ trái.
+01:28  VI  Rẽ trái.
+01:30  EN  Turn right.
+01:31  VI  Rẽ phải.
+01:33  VI  Rẽ phải.
+01:36  VI  Rẽ phải.
+01:38  EN  Go straight.
+01:39  VI  Đi thẳng.
+01:40  VI  Đi thẳng.
+01:42  VI  Đi thẳng.
+01:44  EN  Here.
+01:45  VI  Ở đây.
+01:47  VI  Ở đây.
+01:48  VI  Ở đây.
+01:50  EN  Over there.
+01:51  VI  Ở kia.
+01:53  VI  Ở kia.
+01:55  VI  Ở kia.
+01:57  EN  Thank you! (to a man)
+01:59  VI  Cảm ơn anh!
+02:01  VI  Cảm ơn anh!
+02:03  VI  Cảm ơn anh!
+02:05  EN  Where is a motorbike taxi?
+02:07  VI  Xe ôm ở đâu?
+02:09  VI  Xe ôm ở đâu?
+02:13  VI  Xe ôm ở đâu?
+02:15  EN  I want to take a motorbike taxi.
+02:18  VI  Tôi muốn đi xe ôm.
+02:20  VI  Tôi muốn đi xe ôm.
+02:24  VI  Tôi muốn đi xe ôm.
+02:27  EN  I want to take a taxi.
+02:29  VI  Tôi muốn đi tắc xi.
+02:32  VI  Tôi muốn đi tắc xi.
+02:36  VI  Tôi muốn đi tắc xi.
+02:39  EN  Take me to Hoan Kiem Lake.
+02:41  VI  Cho tôi đến Hồ Gươm.
+02:43  VI  Cho tôi đến Hồ Gươm.
+02:47  VI  Cho tôi đến Hồ Gươm.
+02:50  EN  Take me to the market.
+02:52  VI  Cho tôi đến chợ.
+02:54  VI  Cho tôi đến chợ.
+02:57  VI  Cho tôi đến chợ.
+02:59  EN  Take me to the station.
+03:01  VI  Cho tôi đến ga.
+03:03  VI  Cho tôi đến ga.
+03:06  VI  Cho tôi đến ga.
+03:09  EN  Is it far? (to a man)
+03:12  VI  Có xa không anh?
+03:14  VI  Có xa không anh?
+03:17  VI  Có xa không anh?
+03:19  EN  Turn right, please!
+03:21  VI  Rẽ phải ạ!
+03:23  VI  Rẽ phải ạ!
+03:26  VI  Rẽ phải ạ!
+03:28  EN  Go straight, please!
+03:30  VI  Đi thẳng ạ!
+03:32  VI  Đi thẳng ạ!
+03:34  VI  Đi thẳng ạ!
+03:37  EN  Stop here.
+03:38  VI  Dừng ở đây.
+03:40  VI  Dừng ở đây.
+03:42  VI  Dừng ở đây.
+03:45  EN  How much?
+03:46  VI  Bao nhiêu tiền?
+03:47  VI  Bao nhiêu tiền?
+03:49  VI  Bao nhiêu tiền?
+03:52  EN  Fifty thousand.
+03:53  VI  Năm mươi nghìn.
+03:55  VI  Năm mươi nghìn.
+03:57  VI  Năm mươi nghìn.
+04:00  EN  Thirty thousand?
+04:01  VI  Ba mươi nghìn ạ?
+04:03  VI  Ba mươi nghìn ạ?
+04:05  VI  Ba mươi nghìn ạ?
+04:08  EN  I want to get off here.
+04:10  VI  Tôi muốn xuống đây.
+04:12  VI  Tôi muốn xuống đây.
+04:15  VI  Tôi muốn xuống đây.
+04:18  EN  The bathroom is over there.
+04:19  VI  Nhà vệ sinh ở kia.
+04:22  VI  Nhà vệ sinh ở kia.
+04:26  VI  Nhà vệ sinh ở kia.
+04:29  EN  Thank you! (to a woman)
+04:32  VI  Cảm ơn chị!
+04:34  VI  Cảm ơn chị!
+04:36  VI  Cảm ơn chị!
+04:39  EN  Excuse me! (to a man)
+04:42  VI  Xin lỗi anh!
+04:44  VI  Xin lỗi anh!
+04:47  VI  Xin lỗi anh!
+04:49  EN  Where is the bathroom?
+04:51  VI  Nhà vệ sinh ở đâu?
+04:53  VI  Nhà vệ sinh ở đâu?
+04:56  VI  Nhà vệ sinh ở đâu?
+04:59  EN  Excuse me! (to a woman)
+05:01  VI  Xin lỗi chị!
+05:03  VI  Xin lỗi chị!
+05:06  VI  Xin lỗi chị!
+05:09  EN  Where is Hanoi Station?
+05:10  VI  Ga Hà Nội ở đâu?
+05:13  VI  Ga Hà Nội ở đâu?
+05:16  VI  Ga Hà Nội ở đâu?
+05:19  EN  Where is the hotel, please?
+05:21  VI  Khách sạn ở đâu ạ?
+05:23  VI  Khách sạn ở đâu ạ?
+05:26  VI  Khách sạn ở đâu ạ?
+05:29  EN  Where is Dong Xuan Market?
+05:31  VI  Chợ Đồng Xuân ở đâu?
+05:33  VI  Chợ Đồng Xuân ở đâu?
+05:37  VI  Chợ Đồng Xuân ở đâu?
+05:40  EN  Where is Hoan Kiem Lake?
+05:42  VI  Hồ Gươm ở đâu?
+05:45  VI  Hồ Gươm ở đâu?
+05:47  VI  Hồ Gươm ở đâu?
+05:50  EN  Is it far?
+05:52  VI  Có xa không?
+05:53  VI  Có xa không?
+05:56  VI  Có xa không?
+05:58  EN  Turn left.
+05:59  VI  Rẽ trái.
+06:01  VI  Rẽ trái.
+06:03  VI  Rẽ trái.
+06:06  EN  Turn right.
+06:07  VI  Rẽ phải.
+06:09  VI  Rẽ phải.
+06:11  VI  Rẽ phải.
+06:13  EN  Go straight.
+06:14  VI  Đi thẳng.
+06:16  VI  Đi thẳng.
+06:18  VI  Đi thẳng.
+06:20  EN  Here.
+06:21  VI  Ở đây.
+06:22  VI  Ở đây.
+06:24  VI  Ở đây.
+06:25  EN  Over there.
+06:26  VI  Ở kia.
+06:28  VI  Ở kia.
+06:30  VI  Ở kia.
+06:32  EN  Thank you! (to a man)
+06:35  VI  Cảm ơn anh!
+06:37  VI  Cảm ơn anh!
+06:39  VI  Cảm ơn anh!
+06:41  EN  Where is a motorbike taxi?
+06:43  VI  Xe ôm ở đâu?
+06:45  VI  Xe ôm ở đâu?
+06:48  VI  Xe ôm ở đâu?
+06:51  EN  I want to take a motorbike taxi.
+06:53  VI  Tôi muốn đi xe ôm.
+06:56  VI  Tôi muốn đi xe ôm.
+06:59  VI  Tôi muốn đi xe ôm.
+07:03  EN  I want to take a taxi.
+07:04  VI  Tôi muốn đi tắc xi.
+07:07  VI  Tôi muốn đi tắc xi.
+07:11  VI  Tôi muốn đi tắc xi.
+07:14  EN  Take me to Hoan Kiem Lake.
+07:16  VI  Cho tôi đến Hồ Gươm.
+07:19  VI  Cho tôi đến Hồ Gươm.
+07:22  VI  Cho tôi đến Hồ Gươm.
+07:26  EN  Take me to the market.
+07:27  VI  Cho tôi đến chợ.
+07:29  VI  Cho tôi đến chợ.
+07:32  VI  Cho tôi đến chợ.
+07:35  EN  Take me to the station.
+07:36  VI  Cho tôi đến ga.
+07:39  VI  Cho tôi đến ga.
+07:42  VI  Cho tôi đến ga.
+07:44  EN  Is it far? (to a man)
+07:47  VI  Có xa không anh?
+07:49  VI  Có xa không anh?
+07:52  VI  Có xa không anh?
+07:55  EN  Turn right, please!
+07:56  VI  Rẽ phải ạ!
+07:58  VI  Rẽ phải ạ!
+08:01  VI  Rẽ phải ạ!
+08:04  EN  Go straight, please!
+08:05  VI  Đi thẳng ạ!
+08:07  VI  Đi thẳng ạ!
+08:10  VI  Đi thẳng ạ!
+08:12  EN  Stop here.
+08:13  VI  Dừng ở đây.
+08:15  VI  Dừng ở đây.
+08:18  VI  Dừng ở đây.
+08:20  EN  How much?
+08:21  VI  Bao nhiêu tiền?
+08:23  VI  Bao nhiêu tiền?
+08:25  VI  Bao nhiêu tiền?
+08:27  EN  Fifty thousand.
+08:28  VI  Năm mươi nghìn.
+08:30  VI  Năm mươi nghìn.
+08:33  VI  Năm mươi nghìn.
+08:35  EN  Thirty thousand?
+08:36  VI  Ba mươi nghìn ạ?
+08:38  VI  Ba mươi nghìn ạ?
+08:41  VI  Ba mươi nghìn ạ?
+08:43  EN  I want to get off here.
+08:45  VI  Tôi muốn xuống đây.
+08:47  VI  Tôi muốn xuống đây.
+08:50  VI  Tôi muốn xuống đây.
+08:53  EN  The bathroom is over there.
+08:55  VI  Nhà vệ sinh ở kia.
+08:58  VI  Nhà vệ sinh ở kia.
+09:01  VI  Nhà vệ sinh ở kia.
+09:04  EN  Thank you! (to a woman)
+09:07  VI  Cảm ơn chị!
+09:09  VI  Cảm ơn chị!
+09:11  VI  Cảm ơn chị!
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

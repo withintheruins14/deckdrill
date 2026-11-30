@@ -1,0 +1,386 @@
+========================================================================
+Super Beginner Vietnamese · Ordering Food
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → Vietnamese
+Level:    Pre-A1 (everyday spoken Northern (Hanoi) Vietnamese)
+Video:    https://youtu.be/q9EwEdzbSdE
+Pimsleur: https://youtu.be/aw3Wv4CyxY0
+Series:   https://www.deckdrill.app/transcripts/super-beginner-vietnamese
+
+Learn 30 everyday Vietnamese expressions for ordering food: a bowl of
+phở, two bánh mì to take away, iced tea, "no ice" and "the bill,
+please".
+
+The sentences (30)
+------------------
+
+ 1. Chào anh!
+    Hello! (to a man)
+    Key expression: Chào anh — Hello
+
+ 2. Cho tôi thực đơn.
+    The menu, please.
+    Key expression: Cho tôi — Give me, please
+
+ 3. Có phở không?
+    Do you have phở?
+    Key expression: Có phở không — Any phở?
+
+ 4. Cho tôi một bát phở.
+    One bowl of phở, please.
+    Key expression: Cho tôi — I'd like
+
+ 5. Không cay ạ.
+    Not spicy, please.
+    Key expression: Không cay — Not spicy
+
+ 6. Không hành ạ.
+    No onions, please.
+    Key expression: Không hành — No onions
+
+ 7. Cho tôi nước.
+    Water, please.
+    Key expression: Cho tôi — I'd like
+
+ 8. Không đá ạ.
+    No ice, please.
+    Key expression: Không đá — No ice
+
+ 9. Ngon quá!
+    So delicious!
+    Key expression: Ngon quá — So delicious
+
+10. Cay quá!
+    Way too spicy!
+    Key expression: Cay quá — Too spicy
+
+11. Chị ơi!
+    Excuse me, miss!
+    Key expression: Chị ơi — Excuse me, miss
+
+12. Cho tôi trà đá.
+    Iced tea, please.
+    Key expression: Cho tôi — I'd like
+
+13. Cho tôi thêm phở.
+    More phở, please.
+    Key expression: Cho tôi — I'd like
+
+14. Tính tiền ạ.
+    The bill, please.
+    Key expression: Tính tiền — The bill, please
+
+15. Bao nhiêu tiền?
+    How much?
+    Key expression: Bao nhiêu tiền — How much
+
+16. Cảm ơn chị!
+    Thank you! (to a woman)
+    Key expression: Cảm ơn — Thank you
+
+17. Chào chị!
+    Hello! (to a woman)
+    Key expression: Chào chị — Hello
+
+18. Có bánh mì không?
+    Do you have bánh mì?
+    Key expression: Có bánh mì không — Any bánh mì?
+
+19. Cho tôi hai cái bánh mì.
+    Two bánh mì, please.
+    Key expression: Cho tôi — I'd like
+
+20. Không ớt ạ.
+    No chili, please.
+    Key expression: Không ớt — No chili
+
+21. Mang về.
+    Take away.
+    Key expression: Mang về — Take away
+
+22. Bao nhiêu tiền ạ?
+    How much is it, please?
+    Key expression: Bao nhiêu tiền — How much
+
+23. Ba mươi nghìn.
+    Thirty thousand.
+    Key expression: Ba mươi nghìn — Thirty thousand
+
+24. Bánh mì ngon quá!
+    This bánh mì is so good!
+    Key expression: ngon quá — So delicious
+
+25. Có cà phê không?
+    Do you have coffee?
+    Key expression: Có cà phê không — Any coffee?
+
+26. Cho tôi cà phê nâu.
+    Coffee with milk, please.
+    Key expression: Cho tôi — I'd like
+
+27. Không đường ạ.
+    No sugar, please.
+    Key expression: Không đường — No sugar
+
+28. Mang về ạ.
+    To take away, please.
+    Key expression: Mang về — Take away
+
+29. Cà phê ngon quá!
+    The coffee is so good!
+    Key expression: ngon quá — So delicious
+
+30. Cảm ơn anh!
+    Thank you! (to a man)
+    Key expression: Cảm ơn — Thank you
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · VI = Vietnamese
+
+00:04  EN  Hello! (to a man)
+00:06  VI  Chào anh!
+00:08  VI  Chào anh!
+00:10  VI  Chào anh!
+00:12  EN  The menu, please.
+00:14  VI  Cho tôi thực đơn.
+00:16  VI  Cho tôi thực đơn.
+00:18  VI  Cho tôi thực đơn.
+00:21  EN  Do you have phở?
+00:22  VI  Có phở không?
+00:24  VI  Có phở không?
+00:26  VI  Có phở không?
+00:28  EN  One bowl of phở, please.
+00:30  VI  Cho tôi một bát phở.
+00:33  VI  Cho tôi một bát phở.
+00:37  VI  Cho tôi một bát phở.
+00:40  EN  Not spicy, please.
+00:42  VI  Không cay ạ.
+00:44  VI  Không cay ạ.
+00:46  VI  Không cay ạ.
+00:49  EN  No onions, please.
+00:51  VI  Không hành ạ.
+00:53  VI  Không hành ạ.
+00:56  VI  Không hành ạ.
+00:59  EN  Water, please.
+01:00  VI  Cho tôi nước.
+01:02  VI  Cho tôi nước.
+01:05  VI  Cho tôi nước.
+01:07  EN  No ice, please.
+01:09  VI  Không đá ạ.
+01:11  VI  Không đá ạ.
+01:13  VI  Không đá ạ.
+01:16  EN  So delicious!
+01:17  VI  Ngon quá!
+01:20  VI  Ngon quá!
+01:23  VI  Ngon quá!
+01:26  EN  Way too spicy!
+01:27  VI  Cay quá!
+01:29  VI  Cay quá!
+01:32  VI  Cay quá!
+01:35  EN  Excuse me, miss!
+01:37  VI  Chị ơi!
+01:38  VI  Chị ơi!
+01:40  VI  Chị ơi!
+01:42  EN  Iced tea, please.
+01:44  VI  Cho tôi trà đá.
+01:46  VI  Cho tôi trà đá.
+01:49  VI  Cho tôi trà đá.
+01:52  EN  More phở, please.
+01:54  VI  Cho tôi thêm phở.
+01:56  VI  Cho tôi thêm phở.
+02:00  VI  Cho tôi thêm phở.
+02:03  EN  The bill, please.
+02:04  VI  Tính tiền ạ.
+02:07  VI  Tính tiền ạ.
+02:09  VI  Tính tiền ạ.
+02:11  EN  How much?
+02:12  VI  Bao nhiêu tiền?
+02:14  VI  Bao nhiêu tiền?
+02:16  VI  Bao nhiêu tiền?
+02:18  EN  Thank you! (to a woman)
+02:21  VI  Cảm ơn chị!
+02:23  VI  Cảm ơn chị!
+02:25  VI  Cảm ơn chị!
+02:28  EN  Hello! (to a woman)
+02:30  VI  Chào chị!
+02:32  VI  Chào chị!
+02:34  VI  Chào chị!
+02:36  EN  Do you have bánh mì?
+02:37  VI  Có bánh mì không?
+02:39  VI  Có bánh mì không?
+02:42  VI  Có bánh mì không?
+02:44  EN  Two bánh mì, please.
+02:46  VI  Cho tôi hai cái bánh mì.
+02:49  VI  Cho tôi hai cái bánh mì.
+02:53  VI  Cho tôi hai cái bánh mì.
+02:56  EN  No chili, please.
+02:58  VI  Không ớt ạ.
+03:00  VI  Không ớt ạ.
+03:02  VI  Không ớt ạ.
+03:05  EN  Take away.
+03:06  VI  Mang về.
+03:08  VI  Mang về.
+03:10  VI  Mang về.
+03:12  EN  How much is it, please?
+03:14  VI  Bao nhiêu tiền ạ?
+03:16  VI  Bao nhiêu tiền ạ?
+03:19  VI  Bao nhiêu tiền ạ?
+03:22  EN  Thirty thousand.
+03:23  VI  Ba mươi nghìn.
+03:25  VI  Ba mươi nghìn.
+03:27  VI  Ba mươi nghìn.
+03:30  EN  This bánh mì is so good!
+03:31  VI  Bánh mì ngon quá!
+03:34  VI  Bánh mì ngon quá!
+03:37  VI  Bánh mì ngon quá!
+03:40  EN  Do you have coffee?
+03:41  VI  Có cà phê không?
+03:43  VI  Có cà phê không?
+03:46  VI  Có cà phê không?
+03:48  EN  Coffee with milk, please.
+03:50  VI  Cho tôi cà phê nâu.
+03:53  VI  Cho tôi cà phê nâu.
+03:56  VI  Cho tôi cà phê nâu.
+03:59  EN  No sugar, please.
+04:01  VI  Không đường ạ.
+04:03  VI  Không đường ạ.
+04:05  VI  Không đường ạ.
+04:08  EN  To take away, please.
+04:09  VI  Mang về ạ.
+04:11  VI  Mang về ạ.
+04:14  VI  Mang về ạ.
+04:16  EN  The coffee is so good!
+04:18  VI  Cà phê ngon quá!
+04:21  VI  Cà phê ngon quá!
+04:26  VI  Cà phê ngon quá!
+04:30  EN  Thank you! (to a man)
+04:32  VI  Cảm ơn anh!
+04:34  VI  Cảm ơn anh!
+04:36  VI  Cảm ơn anh!
+04:38  EN  Hello! (to a man)
+04:41  VI  Chào anh!
+04:43  VI  Chào anh!
+04:45  VI  Chào anh!
+04:47  EN  The menu, please.
+04:49  VI  Cho tôi thực đơn.
+04:51  VI  Cho tôi thực đơn.
+04:53  VI  Cho tôi thực đơn.
+04:56  EN  Do you have phở?
+04:57  VI  Có phở không?
+04:59  VI  Có phở không?
+05:01  VI  Có phở không?
+05:03  EN  One bowl of phở, please.
+05:05  VI  Cho tôi một bát phở.
+05:08  VI  Cho tôi một bát phở.
+05:12  VI  Cho tôi một bát phở.
+05:15  EN  Not spicy, please.
+05:17  VI  Không cay ạ.
+05:19  VI  Không cay ạ.
+05:21  VI  Không cay ạ.
+05:24  EN  No onions, please.
+05:26  VI  Không hành ạ.
+05:28  VI  Không hành ạ.
+05:31  VI  Không hành ạ.
+05:34  EN  Water, please.
+05:35  VI  Cho tôi nước.
+05:37  VI  Cho tôi nước.
+05:40  VI  Cho tôi nước.
+05:42  EN  No ice, please.
+05:44  VI  Không đá ạ.
+05:46  VI  Không đá ạ.
+05:48  VI  Không đá ạ.
+05:51  EN  So delicious!
+05:52  VI  Ngon quá!
+05:55  VI  Ngon quá!
+05:58  VI  Ngon quá!
+06:00  EN  Way too spicy!
+06:02  VI  Cay quá!
+06:04  VI  Cay quá!
+06:07  VI  Cay quá!
+06:10  EN  Excuse me, miss!
+06:12  VI  Chị ơi!
+06:13  VI  Chị ơi!
+06:15  VI  Chị ơi!
+06:17  EN  Iced tea, please.
+06:19  VI  Cho tôi trà đá.
+06:21  VI  Cho tôi trà đá.
+06:24  VI  Cho tôi trà đá.
+06:27  EN  More phở, please.
+06:29  VI  Cho tôi thêm phở.
+06:31  VI  Cho tôi thêm phở.
+06:35  VI  Cho tôi thêm phở.
+06:38  EN  The bill, please.
+06:39  VI  Tính tiền ạ.
+06:41  VI  Tính tiền ạ.
+06:44  VI  Tính tiền ạ.
+06:46  EN  How much?
+06:47  VI  Bao nhiêu tiền?
+06:49  VI  Bao nhiêu tiền?
+06:51  VI  Bao nhiêu tiền?
+06:53  EN  Thank you! (to a woman)
+06:56  VI  Cảm ơn chị!
+06:58  VI  Cảm ơn chị!
+07:00  VI  Cảm ơn chị!
+07:03  EN  Hello! (to a woman)
+07:05  VI  Chào chị!
+07:07  VI  Chào chị!
+07:09  VI  Chào chị!
+07:11  EN  Do you have bánh mì?
+07:12  VI  Có bánh mì không?
+07:14  VI  Có bánh mì không?
+07:16  VI  Có bánh mì không?
+07:19  EN  Two bánh mì, please.
+07:21  VI  Cho tôi hai cái bánh mì.
+07:24  VI  Cho tôi hai cái bánh mì.
+07:28  VI  Cho tôi hai cái bánh mì.
+07:31  EN  No chili, please.
+07:33  VI  Không ớt ạ.
+07:35  VI  Không ớt ạ.
+07:37  VI  Không ớt ạ.
+07:40  EN  Take away.
+07:41  VI  Mang về.
+07:43  VI  Mang về.
+07:45  VI  Mang về.
+07:47  EN  How much is it, please?
+07:49  VI  Bao nhiêu tiền ạ?
+07:51  VI  Bao nhiêu tiền ạ?
+07:54  VI  Bao nhiêu tiền ạ?
+07:57  EN  Thirty thousand.
+07:58  VI  Ba mươi nghìn.
+08:00  VI  Ba mươi nghìn.
+08:02  VI  Ba mươi nghìn.
+08:05  EN  This bánh mì is so good!
+08:06  VI  Bánh mì ngon quá!
+08:09  VI  Bánh mì ngon quá!
+08:12  VI  Bánh mì ngon quá!
+08:15  EN  Do you have coffee?
+08:16  VI  Có cà phê không?
+08:18  VI  Có cà phê không?
+08:21  VI  Có cà phê không?
+08:23  EN  Coffee with milk, please.
+08:25  VI  Cho tôi cà phê nâu.
+08:28  VI  Cho tôi cà phê nâu.
+08:31  VI  Cho tôi cà phê nâu.
+08:34  EN  No sugar, please.
+08:36  VI  Không đường ạ.
+08:38  VI  Không đường ạ.
+08:40  VI  Không đường ạ.
+08:42  EN  To take away, please.
+08:44  VI  Mang về ạ.
+08:46  VI  Mang về ạ.
+08:49  VI  Mang về ạ.
+08:51  EN  The coffee is so good!
+08:53  VI  Cà phê ngon quá!
+08:56  VI  Cà phê ngon quá!
+09:01  VI  Cà phê ngon quá!
+09:05  EN  Thank you! (to a man)
+09:07  VI  Cảm ơn anh!
+09:09  VI  Cảm ơn anh!
+09:11  VI  Cảm ơn anh!
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

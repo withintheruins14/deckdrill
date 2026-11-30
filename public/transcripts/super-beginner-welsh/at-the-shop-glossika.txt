@@ -1,0 +1,237 @@
+========================================================================
+Super Beginner Welsh · At the Shop
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → Welsh
+Level:    Pre-A1 (everyday spoken Welsh (standard, as taught to learners; North/South forms flagged in hints only when they differ))
+Video:    https://youtu.be/89OItxlcLUE
+Pimsleur: https://youtu.be/xxXgpZWfhxA
+Short:    https://youtube.com/shorts/3OfkwLC0ago
+Series:   https://www.deckdrill.app/transcripts/super-beginner-welsh
+
+Learn 30 everyday Welsh expressions in a shop in Wales, from asking for
+Caerphilly cheese and how much is this to counting pounds, gasping too
+expensive and asking for a bag, please.
+
+The sentences (30)
+------------------
+
+ 1. Ydy'r siop ar agor?
+    Is the shop open?
+    Key expression: ar agor — open
+
+ 2. Mae'r siop ar gau.
+    The shop is closed.
+    Key expression: ar gau — closed
+
+ 3. Mae'r siop ar agor!
+    The shop is open!
+    Key expression: ar agor — open
+
+ 4. Bore da!
+    Good morning!
+    Key expression: Bore da — good morning
+
+ 5. Shwmae!
+    Hello!
+    Key expression: Shwmae — hello (N: Su'mae)
+
+ 6. Oes gennych chi fara?
+    Do you have bread?
+    Key expression: Oes gennych chi — do you have
+
+ 7. Oes gennych chi laeth?
+    Do you have milk?
+    Key expression: Oes gennych chi — do you have
+
+ 8. Oes gennych chi de?
+    Do you have tea?
+    Key expression: Oes gennych chi — do you have
+
+ 9. Oes gennych chi gaws Caerffili?
+    Do you have Caerphilly cheese?
+    Key expression: Oes gennych chi — do you have
+
+10. Faint yw hwn?
+    How much is this?
+    Key expression: Faint yw — how much (N: ydy)
+
+11. Faint yw hwnna?
+    How much is that?
+    Key expression: Faint yw — how much (N: ydy)
+
+12. Faint yw'r caws?
+    How much is the cheese?
+    Key expression: Faint yw — how much (N: ydy)
+
+13. Un bunt.
+    One pound.
+    Key expression: Un bunt — one pound
+
+14. Dwy bunt.
+    Two pounds.
+    Key expression: Dwy bunt — two pounds
+
+15. Tair punt.
+    Three pounds.
+    Key expression: Tair punt — three pounds
+
+16. Pum punt.
+    Five pounds.
+    Key expression: Pum punt — five pounds
+
+17. Deg punt am gaws?
+    Ten pounds for cheese?
+    Key expression: Deg punt — ten pounds
+
+18. Rhy ddrud!
+    Too expensive!
+    Key expression: Rhy ddrud — too expensive
+
+19. Mae hwn yn rhy ddrud.
+    This one is too expensive.
+    Key expression: rhy ddrud — too expensive
+
+20. Dw i eisiau hwn.
+    I want this one.
+    Key expression: Dw i eisiau — I want (S: moyn)
+
+21. Dw i eisiau hwnna.
+    I want that one.
+    Key expression: Dw i eisiau — I want (S: moyn)
+
+22. Dw i eisiau dau afal.
+    I want two apples.
+    Key expression: Dw i eisiau — I want (S: moyn)
+
+23. Dw i eisiau coffi.
+    I want coffee.
+    Key expression: Dw i eisiau — I want (S: moyn)
+
+24. Pum deg ceiniog.
+    Fifty pence.
+    Key expression: Pum deg ceiniog — fifty pence
+
+25. Bag os gwelwch yn dda.
+    A bag, please.
+    Key expression: os gwelwch yn dda — please
+
+26. Hwn os gwelwch yn dda.
+    This one, please.
+    Key expression: os gwelwch yn dda — please
+
+27. Diolch yn fawr!
+    Thank you very much!
+    Key expression: Diolch yn fawr — thank you very much
+
+28. Diolch!
+    Thanks!
+    Key expression: Diolch — thanks
+
+29. Hwyl fawr!
+    Goodbye!
+    Key expression: Hwyl fawr — goodbye
+
+30. Ydy'r siop ar gau?
+    Is the shop closed?
+    Key expression: ar gau — closed
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · CY = Welsh
+
+00:04  EN  Is the shop open?
+00:05  CY  Ydy'r siop ar agor?
+00:07  CY  Ydy'r siop ar agor?
+00:10  EN  The shop is closed.
+00:12  CY  Mae'r siop ar gau.
+00:13  CY  Mae'r siop ar gau.
+00:16  EN  The shop is open!
+00:18  CY  Mae'r siop ar agor!
+00:20  CY  Mae'r siop ar agor!
+00:22  EN  Good morning!
+00:24  CY  Bore da!
+00:25  CY  Bore da!
+00:27  EN  Hello!
+00:28  CY  Shwmae!
+00:29  CY  Shwmae!
+00:31  EN  Do you have bread?
+00:32  CY  Oes gennych chi fara?
+00:35  CY  Oes gennych chi fara?
+00:38  EN  Do you have milk?
+00:39  CY  Oes gennych chi laeth?
+00:41  CY  Oes gennych chi laeth?
+00:44  EN  Do you have tea?
+00:45  CY  Oes gennych chi de?
+00:47  CY  Oes gennych chi de?
+00:50  EN  Do you have Caerphilly cheese?
+00:52  CY  Oes gennych chi gaws Caerffili?
+00:55  CY  Oes gennych chi gaws Caerffili?
+00:58  EN  How much is this?
+01:00  CY  Faint yw hwn?
+01:02  CY  Faint yw hwn?
+01:04  EN  How much is that?
+01:06  CY  Faint yw hwnna?
+01:07  CY  Faint yw hwnna?
+01:10  EN  How much is the cheese?
+01:11  CY  Faint yw'r caws?
+01:13  CY  Faint yw'r caws?
+01:16  EN  One pound.
+01:18  CY  Un bunt.
+01:19  CY  Un bunt.
+01:21  EN  Two pounds.
+01:22  CY  Dwy bunt.
+01:24  CY  Dwy bunt.
+01:26  EN  Three pounds.
+01:28  CY  Tair punt.
+01:29  CY  Tair punt.
+01:32  EN  Five pounds.
+01:33  CY  Pum punt.
+01:35  CY  Pum punt.
+01:37  EN  Ten pounds for cheese?
+01:39  CY  Deg punt am gaws?
+01:41  CY  Deg punt am gaws?
+01:44  EN  Too expensive!
+01:45  CY  Rhy ddrud!
+01:47  CY  Rhy ddrud!
+01:49  EN  This one is too expensive.
+01:51  CY  Mae hwn yn rhy ddrud.
+01:53  CY  Mae hwn yn rhy ddrud.
+01:56  EN  I want this one.
+01:58  CY  Dw i eisiau hwn.
+01:59  CY  Dw i eisiau hwn.
+02:02  EN  I want that one.
+02:04  CY  Dw i eisiau hwnna.
+02:05  CY  Dw i eisiau hwnna.
+02:08  EN  I want two apples.
+02:09  CY  Dw i eisiau dau afal.
+02:11  CY  Dw i eisiau dau afal.
+02:15  EN  I want coffee.
+02:16  CY  Dw i eisiau coffi.
+02:18  CY  Dw i eisiau coffi.
+02:20  EN  Fifty pence.
+02:22  CY  Pum deg ceiniog.
+02:24  CY  Pum deg ceiniog.
+02:27  EN  A bag, please.
+02:29  CY  Bag os gwelwch yn dda.
+02:31  CY  Bag os gwelwch yn dda.
+02:34  EN  This one, please.
+02:35  CY  Hwn os gwelwch yn dda.
+02:37  CY  Hwn os gwelwch yn dda.
+02:40  EN  Thank you very much!
+02:42  CY  Diolch yn fawr!
+02:43  CY  Diolch yn fawr!
+02:45  EN  Thanks!
+02:46  CY  Diolch!
+02:48  CY  Diolch!
+02:50  EN  Goodbye!
+02:51  CY  Hwyl fawr!
+02:52  CY  Hwyl fawr!
+02:54  EN  Is the shop closed?
+02:56  CY  Ydy'r siop ar gau?
+02:58  CY  Ydy'r siop ar gau?
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

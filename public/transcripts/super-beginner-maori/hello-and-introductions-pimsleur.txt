@@ -1,0 +1,230 @@
+========================================================================
+Super Beginner Māori · Hello and Introductions
+========================================================================
+
+Style:    Pimsleur-style speaking drill, English → Māori
+Level:    Pre-A1 (everyday spoken te reo Māori (standard, as taught to learners in Aotearoa New Zealand))
+Video:    https://youtu.be/JrnBVa6qZsE
+Glossika: https://youtu.be/jzPmvvNuRkE
+Short:    https://youtube.com/shorts/U9jW3vn7ghU
+Series:   https://www.deckdrill.app/transcripts/super-beginner-maori
+
+Learn 30 Māori greetings and introductions, from kia ora and mōrena to
+saying your name, telling people you're from Tāmaki Makaurau or
+Ōtautahi, and waving goodbye with ka kite anō and e noho rā.
+
+The sentences (30)
+------------------
+
+ 1. Kia ora!
+    Hello!
+    Key expression: Kia ora — Hello
+
+ 2. Kia ora, Mere!
+    Hello, Mere!
+    Key expression: Kia ora — Hello
+
+ 3. Kia ora koutou!
+    Hello, everyone!
+    Key expression: Kia ora — Hello
+
+ 4. Tēnā koe.
+    Hello (to one person).
+    Key expression: Tēnā koe — Hello, you (one)
+
+ 5. Tēnā kōrua.
+    Hello (to two people).
+    Key expression: Tēnā kōrua — Hello, you two
+
+ 6. Tēnā koutou.
+    Hello (to everyone).
+    Key expression: Tēnā koutou — Hello, you all
+
+ 7. Mōrena!
+    Good morning!
+    Key expression: Mōrena — Good morning
+
+ 8. Mōrena, Koro!
+    Good morning, Grandpa!
+    Key expression: Mōrena — Good morning
+
+ 9. Kei te pēhea koe?
+    How are you?
+    Key expression: Kei te pēhea — How are
+
+10. Kei te pēhea kōrua?
+    How are you two?
+    Key expression: Kei te pēhea — How are
+
+11. Kei te pēhea koutou?
+    How are you all?
+    Key expression: Kei te pēhea — How are
+
+12. Kei te pai ahau.
+    I'm good.
+    Key expression: Kei te pai — Good, fine
+
+13. Kei te pai!
+    Good!
+    Key expression: Kei te pai — Good, fine
+
+14. Kei te ngenge ahau.
+    I'm tired.
+    Key expression: Kei te ngenge — Tired
+
+15. Kei te hiakai ahau.
+    I'm hungry.
+    Key expression: Kei te hiakai — Hungry
+
+16. Ko Mere tōku ingoa.
+    My name is Mere.
+    Key expression: tōku ingoa — My name
+
+17. Ko Hēmi tōku ingoa.
+    My name is Hēmi.
+    Key expression: tōku ingoa — My name
+
+18. Ko wai tōu ingoa?
+    What's your name?
+    Key expression: Ko wai tōu ingoa — What's your name?
+
+19. Nō hea koe?
+    Where are you from?
+    Key expression: Nō hea — From where
+
+20. Nō hea kōrua?
+    Where are you two from?
+    Key expression: Nō hea — From where
+
+21. Nō Tāmaki Makaurau ahau.
+    I'm from Auckland.
+    Key expression: Nō Tāmaki Makaurau ahau — I'm from Auckland
+
+22. Nō Pōneke ahau.
+    I'm from Wellington.
+    Key expression: Nō Pōneke ahau — I'm from Wellington
+
+23. Nō Ōtautahi ahau.
+    I'm from Christchurch.
+    Key expression: Nō Ōtautahi ahau — I'm from Christchurch
+
+24. Nō Aotearoa ahau.
+    I'm from New Zealand.
+    Key expression: Nō Aotearoa ahau — I'm from New Zealand
+
+25. Ngā mihi!
+    Thanks!
+    Key expression: Ngā mihi — Thanks
+
+26. Ngā mihi, Whaea!
+    Thanks, Auntie!
+    Key expression: Ngā mihi — Thanks
+
+27. Ka kite anō!
+    See you again!
+    Key expression: Ka kite anō — See you again
+
+28. Ka kite anō, Hēmi!
+    See you again, Hēmi!
+    Key expression: Ka kite anō — See you again
+
+29. Haere rā!
+    Goodbye! (to someone leaving)
+    Key expression: Haere rā — Bye (you're leaving)
+
+30. E noho rā!
+    Goodbye! (to someone staying)
+    Key expression: E noho rā — Bye (you're staying)
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · MI = Māori
+
+00:04  EN  Hello!
+00:04  MI  Kia ora!
+00:06  MI  Kia ora!
+00:07  MI  Kia ora!
+00:10  EN  Hello, Mere!
+00:11  MI  Kia ora, Mere!
+00:13  MI  Kia ora
+00:15  MI  Kia ora, Mere!
+00:18  EN  Hello!
+00:20  MI  Kia ora!
+00:22  EN  Hello, everyone!
+00:24  MI  Kia ora koutou!
+00:25  MI  koutou
+00:30  MI  ora koutou
+00:32  MI  Kia ora koutou!
+00:34  MI  Kia ora koutou!
+00:37  EN  Hello, Mere!
+00:40  MI  Kia ora, Mere!
+00:42  EN  Hello (to one person).
+00:44  MI  Tēnā koe.
+00:46  MI  Tēnā koe.
+00:48  MI  Tēnā koe.
+00:50  EN  Hello!
+00:53  MI  Kia ora!
+00:54  EN  Hello, everyone!
+00:58  MI  Kia ora koutou!
+00:59  EN  Hello (to two people).
+01:01  MI  Tēnā kōrua.
+01:03  MI  Tēnā kōrua.
+01:05  MI  Tēnā kōrua.
+01:08  EN  Hello, Mere!
+01:11  MI  Kia ora, Mere!
+01:13  EN  Hello (to one person).
+01:17  MI  Tēnā koe.
+01:19  EN  Hello (to everyone).
+01:20  MI  Tēnā koutou.
+01:22  MI  Tēnā koutou.
+01:24  MI  Tēnā koutou.
+01:27  EN  Hello, everyone!
+01:30  MI  Kia ora koutou!
+01:32  EN  Hello (to two people).
+01:35  MI  Tēnā kōrua.
+01:37  EN  Good morning!
+01:38  MI  Mōrena!
+01:39  MI  Mōrena!
+01:41  EN  Hello (to one person).
+01:45  MI  Tēnā koe.
+01:47  EN  Hello (to everyone).
+01:50  MI  Tēnā koutou.
+01:52  EN  Good morning, Grandpa!
+01:54  MI  Mōrena, Koro!
+01:56  MI  Mōrena, Koro!
+01:59  EN  Hello (to two people).
+02:03  MI  Tēnā kōrua.
+02:04  EN  Good morning!
+02:07  MI  Mōrena!
+02:08  EN  How are you?
+02:09  MI  Kei te pēhea koe?
+02:11  MI  te pēhea koe
+02:14  MI  Kei te pēhea koe?
+02:16  MI  Kei te pēhea koe?
+02:19  EN  Hello (to everyone).
+02:23  MI  Tēnā koutou.
+02:24  EN  Good morning, Grandpa!
+02:28  MI  Mōrena, Koro!
+02:30  EN  How are you two?
+02:32  MI  Kei te pēhea kōrua?
+02:34  MI  kōrua
+02:38  MI  te pēhea kōrua
+02:41  MI  Kei te pēhea kōrua?
+02:45  MI  Kei te pēhea kōrua?
+02:48  EN  Good morning!
+02:51  MI  Mōrena!
+02:52  EN  How are you?
+02:55  MI  Kei te pēhea koe?
+02:57  EN  Good morning, Grandpa!
+03:01  MI  Mōrena, Koro!
+03:03  EN  How are you?
+03:06  MI  Kei te pēhea koe?
+03:08  EN  How are you two?
+03:11  MI  Kei te pēhea kōrua?
+03:13  EN  How are you two?
+03:17  MI  Kei te pēhea kōrua?
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

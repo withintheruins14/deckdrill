@@ -1,0 +1,238 @@
+========================================================================
+Super Beginner Irish · At the Café
+========================================================================
+
+Style:    Pimsleur-style speaking drill, English → Irish
+Level:    Pre-A1 (everyday spoken Irish (An Caighdeán Oifigiúil spelling))
+Video:    https://youtu.be/QrKkQgVwOl4
+Glossika: https://youtu.be/oBEohdqHHSg
+Short:    https://youtube.com/shorts/lStHn-29udw
+Series:   https://www.deckdrill.app/transcripts/super-beginner-irish
+
+Learn 30 everyday Irish expressions in a Galway café and pub: ordering
+tea with milk, asking for a pint, finding out how much it costs, paying
+by card, and raising your glass with Sláinte!
+
+The sentences (30)
+------------------
+
+ 1. Dia duit!
+    Hello!
+    Key expression: Dia duit — Hello
+
+ 2. Dia duit, a chara!
+    Hello, friend!
+    Key expression: Dia duit — Hello
+
+ 3. Ba mhaith liom caife.
+    I'd like a coffee.
+    Key expression: Ba mhaith liom — I would like
+
+ 4. Ba mhaith liom tae.
+    I'd like tea.
+    Key expression: Ba mhaith liom — I would like
+
+ 5. Caife, le do thoil.
+    A coffee, please.
+    Key expression: le do thoil — please
+
+ 6. Tae, le do thoil.
+    Tea, please.
+    Key expression: le do thoil — please
+
+ 7. Le bainne.
+    With milk.
+    Key expression: Le bainne — With milk
+
+ 8. Gan siúcra.
+    No sugar.
+    Key expression: Gan siúcra — Without sugar
+
+ 9. Le bainne, le do thoil.
+    With milk, please.
+    Key expression: le do thoil — please
+
+10. An bhfuil scónaí agat?
+    Do you have scones?
+    Key expression: An bhfuil scónaí agat? — Any scones?
+
+11. An bhfuil ceapairí agat?
+    Do you have sandwiches?
+    Key expression: An bhfuil ceapairí agat? — Any sandwiches?
+
+12. Ba mhaith liom pionta.
+    I'd like a pint.
+    Key expression: Ba mhaith liom — I would like
+
+13. Pionta, le do thoil.
+    A pint, please.
+    Key expression: le do thoil — please
+
+14. Uisce, le do thoil.
+    Water, please.
+    Key expression: le do thoil — please
+
+15. Blasta!
+    Delicious!
+    Key expression: Blasta — Delicious
+
+16. Tá sé blasta!
+    It's delicious!
+    Key expression: Tá sé blasta — It's delicious
+
+17. An-bhlasta!
+    Very tasty!
+    Key expression: An-bhlasta — Very tasty
+
+18. Sláinte!
+    Cheers!
+    Key expression: Sláinte — Cheers
+
+19. Sláinte mhaith!
+    Good health!
+    Key expression: Sláinte mhaith — Good health
+
+20. Pionta eile, le do thoil.
+    Another pint, please.
+    Key expression: le do thoil — please
+
+21. Cá bhfuil an leithreas?
+    Where is the toilet?
+    Key expression: Cá bhfuil — Where is
+
+22. Cá bhfuil mo phionta?
+    Where is my pint?
+    Key expression: Cá bhfuil — Where is
+
+23. Cé mhéad?
+    How much?
+    Key expression: Cé mhéad — How much
+
+24. Cé mhéad é sin?
+    How much is that?
+    Key expression: Cé mhéad — How much
+
+25. Cé mhéad an pionta?
+    How much is a pint?
+    Key expression: Cé mhéad — How much
+
+26. Le cárta?
+    By card?
+    Key expression: Le cárta — By card
+
+27. An bille, le do thoil.
+    The bill, please.
+    Key expression: le do thoil — please
+
+28. Go raibh maith agat!
+    Thank you!
+    Key expression: Go raibh maith agat — Thank you
+
+29. Go raibh míle maith agat!
+    Thank you very much!
+    Key expression: Go raibh míle maith agat — Thanks a million
+
+30. Slán, a chara!
+    Bye, friend!
+    Key expression: Slán — Goodbye
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · GA = Irish
+
+00:04  EN  Hello!
+00:04  GA  Dia duit!
+00:06  GA  Dia duit!
+00:07  GA  Dia duit!
+00:09  EN  Hello, friend!
+00:11  GA  Dia duit, a chara!
+00:13  GA  Dia duit
+00:15  GA  Dia duit, a chara!
+00:17  EN  Hello!
+00:20  GA  Dia duit!
+00:21  EN  I'd like a coffee.
+00:23  GA  Ba mhaith liom caife.
+00:24  GA  caife
+00:26  GA  liom caife
+00:27  GA  mhaith liom caife
+00:30  GA  Ba mhaith liom caife.
+00:32  GA  Ba mhaith liom caife.
+00:34  EN  Hello, friend!
+00:38  GA  Dia duit, a chara!
+00:40  EN  I'd like tea.
+00:41  GA  Ba mhaith liom tae.
+00:43  GA  liom tae
+00:44  GA  mhaith liom tae
+00:46  GA  Ba mhaith liom tae.
+00:49  GA  Ba mhaith liom tae.
+00:51  EN  Hello!
+00:53  GA  Dia duit!
+00:55  EN  I'd like a coffee.
+00:58  GA  Ba mhaith liom caife.
+01:00  EN  A coffee, please.
+01:01  GA  Caife, le do thoil.
+01:03  GA  thoil
+01:04  GA  le do thoil.
+01:06  GA  Caife, le do thoil.
+01:09  EN  Hello, friend!
+01:12  GA  Dia duit, a chara!
+01:14  EN  I'd like tea.
+01:17  GA  Ba mhaith liom tae.
+01:19  EN  Tea, please.
+01:21  GA  Tae, le do thoil.
+01:22  GA  thoil
+01:23  GA  le do thoil.
+01:25  GA  Tae, le do thoil.
+01:28  EN  I'd like a coffee.
+01:31  GA  Ba mhaith liom caife.
+01:32  EN  A coffee, please.
+01:36  GA  Caife, le do thoil.
+01:38  EN  With milk.
+01:39  GA  Le bainne.
+01:40  GA  Le bainne.
+01:42  GA  Le bainne.
+01:43  EN  I'd like tea.
+01:46  GA  Ba mhaith liom tae.
+01:48  EN  Tea, please.
+01:51  GA  Tae, le do thoil.
+01:53  EN  No sugar.
+01:54  GA  Gan siúcra.
+01:56  GA  Gan siúcra.
+01:58  GA  Gan siúcra.
+02:00  EN  A coffee, please.
+02:04  GA  Caife, le do thoil.
+02:06  EN  With milk.
+02:08  GA  Le bainne.
+02:09  EN  With milk, please.
+02:11  GA  Le bainne, le do thoil.
+02:13  GA  thoil
+02:14  GA  le do thoil.
+02:16  GA  Le bainne, le do thoil.
+02:19  EN  Tea, please.
+02:22  GA  Tae, le do thoil.
+02:24  EN  No sugar.
+02:27  GA  Gan siúcra.
+02:28  EN  Do you have scones?
+02:30  GA  An bhfuil scónaí agat?
+02:32  GA  agat
+02:33  GA  scónaí agat
+02:35  GA  bhfuil scónaí agat
+02:38  GA  An bhfuil scónaí agat?
+02:40  GA  An bhfuil scónaí agat?
+02:43  EN  With milk.
+02:46  GA  Le bainne.
+02:47  EN  With milk, please.
+02:51  GA  Le bainne, le do thoil.
+02:53  EN  No sugar.
+02:56  GA  Gan siúcra.
+02:57  EN  With milk, please.
+03:01  GA  Le bainne, le do thoil.
+03:03  EN  Do you have scones?
+03:06  GA  An bhfuil scónaí agat?
+03:08  EN  Do you have scones?
+03:12  GA  An bhfuil scónaí agat?
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

@@ -1,0 +1,234 @@
+========================================================================
+Super Beginner Welsh · At the Café
+========================================================================
+
+Style:    YouTube Short, English → Welsh
+Level:    Pre-A1 (everyday spoken Welsh (standard, as taught to learners; North/South forms flagged in hints only when they differ))
+Video:    https://youtube.com/shorts/BQXF-Ow0NQU
+Pimsleur: https://youtu.be/GgJQIvbjbDc
+Glossika: https://youtu.be/Z3AeqhViRhI
+Series:   https://www.deckdrill.app/transcripts/super-beginner-welsh
+
+Learn 30 everyday Welsh expressions in a café and pub in Wales, from
+ordering coffee with milk and a slice of bara brith to three pints,
+cheers, paying by card and asking for the bill.
+
+The sentences (30)
+------------------
+
+ 1. Bore da!
+    Good morning!
+    Key expression: Bore da — good morning
+
+ 2. Ble mae'r caffi?
+    Where is the café?
+    Key expression: Ble mae — where is
+
+ 3. Ga i goffi?
+    Can I have a coffee?
+    Key expression: Ga i — can I have
+
+ 4. Coffi, os gwelwch yn dda.
+    A coffee, please.
+    Key expression: os gwelwch yn dda — please
+
+ 5. Coffi gyda llaeth.
+    Coffee with milk.
+    Key expression: gyda — with (North: efo)
+
+ 6. Dim siwgr.
+    No sugar.
+    Key expression: Dim — no, none
+
+ 7. Ga i de?
+    Can I have a tea?
+    Key expression: Ga i — can I have
+
+ 8. Te gyda llaeth.
+    Tea with milk.
+    Key expression: gyda — with
+
+ 9. Ga i ddau de?
+    Can I have two teas?
+    Key expression: Ga i — can I have
+
+10. Ga i gacen?
+    Can I have a cake?
+    Key expression: Ga i — can I have
+
+11. Te gyda chacen.
+    Tea with cake.
+    Key expression: gyda — with
+
+12. Blasus iawn!
+    Very delicious!
+    Key expression: Blasus — delicious
+
+13. Bara brith blasus!
+    Delicious bara brith!
+    Key expression: blasus — delicious
+
+14. Diolch yn fawr!
+    Thanks a lot!
+    Key expression: Diolch yn fawr — thanks a lot
+
+15. Ble mae'r dafarn?
+    Where is the pub?
+    Key expression: Ble mae — where is
+
+16. Ga i beint?
+    Can I have a pint?
+    Key expression: Ga i — can I have
+
+17. Peint, os gwelwch yn dda.
+    A pint, please.
+    Key expression: os gwelwch yn dda — please
+
+18. Ga i dri pheint?
+    Can I have three pints?
+    Key expression: Ga i — can I have
+
+19. Iechyd da!
+    Cheers!
+    Key expression: Iechyd da — cheers
+
+20. Iechyd da i chi!
+    Cheers to you!
+    Key expression: Iechyd da — cheers
+
+21. Peint blasus!
+    A delicious pint!
+    Key expression: blasus — delicious
+
+22. Ga i ddŵr?
+    Can I have some water?
+    Key expression: Ga i — can I have
+
+23. Dŵr, os gwelwch yn dda.
+    Water, please.
+    Key expression: os gwelwch yn dda — please
+
+24. Ble mae'r tŷ bach?
+    Where is the toilet?
+    Key expression: Ble mae — where is
+
+25. Faint yw'r peint?
+    How much is the pint?
+    Key expression: Faint yw — how much is
+
+26. Faint yw e?
+    How much is it?
+    Key expression: Faint yw — how much is
+
+27. Dim arian!
+    No money!
+    Key expression: Dim — no, none
+
+28. Ga i dalu gyda cherdyn?
+    Can I pay by card?
+    Key expression: Ga i — can I
+
+29. Ga i'r bil?
+    Can I have the bill?
+    Key expression: Ga i — can I have
+
+30. Diolch yn fawr iawn!
+    Thank you very much!
+    Key expression: Diolch yn fawr iawn — thank you very much
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · CY = Welsh
+
+00:04  EN  Good morning!
+00:05  CY  Bore da!
+00:06  CY  Bore da!
+00:08  EN  Where is the café?
+00:09  CY  Ble mae'r caffi?
+00:11  CY  Ble mae'r caffi?
+00:14  EN  Can I have a coffee?
+00:15  CY  Ga i goffi?
+00:16  CY  Ga i goffi?
+00:19  EN  A coffee, please.
+00:20  CY  Coffi, os gwelwch yn dda.
+00:23  CY  Coffi, os gwelwch yn dda.
+00:26  EN  Coffee with milk.
+00:27  CY  Coffi gyda llaeth.
+00:29  CY  Coffi gyda llaeth.
+00:32  EN  No sugar.
+00:33  CY  Dim siwgr.
+00:34  CY  Dim siwgr.
+00:37  EN  Can I have a tea?
+00:38  CY  Ga i de?
+00:39  CY  Ga i de?
+00:42  EN  Tea with milk.
+00:43  CY  Te gyda llaeth.
+00:45  CY  Te gyda llaeth.
+00:47  EN  Can I have two teas?
+00:49  CY  Ga i ddau de?
+00:51  CY  Ga i ddau de?
+00:53  EN  Can I have a cake?
+00:55  CY  Ga i gacen?
+00:56  CY  Ga i gacen?
+00:59  EN  Tea with cake.
+01:00  CY  Te gyda chacen.
+01:01  CY  Te gyda chacen.
+01:04  EN  Very delicious!
+01:05  CY  Blasus iawn!
+01:07  CY  Blasus iawn!
+01:09  EN  Delicious bara brith!
+01:11  CY  Bara brith blasus!
+01:13  CY  Bara brith blasus!
+01:16  EN  Thanks a lot!
+01:17  CY  Diolch yn fawr!
+01:19  CY  Diolch yn fawr!
+01:21  EN  Where is the pub?
+01:22  CY  Ble mae'r dafarn?
+01:24  CY  Ble mae'r dafarn?
+01:26  EN  Can I have a pint?
+01:28  CY  Ga i beint?
+01:29  CY  Ga i beint?
+01:32  EN  A pint, please.
+01:33  CY  Peint, os gwelwch yn dda.
+01:36  CY  Peint, os gwelwch yn dda.
+01:39  EN  Can I have three pints?
+01:40  CY  Ga i dri pheint?
+01:42  CY  Ga i dri pheint?
+01:45  EN  Cheers!
+01:46  CY  Iechyd da!
+01:48  CY  Iechyd da!
+01:50  EN  Cheers to you!
+01:51  CY  Iechyd da i chi!
+01:53  CY  Iechyd da i chi!
+01:56  EN  A delicious pint!
+01:57  CY  Peint blasus!
+01:59  CY  Peint blasus!
+02:01  EN  Can I have some water?
+02:03  CY  Ga i ddŵr?
+02:04  CY  Ga i ddŵr?
+02:07  EN  Water, please.
+02:08  CY  Dŵr, os gwelwch yn dda.
+02:10  CY  Dŵr, os gwelwch yn dda.
+02:14  EN  Where is the toilet?
+02:15  CY  Ble mae'r tŷ bach?
+02:17  CY  Ble mae'r tŷ bach?
+02:20  EN  How much is the pint?
+02:22  CY  Faint yw'r peint?
+02:23  CY  Faint yw'r peint?
+02:26  EN  How much is it?
+02:27  CY  Faint yw e?
+02:29  CY  Faint yw e?
+02:31  EN  No money!
+02:32  CY  Dim arian!
+02:33  CY  Dim arian!
+02:35  EN  Can I pay by card?
+02:37  CY  Ga i dalu gyda cherdyn?
+02:39  CY  Ga i dalu gyda cherdyn?
+02:43  EN  Can I have the bill?
+02:44  CY  Ga i'r bil?
+02:46  CY  Ga i'r bil?
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

@@ -1,0 +1,1278 @@
+{
+ "series": {
+  "daily-trump-in-spanish": {
+   "title": "Daily Trump in Spanish",
+   "language": "Spanish",
+   "level": "B2–C1",
+   "episodes": {
+    "nov-15-2026-trump-breaks-silence-on-flight-shutdown": {
+     "title": "Nov 15, 2026: Trump Breaks Silence on Flight Shutdown",
+     "key": "2026-11-15",
+     "date": "2026-11-15",
+     "order": "2026-11-15",
+     "styles": {
+      "pimsleur": "https://youtu.be/idXejFuCmt4",
+      "glossika": "https://youtu.be/rzAo2mWxza4"
+     }
+    },
+    "nov-16-2026-trump-heads-to-asia-talks-nvidia-and-kim": {
+     "title": "Nov 16, 2026: Trump Heads to Asia, Talks Nvidia and Kim",
+     "key": "2026-11-16",
+     "date": "2026-11-16",
+     "order": "2026-11-16",
+     "styles": {
+      "pimsleur": "https://youtu.be/4zDS0jD2Ay0",
+      "glossika": "https://youtu.be/j0KXtCuqV4g"
+     }
+    },
+    "nov-23-2026-nvidia-rehires-huang-after-trump-push": {
+     "title": "Nov 23, 2026: Nvidia Rehires Huang After Trump Push",
+     "key": "2026-11-23",
+     "date": "2026-11-23",
+     "order": "2026-11-23",
+     "styles": {
+      "pimsleur": "https://youtu.be/Q_UrjC3KXQ8",
+      "glossika": "https://youtu.be/BBK9rCTVYqI"
+     }
+    },
+    "nov-25-2026-trump-proposes-new-tariffs-on-14-partners": {
+     "title": "Nov 25, 2026: Trump Proposes New Tariffs on 14 Partners",
+     "key": "2026-11-25",
+     "date": "2026-11-25",
+     "order": "2026-11-25",
+     "styles": {
+      "short": "https://youtube.com/shorts/5Eg7kzWnMqk"
+     }
+    },
+    "nov-26-2026-trump-calls-gdp-data-fake-demands-probe": {
+     "title": "Nov 26, 2026: Trump Calls GDP Data Fake, Demands Probe",
+     "key": "2026-11-26",
+     "date": "2026-11-26",
+     "order": "2026-11-26",
+     "styles": {
+      "short": "https://youtube.com/shorts/ouiR_hbiLAA"
+     }
+    },
+    "nov-27-2026-trump-calls-gdp-figures-fake-wants-probe": {
+     "title": "Nov 27, 2026: Trump Calls GDP Figures Fake, Wants Probe",
+     "key": "2026-11-27",
+     "date": "2026-11-27",
+     "order": "2026-11-27",
+     "styles": {
+      "short": "https://youtube.com/shorts/s2lslv_UIFQ"
+     }
+    },
+    "nov-28-2026-us-pushed-venezuela-iraq-on-opec-reuters": {
+     "title": "Nov 28, 2026: US Pushed Venezuela, Iraq on OPEC: Reuters",
+     "key": "2026-11-28",
+     "date": "2026-11-28",
+     "order": "2026-11-28",
+     "styles": {
+      "short": "https://youtube.com/shorts/4JL81EQGbn8"
+     }
+    }
+   }
+  },
+  "nba-highlights-in-spanish": {
+   "title": "NBA Highlights in Spanish",
+   "language": "Spanish",
+   "level": "B2–C1",
+   "episodes": {
+    "nov-14-2026-proctor-s-triple-double-lifts-cavs": {
+     "title": "Nov 14, 2026: Proctor's Triple-Double Lifts Cavs",
+     "key": "2026-11-14",
+     "date": "2026-11-14",
+     "order": "2026-11-14",
+     "styles": {
+      "pimsleur": "https://youtu.be/CybgY5K-1L4",
+      "glossika": "https://youtu.be/YpdNOD9hBeY"
+     }
+    },
+    "nov-15-2026-lebron-passes-kidd-celtics-rout-dallas": {
+     "title": "Nov 15, 2026: LeBron Passes Kidd; Celtics Rout Dallas",
+     "key": "2026-11-15",
+     "date": "2026-11-15",
+     "order": "2026-11-15",
+     "styles": {
+      "pimsleur": "https://youtu.be/rrRj5KclrWw",
+      "glossika": "https://youtu.be/qJYfQA6DiuA"
+     }
+    },
+    "nov-16-2026-fears-triple-double-lifts-pelicans": {
+     "title": "Nov 16, 2026: Fears' Triple-Double Lifts Pelicans",
+     "key": "2026-11-16",
+     "date": "2026-11-16",
+     "order": "2026-11-16",
+     "styles": {
+      "pimsleur": "https://youtu.be/RSTSRJWSOOA",
+      "glossika": "https://youtu.be/lpXVWElr85Y"
+     }
+    },
+    "nov-17-2026-grimes-scores-47-as-lakers-win-in-ot": {
+     "title": "Nov 17, 2026: Grimes Scores 47 as Lakers Win in OT",
+     "key": "2026-11-17",
+     "date": "2026-11-17",
+     "order": "2026-11-17",
+     "styles": {
+      "pimsleur": "https://youtu.be/NRo8I_2ccjg",
+      "glossika": "https://youtu.be/OxFQfT3ZBEg"
+     }
+    },
+    "nov-23-2026-bucks-snap-13-game-skid-spurs-roll": {
+     "title": "Nov 23, 2026: Bucks Snap 13-Game Skid; Spurs Roll",
+     "key": "2026-11-23",
+     "date": "2026-11-23",
+     "order": "2026-11-23",
+     "styles": {
+      "pimsleur": "https://youtu.be/fLS9bX6wDwk",
+      "glossika": "https://youtu.be/6jF9ljto2yM"
+     }
+    },
+    "nov-25-2026-lebron-s-record-triple-double-tops-heat": {
+     "title": "Nov 25, 2026: LeBron's Record Triple-Double Tops Heat",
+     "key": "2026-11-25",
+     "date": "2026-11-25",
+     "order": "2026-11-25",
+     "styles": {
+      "short": "https://youtube.com/shorts/PRvTvDvqHUw"
+     }
+    },
+    "nov-26-2026-no-nba-games-on-thanksgiving-2026": {
+     "title": "Nov 26, 2026: No NBA Games on Thanksgiving 2026",
+     "key": "2026-11-26",
+     "date": "2026-11-26",
+     "order": "2026-11-26",
+     "styles": {
+      "short": "https://youtube.com/shorts/cVvlE_IU8ws"
+     }
+    },
+    "nov-27-2026-spurs-rally-past-lakers-heat-top-knicks": {
+     "title": "Nov 27, 2026: Spurs Rally Past Lakers; Heat Top Knicks",
+     "key": "2026-11-27",
+     "date": "2026-11-27",
+     "order": "2026-11-27",
+     "styles": {
+      "short": "https://youtube.com/shorts/Bw3sEthHc5Q"
+     }
+    },
+    "nov-28-2026-wizards-fire-keefe-after-116-91-loss": {
+     "title": "Nov 28, 2026: Wizards Fire Keefe After 116-91 Loss",
+     "key": "2026-11-28",
+     "date": "2026-11-28",
+     "order": "2026-11-28",
+     "styles": {
+      "short": "https://youtube.com/shorts/rTdvfmhFxzw"
+     }
+    }
+   }
+  },
+  "beginner-hungarian": {
+   "title": "Beginner Hungarian",
+   "language": "Hungarian",
+   "level": "A1",
+   "episodes": {
+    "hungarian-greetings": {
+     "title": "Hungarian Greetings",
+     "key": "greetings",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/eueYxXegPOA",
+      "glossika": "https://youtu.be/Hcp3EeeAYA8"
+     }
+    }
+   }
+  },
+  "super-beginner-thai": {
+   "title": "Super Beginner Thai",
+   "language": "Thai",
+   "level": "Pre-A1",
+   "episodes": {
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-28",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/1Aig-uew7cs",
+      "glossika": "https://youtu.be/m9bNw3_veYg",
+      "short": "https://youtube.com/shorts/qINGmCysrDo"
+     }
+    },
+    "at-the-store": {
+     "title": "At the Store",
+     "key": "store",
+     "date": "2026-11-28",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/Fz7dDRkuhTo",
+      "glossika": "https://youtu.be/F0tVNJ-5re8",
+      "short": "https://youtube.com/shorts/BN-NVQC8b8c"
+     }
+    },
+    "asking-for-help": {
+     "title": "Asking for Help",
+     "key": "help",
+     "date": "2026-11-28",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/ledoMgxejY0",
+      "glossika": "https://youtu.be/Z93NtPCKsmM",
+      "short": "https://youtube.com/shorts/4iA7GeWywyw"
+     }
+    },
+    "ordering-food": {
+     "title": "Ordering Food",
+     "key": "food",
+     "date": "2026-11-28",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/a4_WuYCybKw",
+      "glossika": "https://youtu.be/a5Vpl5zGeWs",
+      "short": "https://youtube.com/shorts/Zy26x3BQ3ZY"
+     }
+    },
+    "ladyboy-thai": {
+     "title": "Ladyboy Thai",
+     "key": "ladyboy",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/JGF_CupTVzE",
+      "glossika": "https://youtu.be/pmZwi5eFlNk"
+     }
+    },
+    "ladyboy-thai-after-dark": {
+     "title": "Ladyboy Thai",
+     "key": "after-dark",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/gt_xlr3qCdM",
+      "glossika": "https://youtu.be/JRRavO30TP0"
+     }
+    }
+   }
+  },
+  "boracay-trip": {
+   "title": "Boracay Trip",
+   "language": "Filipino",
+   "level": "Pre-A1",
+   "episodes": {
+    "my-friend-s-boracay-trip": {
+     "title": "My Friend's Boracay Trip",
+     "key": "boracay-trip",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/j23bo9eOd7A",
+      "glossika": "https://youtu.be/BcjazI57AZM"
+     }
+    }
+   }
+  },
+  "super-beginner-filipino": {
+   "title": "Super Beginner Filipino",
+   "language": "Filipino",
+   "level": "Pre-A1",
+   "episodes": {
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/0eWhnujGXeY",
+      "glossika": "https://youtu.be/dZBsR8umR5U"
+     }
+    },
+    "at-the-store": {
+     "title": "At the Store",
+     "key": "store",
+     "date": "2026-11-23",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/DcGRlMK_2Uw",
+      "glossika": "https://youtu.be/LDeXgz5aans"
+     }
+    },
+    "asking-for-help": {
+     "title": "Asking for Help",
+     "key": "help",
+     "date": "2026-11-23",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/t96V2Lqk2tc",
+      "glossika": "https://youtu.be/cEqcE9hN1dM"
+     }
+    }
+   }
+  },
+  "super-beginner-vietnamese": {
+   "title": "Super Beginner Vietnamese",
+   "language": "Vietnamese",
+   "level": "Pre-A1",
+   "episodes": {
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/sR5k2niEh1Q",
+      "glossika": "https://youtu.be/m4YyUC89iAA"
+     }
+    },
+    "at-the-store": {
+     "title": "At the Store",
+     "key": "store",
+     "date": "2026-11-23",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/aLEG4buM9CY",
+      "glossika": "https://youtu.be/HGF3vXQ795E"
+     }
+    },
+    "asking-for-help": {
+     "title": "Asking for Help",
+     "key": "help",
+     "date": "2026-11-23",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/J6aoZFJKeug",
+      "glossika": "https://youtu.be/8J1NZkTMZlQ"
+     }
+    },
+    "ordering-food": {
+     "title": "Ordering Food",
+     "key": "food",
+     "date": "2026-11-23",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/aw3Wv4CyxY0",
+      "glossika": "https://youtu.be/q9EwEdzbSdE"
+     }
+    },
+    "meeting-new-people": {
+     "title": "Meeting New People",
+     "key": "2026-11-25-1",
+     "date": "2026-11-25",
+     "order": "2026-11-25-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/K5f8uFZmqm4",
+      "glossika": "https://youtu.be/Xlyyw8VDFy8",
+      "short": "https://youtube.com/shorts/np7AO0JYOIs"
+     }
+    },
+    "numbers-and-prices": {
+     "title": "Numbers and Prices",
+     "key": "2026-11-25-2",
+     "date": "2026-11-25",
+     "order": "2026-11-25-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/ugq6A263Mj8",
+      "glossika": "https://youtu.be/5xRVgsp_xss",
+      "short": "https://youtube.com/shorts/qSgy_gOLFWE"
+     }
+    },
+    "at-the-hotel": {
+     "title": "At the Hotel",
+     "key": "2026-11-25-3",
+     "date": "2026-11-25",
+     "order": "2026-11-25-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/9XILk9Rl9bU",
+      "glossika": "https://youtu.be/AwHnftbRE3c",
+      "short": "https://youtube.com/shorts/KfRqQn576TI"
+     }
+    },
+    "family-and-friends": {
+     "title": "Family and Friends",
+     "key": "2026-11-26-1",
+     "date": "2026-11-26",
+     "order": "2026-11-26-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/ajxzzvbteDI",
+      "glossika": "https://youtu.be/2E6ekYsWEfs",
+      "short": "https://youtube.com/shorts/Izv6auXHiC4"
+     }
+    },
+    "days-and-times": {
+     "title": "Days and Times",
+     "key": "2026-11-26-2",
+     "date": "2026-11-26",
+     "order": "2026-11-26-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/BrR2Irkvq50",
+      "glossika": "https://youtu.be/kAgwIEESLjY",
+      "short": "https://youtube.com/shorts/_KB8WDHLjwU"
+     }
+    },
+    "at-the-hotel-2026-11-26-3": {
+     "title": "At the Hotel",
+     "key": "2026-11-26-3",
+     "date": "2026-11-26",
+     "order": "2026-11-26-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/EvTPdNZPrK4",
+      "glossika": "https://youtu.be/7-ZD12ZwgH0",
+      "short": "https://youtube.com/shorts/mWq9F_2bwto"
+     }
+    },
+    "weather-and-feelings": {
+     "title": "Weather and Feelings",
+     "key": "2026-11-26-4",
+     "date": "2026-11-26",
+     "order": "2026-11-26-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/Ypw1iOV9AvI",
+      "glossika": "https://youtu.be/j4IszDaQ4_Q",
+      "short": "https://youtube.com/shorts/idANNTsKAbs"
+     }
+    }
+   }
+  },
+  "super-beginner-persian": {
+   "title": "Super Beginner Persian",
+   "language": "Persian",
+   "level": "Pre-A1",
+   "episodes": {
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-23",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/2gpNQSJaYvc",
+      "glossika": "https://youtu.be/FAVScixVmCQ"
+     }
+    },
+    "at-the-store": {
+     "title": "At the Store",
+     "key": "store",
+     "date": "2026-11-23",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/yMZCPbVQDYE",
+      "glossika": "https://youtu.be/OfY2dFHHsaU"
+     }
+    },
+    "asking-for-help": {
+     "title": "Asking for Help",
+     "key": "help",
+     "date": "2026-11-23",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/-gWGcDFtayM",
+      "glossika": "https://youtu.be/gkogGOU1gpM"
+     }
+    },
+    "ordering-food": {
+     "title": "Ordering Food",
+     "key": "food",
+     "date": "2026-11-23",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/_Ik8ylDooF4",
+      "glossika": "https://youtu.be/jcQDvFsshsE"
+     }
+    }
+   }
+  },
+  "super-beginner-cantonese": {
+   "title": "Super Beginner Cantonese",
+   "language": "Cantonese",
+   "level": "Pre-A1",
+   "episodes": {
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-27",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/S_Y2yTDxjE8",
+      "glossika": "https://youtu.be/M5EkkRNFZSM",
+      "short": "https://youtube.com/shorts/gWQFc5h4Ncw"
+     }
+    },
+    "at-the-store": {
+     "title": "At the Store",
+     "key": "store",
+     "date": "2026-11-27",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/hs9q585o-28",
+      "glossika": "https://youtu.be/I0f1VCf6jz0",
+      "short": "https://youtube.com/shorts/TavToJHdaPo"
+     }
+    },
+    "asking-for-help": {
+     "title": "Asking for Help",
+     "key": "help",
+     "date": "2026-11-27",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/az8nRFzfjCs",
+      "glossika": "https://youtu.be/GCkA5dC6fQc",
+      "short": "https://youtube.com/shorts/4l0ZIv14R9c"
+     }
+    },
+    "ordering-food": {
+     "title": "Ordering Food",
+     "key": "food",
+     "date": "2026-11-27",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/ZIRbegIUHBc",
+      "glossika": "https://youtu.be/NCniCWwD2j4",
+      "short": "https://youtube.com/shorts/zO6eVQWF5uM"
+     }
+    }
+   }
+  },
+  "advanced-spanish": {
+   "title": "Advanced Spanish",
+   "language": "Spanish",
+   "level": "B2–C1",
+   "episodes": {
+    "negotiating-a-job-offer": {
+     "title": "Negotiating a Job Offer",
+     "key": "2026-11-23-1",
+     "date": "2026-11-23",
+     "order": "2026-11-23-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/i6cH2oH5-Ls",
+      "glossika": "https://youtu.be/8bhqaLDY4RY"
+     }
+    },
+    "dia-de-muertos-traditions": {
+     "title": "Día de Muertos Traditions",
+     "key": "2026-11-23-2",
+     "date": "2026-11-23",
+     "order": "2026-11-23-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/BIdT1pWoHF0",
+      "glossika": "https://youtu.be/R3SaHYcma0Q"
+     }
+    },
+    "renting-an-apartment": {
+     "title": "Renting an Apartment",
+     "key": "2026-11-23-3",
+     "date": "2026-11-23",
+     "order": "2026-11-23-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/J2fdP9BW-nU",
+      "glossika": "https://youtu.be/p2QR4gULsdc"
+     }
+    }
+   }
+  },
+  "beginner-french": {
+   "title": "Beginner French",
+   "language": "French",
+   "level": "A1",
+   "episodes": {
+    "ordering-at-a-cafe": {
+     "title": "Ordering at a Café",
+     "key": "2026-11-23-4",
+     "date": "2026-11-23",
+     "order": "2026-11-23-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/T-yV0cNO1ic",
+      "glossika": "https://youtu.be/Av2DFBKVMEU",
+      "short": "https://youtube.com/shorts/OiGnQU8oAzo"
+     }
+    },
+    "ordering-at-a-cafe-2026-11-24-5": {
+     "title": "Ordering at a Café",
+     "key": "2026-11-24-5",
+     "date": "2026-11-24",
+     "order": "2026-11-24-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/Ygnk2xF4Lws",
+      "glossika": "https://youtu.be/Q5ZvV9t4qh8",
+      "short": "https://youtube.com/shorts/SEsNm1Yd9OU"
+     }
+    }
+   }
+  },
+  "intermediate-thai": {
+   "title": "Intermediate Thai",
+   "language": "Thai",
+   "level": "B1",
+   "episodes": {
+    "ordering-street-food": {
+     "title": "Ordering Street Food",
+     "key": "2026-11-23-5",
+     "date": "2026-11-23",
+     "order": "2026-11-23-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/BqVqzxJnY_I",
+      "glossika": "https://youtu.be/1Y5oK34FHfQ"
+     }
+    },
+    "taking-a-tuk-tuk": {
+     "title": "Taking a Tuk-Tuk",
+     "key": "2026-11-24-1",
+     "date": "2026-11-24",
+     "order": "2026-11-24-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/7m17HaeaQYI",
+      "glossika": "https://youtu.be/joCl0sg74Vo",
+      "short": "https://youtube.com/shorts/dglD4Vokt2Q"
+     }
+    },
+    "at-the-thai-pharmacy": {
+     "title": "At the Thai Pharmacy",
+     "key": "2026-11-24-2",
+     "date": "2026-11-24",
+     "order": "2026-11-24-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/qBNNQJJ4wrE",
+      "glossika": "https://youtu.be/T3blZHSkXkc",
+      "short": "https://youtube.com/shorts/xQI4djlJacA"
+     }
+    },
+    "shopping-at-chatuchak-market": {
+     "title": "Shopping at Chatuchak Market",
+     "key": "2026-11-24-3",
+     "date": "2026-11-24",
+     "order": "2026-11-24-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/JmI7EZS1wqA",
+      "glossika": "https://youtu.be/UNhjN-3OaxE",
+      "short": "https://youtube.com/shorts/X7AyDIKsp8Q"
+     }
+    }
+   }
+  },
+  "advanced-hungarian": {
+   "title": "Advanced Hungarian",
+   "language": "Hungarian",
+   "level": "B2–C1",
+   "episodes": {
+    "renting-a-budapest-apartment": {
+     "title": "Renting a Budapest Apartment",
+     "key": "2026-11-24-4",
+     "date": "2026-11-24",
+     "order": "2026-11-24-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/jwblMzu53zo",
+      "glossika": "https://youtu.be/BE8VUKQODhY",
+      "short": "https://youtube.com/shorts/WPlJbgUmxbo"
+     }
+    }
+   }
+  },
+  "beginner-portuguese": {
+   "title": "Beginner Portuguese",
+   "language": "Portuguese",
+   "level": "A1",
+   "episodes": {
+    "ordering-at-a-cafe": {
+     "title": "Ordering at a Café",
+     "key": "2026-11-25-4",
+     "date": "2026-11-25",
+     "order": "2026-11-25-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/1DuvwGGI1zg",
+      "glossika": "https://youtu.be/avsiA4yGMYg",
+      "short": "https://youtube.com/shorts/3K9oy0y3iow"
+     }
+    }
+   }
+  },
+  "intermediate-hungarian": {
+   "title": "Intermediate Hungarian",
+   "language": "Hungarian",
+   "level": "B1",
+   "episodes": {
+    "taking-the-budapest-tram": {
+     "title": "Taking the Budapest Tram",
+     "key": "2026-11-25-5",
+     "date": "2026-11-25",
+     "order": "2026-11-25-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/nA4Ev4MCkYA",
+      "glossika": "https://youtu.be/IgzO_SmsQOs",
+      "short": "https://youtube.com/shorts/nskl48HzYws"
+     }
+    }
+   }
+  },
+  "elementary-french": {
+   "title": "Elementary French",
+   "language": "French",
+   "level": "A2",
+   "episodes": {
+    "ordering-at-a-cafe": {
+     "title": "Ordering at a Café",
+     "key": "2026-11-26-5",
+     "date": "2026-11-26",
+     "order": "2026-11-26-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/Icnm_UafX0A",
+      "glossika": "https://youtu.be/SKTqPwLGa7o",
+      "short": "https://youtube.com/shorts/74DupasBfX4"
+     }
+    },
+    "buying-train-tickets": {
+     "title": "Buying Train Tickets",
+     "key": "2026-11-27-1",
+     "date": "2026-11-27",
+     "order": "2026-11-27-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/ryX4Xilaz6o",
+      "glossika": "https://youtu.be/n_dta8nL0b8",
+      "short": "https://youtube.com/shorts/AGFcXZAPv78"
+     }
+    },
+    "at-the-bakery": {
+     "title": "At the Bakery",
+     "key": "2026-11-27-2",
+     "date": "2026-11-27",
+     "order": "2026-11-27-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/vcaYgy6e-9s",
+      "glossika": "https://youtu.be/zsaeNdeqACk",
+      "short": "https://youtube.com/shorts/Gh1JmkjYMsw"
+     }
+    },
+    "asking-for-directions": {
+     "title": "Asking for Directions",
+     "key": "2026-11-27-3",
+     "date": "2026-11-27",
+     "order": "2026-11-27-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/B86w_iegMqU",
+      "glossika": "https://youtu.be/lNDv2cUKNEY",
+      "short": "https://youtube.com/shorts/dI4XzMh2DzI"
+     }
+    },
+    "checking-into-a-hotel": {
+     "title": "Checking Into a Hotel",
+     "key": "2026-11-27-4",
+     "date": "2026-11-27",
+     "order": "2026-11-27-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/ww-3epLKtqA",
+      "glossika": "https://youtu.be/8kdpH8Q7-ow",
+      "short": "https://youtube.com/shorts/Xcw0OxB0Ocs"
+     }
+    }
+   }
+  },
+  "advanced-french": {
+   "title": "Advanced French",
+   "language": "French",
+   "level": "B2–C1",
+   "episodes": {
+    "negotiating-a-job-offer": {
+     "title": "Negotiating a Job Offer",
+     "key": "2026-11-27-5",
+     "date": "2026-11-27",
+     "order": "2026-11-27-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/5VFNkdz8QCs",
+      "glossika": "https://youtu.be/5v9f9AOzQ1o",
+      "short": "https://youtube.com/shorts/vvuAynB1IZQ"
+     }
+    },
+    "handling-a-workplace-conflict": {
+     "title": "Handling a Workplace Conflict",
+     "key": "2026-11-28-1",
+     "date": "2026-11-28",
+     "order": "2026-11-28-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/5nvl583jE8s",
+      "glossika": "https://youtu.be/NP-zYBcJwvw",
+      "short": "https://youtube.com/shorts/d55erdJGWX0"
+     }
+    },
+    "disputing-a-rental-deposit": {
+     "title": "Disputing a Rental Deposit",
+     "key": "2026-11-28-2",
+     "date": "2026-11-28",
+     "order": "2026-11-28-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/WiOd8HNHXj0",
+      "glossika": "https://youtu.be/Nr2TlqxHcl8",
+      "short": "https://youtube.com/shorts/D4EMGQRjXx0"
+     }
+    },
+    "debating-remote-work": {
+     "title": "Debating Remote Work",
+     "key": "2026-11-28-3",
+     "date": "2026-11-28",
+     "order": "2026-11-28-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/nm-aOogrWnU",
+      "glossika": "https://youtu.be/lWPoplA0Tc0",
+      "short": "https://youtube.com/shorts/Z9JQ9aUnR9Q"
+     }
+    },
+    "filing-an-insurance-claim": {
+     "title": "Filing an Insurance Claim",
+     "key": "2026-11-29-1",
+     "date": "2026-11-29",
+     "order": "2026-11-29-1",
+     "styles": {
+      "pimsleur": "https://youtu.be/vCWRpZnwrx4",
+      "glossika": "https://youtu.be/ZD-QTGHfs2Q",
+      "short": "https://youtube.com/shorts/kHvxPjAxz44"
+     }
+    },
+    "debating-climate-policy": {
+     "title": "Debating Climate Policy",
+     "key": "2026-11-29-2",
+     "date": "2026-11-29",
+     "order": "2026-11-29-2",
+     "styles": {
+      "pimsleur": "https://youtu.be/7DY-gip6QJI",
+      "glossika": "https://youtu.be/3yxivaW33os",
+      "short": "https://youtube.com/shorts/LNT4mqZwtl4"
+     }
+    },
+    "giving-a-work-presentation": {
+     "title": "Giving a Work Presentation",
+     "key": "2026-11-29-3",
+     "date": "2026-11-29",
+     "order": "2026-11-29-3",
+     "styles": {
+      "pimsleur": "https://youtu.be/PLE70ajCR64",
+      "glossika": "https://youtu.be/4yX8BU6DlbQ",
+      "short": "https://youtube.com/shorts/xL-b4hYEBwQ"
+     }
+    }
+   }
+  },
+  "advanced-portuguese": {
+   "title": "Advanced Portuguese",
+   "language": "Portuguese",
+   "level": "B2–C1",
+   "episodes": {
+    "negotiating-a-job-offer": {
+     "title": "Negotiating a Job Offer",
+     "key": "2026-11-28-4",
+     "date": "2026-11-28",
+     "order": "2026-11-28-4",
+     "styles": {
+      "pimsleur": "https://youtu.be/YhFNZbuphg8",
+      "glossika": "https://youtu.be/9fV1NlUKHUA",
+      "short": "https://youtube.com/shorts/Olsb9f7UEnk"
+     }
+    }
+   }
+  },
+  "beginner-filipino": {
+   "title": "Beginner Filipino",
+   "language": "Filipino",
+   "level": "A1",
+   "episodes": {
+    "riding-a-jeepney": {
+     "title": "Riding a Jeepney",
+     "key": "2026-11-28-5",
+     "date": "2026-11-28",
+     "order": "2026-11-28-5",
+     "styles": {
+      "pimsleur": "https://youtu.be/VX96UC5t3YQ",
+      "glossika": "https://youtu.be/C0ahjh59G-M",
+      "short": "https://youtube.com/shorts/djURbUN7bKk"
+     }
+    }
+   }
+  },
+  "thanksgiving-in-spanish": {
+   "title": "Thanksgiving in Spanish",
+   "language": "Spanish",
+   "level": "A2",
+   "episodes": {
+    "thanksgiving-dinner": {
+     "title": "Thanksgiving Dinner",
+     "key": "thanksgiving-dinner",
+     "date": "2026-11-26",
+     "order": "0000",
+     "styles": {
+      "short": "https://youtube.com/shorts/jA1e8rmDhhA"
+     }
+    }
+   }
+  },
+  "black-friday-in-spanish": {
+   "title": "Black Friday in Spanish",
+   "language": "Spanish",
+   "level": "A2",
+   "episodes": {
+    "black-friday-shopping": {
+     "title": "Black Friday Shopping",
+     "key": "black-friday-shopping",
+     "date": "2026-11-26",
+     "order": "0000",
+     "styles": {
+      "short": "https://youtube.com/shorts/sGu7miFBQQQ"
+     }
+    }
+   }
+  },
+  "gta-6-in-spanish": {
+   "title": "GTA 6 in Spanish",
+   "language": "Spanish",
+   "level": "B1",
+   "episodes": {
+    "welcome-to-vice-city": {
+     "title": "Welcome to Vice City",
+     "key": "welcome-to-vice-city",
+     "date": "2026-11-26",
+     "order": "0000",
+     "styles": {
+      "short": "https://youtube.com/shorts/-0D-7jrz_0g"
+     }
+    },
+    "lucia-and-jason": {
+     "title": "Lucia and Jason",
+     "key": "lucia-and-jason",
+     "date": "2026-11-27",
+     "order": "0001",
+     "styles": {
+      "short": "https://youtube.com/shorts/6CmkAugDgFs"
+     }
+    },
+    "planning-the-job": {
+     "title": "Planning the Job",
+     "key": "planning-a-heist",
+     "date": "2026-11-26",
+     "order": "0002",
+     "styles": {
+      "short": "https://youtube.com/shorts/_mVPUClN6-U"
+     }
+    },
+    "leonida-road-trip": {
+     "title": "Leonida Road Trip",
+     "key": "leonida-road-trip",
+     "date": "2026-11-26",
+     "order": "0003",
+     "styles": {
+      "short": "https://youtube.com/shorts/xc0DQUHD6zw"
+     }
+    },
+    "cops-and-chases": {
+     "title": "Cops and Chases",
+     "key": "cops-and-chases",
+     "date": "2026-11-26",
+     "order": "0004",
+     "styles": {
+      "short": "https://youtube.com/shorts/p7tWlN-qFN0"
+     }
+    },
+    "going-viral-in-leonida": {
+     "title": "Going Viral in Leonida",
+     "key": "social-media-leonida",
+     "date": "2026-11-26",
+     "order": "0005",
+     "styles": {
+      "short": "https://youtube.com/shorts/yL5QPyx409M"
+     }
+    }
+   }
+  },
+  "super-beginner-welsh": {
+   "title": "Super Beginner Welsh",
+   "language": "Welsh",
+   "level": "Pre-A1",
+   "episodes": {
+    "hello-and-introductions": {
+     "title": "Hello and Introductions",
+     "key": "greetings",
+     "date": "2026-11-27",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/H8W5ExqGGkM",
+      "glossika": "https://youtu.be/20TrnDB1-5A",
+      "short": "https://youtube.com/shorts/2hCzKPaUfek"
+     }
+    },
+    "at-the-cafe": {
+     "title": "At the Café",
+     "key": "cafe",
+     "date": "2026-11-28",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/GgJQIvbjbDc",
+      "glossika": "https://youtu.be/Z3AeqhViRhI",
+      "short": "https://youtube.com/shorts/BQXF-Ow0NQU"
+     }
+    },
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-27",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/5fx6HCRewz4",
+      "glossika": "https://youtu.be/JexEex4pPh8",
+      "short": "https://youtube.com/shorts/79UfZ2K0y_U"
+     }
+    },
+    "at-the-shop": {
+     "title": "At the Shop",
+     "key": "shop",
+     "date": "2026-11-27",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/xxXgpZWfhxA",
+      "glossika": "https://youtu.be/89OItxlcLUE",
+      "short": "https://youtube.com/shorts/3OfkwLC0ago"
+     }
+    }
+   }
+  },
+  "super-beginner-irish": {
+   "title": "Super Beginner Irish",
+   "language": "Irish",
+   "level": "Pre-A1",
+   "episodes": {
+    "hello-and-introductions": {
+     "title": "Hello and Introductions",
+     "key": "greetings",
+     "date": "2026-11-27",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/BBzby1ACZFM",
+      "glossika": "https://youtu.be/y_xu_K6W_gs",
+      "short": "https://youtube.com/shorts/T2vJjdfKCbI"
+     }
+    },
+    "at-the-cafe": {
+     "title": "At the Café",
+     "key": "cafe",
+     "date": "2026-11-27",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/QrKkQgVwOl4",
+      "glossika": "https://youtu.be/oBEohdqHHSg",
+      "short": "https://youtube.com/shorts/lStHn-29udw"
+     }
+    },
+    "getting-around": {
+     "title": "Getting Around",
+     "key": "getting-around",
+     "date": "2026-11-28",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/d3DfAeTAk1w",
+      "glossika": "https://youtu.be/sPm31_OWCks",
+      "short": "https://youtube.com/shorts/-4E8SKtSAgY"
+     }
+    },
+    "at-the-shop": {
+     "title": "At the Shop",
+     "key": "shop",
+     "date": "2026-11-28",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/ljH2zIYTeVY",
+      "glossika": "https://youtu.be/sTL-5PfZ9Po",
+      "short": "https://youtube.com/shorts/39RUofB9zeI"
+     }
+    }
+   }
+  },
+  "super-beginner-maori": {
+   "title": "Super Beginner Māori",
+   "language": "Māori",
+   "level": "Pre-A1",
+   "episodes": {
+    "hello-and-introductions": {
+     "title": "Hello and Introductions",
+     "key": "greetings",
+     "date": "2026-11-27",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/JrnBVa6qZsE",
+      "glossika": "https://youtu.be/jzPmvvNuRkE",
+      "short": "https://youtube.com/shorts/U9jW3vn7ghU"
+     }
+    }
+   }
+  },
+  "spanish-sentence-patterns": {
+   "title": "Spanish Sentence Patterns",
+   "language": "Spanish",
+   "level": "B2–C1",
+   "episodes": {
+    "what-if-conditions": {
+     "title": "What If: Conditions",
+     "key": "if-only",
+     "date": "2026-11-28",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/bkPQFi-kmjQ",
+      "glossika": "https://youtu.be/sCaG7VHf3GM",
+      "short": "https://youtube.com/shorts/X4vHaulnlpg"
+     }
+    },
+    "opinions-and-reactions": {
+     "title": "Opinions and Reactions",
+     "key": "opinions",
+     "date": "2026-11-28",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/9qrNoesEpRE",
+      "glossika": "https://youtu.be/ercuW2mIHm4",
+      "short": "https://youtube.com/shorts/eeD1nH01Emk"
+     }
+    },
+    "time-and-change": {
+     "title": "Time and Change",
+     "key": "time-and-change",
+     "date": "2026-11-28",
+     "order": "0002",
+     "styles": {
+      "pimsleur": "https://youtu.be/2Qle4SJ-pTc",
+      "glossika": "https://youtu.be/9uevVFlGH90",
+      "short": "https://youtube.com/shorts/CXPy2RJiJkc"
+     }
+    },
+    "emphasis-and-nuance": {
+     "title": "Emphasis and Nuance",
+     "key": "emphasis",
+     "date": "2026-11-28",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/bIEGgZnrbHY",
+      "glossika": "https://youtu.be/j_cAj94nfNw",
+      "short": "https://youtube.com/shorts/eLQbA6nQslI"
+     }
+    },
+    "everyday-latino-patterns": {
+     "title": "Everyday Latino Patterns",
+     "key": "everyday-latino",
+     "date": "2026-11-28",
+     "order": "0004",
+     "styles": {
+      "pimsleur": "https://youtu.be/SCM1Jj7SPiE",
+      "glossika": "https://youtu.be/mWmMtED9qcs",
+      "short": "https://youtube.com/shorts/K51pYHv-490"
+     }
+    }
+   }
+  },
+  "alice-in-wonderland-in-spanish": {
+   "title": "Alice in Wonderland in Spanish",
+   "language": "Spanish",
+   "level": "B1",
+   "episodes": {
+    "chapter-1-down-the-rabbit-hole": {
+     "title": "Chapter 1: Down the Rabbit-Hole",
+     "key": "01-down-the-rabbit-hole",
+     "date": "2026-11-28",
+     "order": "0000",
+     "styles": {
+      "pimsleur": "https://youtu.be/41xRGaAIyFE",
+      "glossika": "https://youtu.be/ihwWOex3jk8",
+      "short": "https://youtube.com/shorts/Nhrugk5Zndc"
+     }
+    },
+    "chapter-2-the-pool-of-tears": {
+     "title": "Chapter 2: The Pool of Tears",
+     "key": "02-the-pool-of-tears",
+     "date": "2026-11-28",
+     "order": "0001",
+     "styles": {
+      "pimsleur": "https://youtu.be/tjATYli9fEw",
+      "glossika": "https://youtu.be/F0rFDw3d_xM",
+      "short": "https://youtube.com/shorts/2NuxCetrumM"
+     }
+    },
+    "chapter-4-the-rabbit-sends-in-a-little-bill": {
+     "title": "Chapter 4: The Rabbit Sends in a Little Bill",
+     "key": "04-the-rabbit-sends-in-a-little-bill",
+     "date": "2026-11-28",
+     "order": "0003",
+     "styles": {
+      "pimsleur": "https://youtu.be/NunQ5g0x-vk",
+      "glossika": "https://youtu.be/qztrZdTI8Bw",
+      "short": "https://youtube.com/shorts/nBDwmElOQ8k"
+     }
+    },
+    "chapter-5-advice-from-a-caterpillar": {
+     "title": "Chapter 5: Advice from a Caterpillar",
+     "key": "05-advice-from-a-caterpillar",
+     "date": "2026-11-28",
+     "order": "0004",
+     "styles": {
+      "pimsleur": "https://youtu.be/cQZNN2ODarw",
+      "glossika": "https://youtu.be/7x7c1X9hyCA",
+      "short": "https://youtube.com/shorts/fdFgOlE8wmo"
+     }
+    },
+    "chapter-6-pig-and-pepper": {
+     "title": "Chapter 6: Pig and Pepper",
+     "key": "06-pig-and-pepper",
+     "date": "2026-11-28",
+     "order": "0005",
+     "styles": {
+      "pimsleur": "https://youtu.be/MRpTMDRI33E",
+      "glossika": "https://youtu.be/oo5s0AXnE5w",
+      "short": "https://youtube.com/shorts/WtXsdSmjGz0"
+     }
+    },
+    "chapter-7-a-mad-tea-party": {
+     "title": "Chapter 7: A Mad Tea-Party",
+     "key": "07-a-mad-tea-party",
+     "date": "2026-11-28",
+     "order": "0006",
+     "styles": {
+      "pimsleur": "https://youtu.be/bir7ixoY9qA",
+      "glossika": "https://youtu.be/fDnIYcumtpo",
+      "short": "https://youtube.com/shorts/9a99nJSgYv0"
+     }
+    },
+    "chapter-8-the-queen-s-croquet-ground": {
+     "title": "Chapter 8: The Queen's Croquet-Ground",
+     "key": "08-the-queens-croquet-ground",
+     "date": "2026-11-28",
+     "order": "0007",
+     "styles": {
+      "pimsleur": "https://youtu.be/1FwcM3A8NdI",
+      "glossika": "https://youtu.be/4BfHQOw9LTQ",
+      "short": "https://youtube.com/shorts/6ijli2EFQcg"
+     }
+    },
+    "chapter-10-the-lobster-quadrille": {
+     "title": "Chapter 10: The Lobster Quadrille",
+     "key": "10-the-lobster-quadrille",
+     "date": "2026-11-28",
+     "order": "0009",
+     "styles": {
+      "pimsleur": "https://youtu.be/5HxChOUylP0",
+      "glossika": "https://youtu.be/YrlK0Czc-9w",
+      "short": "https://youtube.com/shorts/PSizzE8swfw"
+     }
+    },
+    "chapter-11-who-stole-the-tarts": {
+     "title": "Chapter 11: Who Stole the Tarts?",
+     "key": "11-who-stole-the-tarts",
+     "date": "2026-11-29",
+     "order": "0010",
+     "styles": {
+      "pimsleur": "https://youtu.be/NwbVWCKCSek",
+      "glossika": "https://youtu.be/M1PFOEnzflw",
+      "short": "https://youtube.com/shorts/h7ZwNEs8Wj0"
+     }
+    },
+    "chapter-12-alice-s-evidence": {
+     "title": "Chapter 12: Alice's Evidence",
+     "key": "12-alices-evidence",
+     "date": "2026-11-29",
+     "order": "0011",
+     "styles": {
+      "pimsleur": "https://youtu.be/Uw6h7JRAVhM",
+      "glossika": "https://youtu.be/dTcf0BY_iRQ",
+      "short": "https://youtube.com/shorts/4nTqZSP6_GA"
+     }
+    }
+   }
+  }
+ }
+}
