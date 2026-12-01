@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-27 series · 104 episodes
+28 series · 105 episodes
 
 Cantonese
 ---------
@@ -91,6 +91,9 @@ Black Friday in Spanish (A2) · 1 episode
 
 Daily Trump in Spanish (B2–C1) · 7 episodes
   https://www.deckdrill.app/transcripts/daily-trump-in-spanish
+
+Daily Trump in Spanish (B2–C1) · 1 episode
+  https://www.deckdrill.app/transcripts/daily-trump
 
 GTA 6 in Spanish (B1) · 6 episodes
   https://www.deckdrill.app/transcripts/gta-6-in-spanish
