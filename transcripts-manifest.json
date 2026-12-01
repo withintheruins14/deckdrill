@@ -1298,6 +1298,22 @@
      }
     }
    }
+  },
+  "nba-highlights": {
+   "title": "NBA Highlights in Spanish",
+   "language": "Spanish",
+   "level": "B2–C1",
+   "episodes": {
+    "2026-11-29": {
+     "title": "Nov 29, 2026: Warriors Edge Clippers; Wemby Scores 40",
+     "key": "2026-11-29",
+     "date": "2026-11-29",
+     "order": "2026-11-29",
+     "styles": {
+      "short": "https://youtube.com/shorts/ckZsp4uApfQ"
+     }
+    }
+   }
   }
  }
 }

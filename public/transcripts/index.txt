@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-28 series · 106 episodes
+29 series · 107 episodes
 
 Cantonese
 ---------
@@ -100,6 +100,9 @@ GTA 6 in Spanish (B1) · 6 episodes
 
 NBA Highlights in Spanish (B2–C1) · 9 episodes
   https://www.deckdrill.app/transcripts/nba-highlights-in-spanish
+
+NBA Highlights in Spanish (B2–C1) · 1 episode
+  https://www.deckdrill.app/transcripts/nba-highlights
 
 Spanish Sentence Patterns (B2–C1) · 5 episodes
   https://www.deckdrill.app/transcripts/spanish-sentence-patterns
