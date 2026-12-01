@@ -1,0 +1,341 @@
+========================================================================
+Advanced French · Discussing Artificial Intelligence
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → French
+Level:    B2–C1 (everyday standard French)
+Video:    https://youtu.be/Xxodvs-PxuE
+Pimsleur: https://youtu.be/B2xv_8DciCY
+Short:    https://youtube.com/shorts/0xZe89HzNoQ
+Series:   https://www.deckdrill.app/transcripts/advanced-french
+
+Learn 30 everyday French expressions on artificial intelligence, from
+Sciences Po's ChatGPT ban and the IMF's slow-moving tsunami to
+Hollywood's writers' strike, a prize-winning AI painting, and France's
+Mistral.
+
+The sentences (30)
+------------------
+
+ 1. Alan Turing se creusait la tête : les machines peuvent-elles penser
+    ?
+    Alan Turing racked his brains: can machines think?
+    Key expression: se creusait la tête — was racking his brains
+
+ 2. Lancé le trente novembre deux mille vingt-deux, ChatGPT a fait un
+    tabac.
+    Launched on November thirtieth, two thousand twenty-two, ChatGPT was
+    a smash hit.
+    Key expression: a fait un tabac — was a huge hit
+
+ 3. Face à ChatGPT, Google n'en menait pas large, d'où son code rouge.
+    Faced with ChatGPT, Google was feeling pretty nervous, hence its
+    code red.
+    Key expression: n'en menait pas large — was feeling nervous / on
+    edge
+
+ 4. Geoffrey Hinton, prix Nobel de physique ? J'en suis resté bouche
+    bée.
+    Geoffrey Hinton, Nobel Prize in Physics? I was left speechless.
+    Key expression: J'en suis resté bouche bée — I was left speechless /
+    open-mouthed
+
+ 5. En deux mille vingt-trois, Sciences Po a mis le holà à ChatGPT.
+    In two thousand twenty-three, Sciences Po put a stop to ChatGPT.
+    Key expression: a mis le holà — put a stop to
+
+ 6. Sciences Po menaçait de mettre à la porte quiconque trichait avec
+    ChatGPT.
+    Sciences Po threatened to kick out anyone who cheated with ChatGPT.
+    Key expression: mettre à la porte — to kick out / to expel
+
+ 7. Force est de constater que l'IA aide beaucoup d'élèves à réviser.
+    You have to admit that AI helps a lot of students revise.
+    Key expression: Force est de constater — one has to admit / it must
+    be said
+
+ 8. Pour l'UNESCO, l'IA avant treize ans, ce serait brûler les étapes.
+    For UNESCO, AI before age thirteen would be rushing things.
+    Key expression: ce serait brûler les étapes — would be rushing
+    things / skipping steps
+
+ 9. L'IA sans profs formés, c'est mettre la charrue avant les bœufs.
+    AI without trained teachers is putting the cart before the horse.
+    Key expression: mettre la charrue avant les bœufs — to put the cart
+    before the horse
+
+10. MIA Seconde propose des exercices sur mesure en maths et en
+    français.
+    MIA Seconde offers tailor-made exercises in maths and French.
+    Key expression: sur mesure — tailor-made / customized
+
+11. Deux cent mille lycéens devaient essuyer les plâtres de MIA Seconde.
+    Two hundred thousand high schoolers were to be the guinea pigs for
+    MIA Seconde.
+    Key expression: essuyer les plâtres — to be the first to try
+    something (and suffer its teething problems)
+
+12. Avec l'IA, certains élèves risquent de ne plus faire travailler
+    leurs méninges.
+    With AI, some students risk no longer using their brains.
+    Key expression: faire travailler leurs méninges — to use their
+    brains / get their gray matter working
+
+13. Le FMI tire la sonnette d'alarme sur l'IA et l'emploi mondial.
+    The IMF is sounding the alarm about AI and global employment.
+    Key expression: tire la sonnette d'alarme — sounds the alarm
+
+14. Selon le FMI, les économies avancées sont aux premières loges de
+    l'IA.
+    According to the IMF, advanced economies are in the front row for
+    AI.
+    Key expression: aux premières loges — in the front row / first in
+    line
+
+15. Georgieva parle d'un tsunami au ralenti : elle ne mâche pas ses
+    mots.
+    Georgieva talks about a slow-moving tsunami: she doesn't mince her
+    words.
+    Key expression: elle ne mâche pas ses mots — she doesn't mince her
+    words
+
+16. Kristalina Georgieva prévient : les jeunes risquent de payer les
+    pots cassés.
+    Kristalina Georgieva warns that young people risk bearing the brunt.
+    Key expression: payer les pots cassés — to pay for the damage / bear
+    the consequences
+
+17. Les scénaristes d'Hollywood ont tenu bon pendant cent quarante-huit
+    jours de grève.
+    Hollywood screenwriters held firm through one hundred forty-eight
+    days of strike.
+    Key expression: ont tenu bon — held firm / stood their ground
+
+18. Les scénaristes d'Hollywood ont obtenu gain de cause face à l'IA.
+    Hollywood screenwriters won their case against AI.
+    Key expression: ont obtenu gain de cause — won their case / got what
+    they wanted
+
+19. Rapport Aghion-Bouverot : rester les bras croisés face à l'IA
+    coûterait plus cher.
+    Aghion-Bouverot report: sitting idly by in the face of AI would cost
+    more.
+    Key expression: rester les bras croisés — to sit idly by / do
+    nothing
+
+20. Jason Allen a coiffé les artistes au poteau avec une image d'IA.
+    Jason Allen beat the artists to the prize with an AI image.
+    Key expression: a coiffé les artistes au poteau — beat the artists
+    at the finish line
+
+21. Le sacre de « Théâtre D'opéra Spatial » a mis les artistes hors
+    d'eux.
+    The win of Théâtre D'opéra Spatial made artists furious.
+    Key expression: a mis les artistes hors d'eux — made the artists
+    furious
+
+22. Jason Allen s'y est repris à six cent vingt-quatre fois.
+    Jason Allen had to try six hundred twenty-four times.
+    Key expression: s'y est repris à — had to try (repeatedly) / took
+    several attempts
+
+23. Côté droit d'auteur, Jason Allen a fait chou blanc aux États-Unis.
+    On copyright, Jason Allen came away empty-handed in the United
+    States.
+    Key expression: a fait chou blanc — came away empty-handed
+
+24. Dans « Théâtre D'opéra Spatial », l'IA s'est taillé la part du lion.
+    In Théâtre D'opéra Spatial, AI took the lion's share.
+    Key expression: s'est taillé la part du lion — took the lion's share
+
+25. Cela dit, l'IA peut aussi donner un coup de pouce aux artistes.
+    That said, AI can also give artists a helping hand.
+    Key expression: donner un coup de pouce — to give a helping hand / a
+    boost
+
+26. Avec le règlement sur l'IA, l'Union européenne serre la vis.
+    With the AI Act, the European Union is cracking down.
+    Key expression: serre la vis — tightens the screws / cracks down
+
+27. Le règlement sur l'IA tire un trait sur la notation sociale.
+    The AI Act draws a line under social scoring.
+    Key expression: tire un trait sur — puts an end to / draws a line
+    under
+
+28. Au sommet de Paris, tout le gratin de l'IA était au Grand Palais.
+    At the Paris summit, all the AI big shots were at the Grand Palais.
+    Key expression: tout le gratin — all the elite / all the big shots
+
+29. Avec Mistral, la France joue enfin dans la cour des grands.
+    With Mistral, France is finally playing in the big leagues.
+    Key expression: joue enfin dans la cour des grands — is playing in
+    the big leagues
+
+30. Si on encadre bien l'IA, le jeu en vaut la chandelle.
+    If we regulate AI properly, it's worth it.
+    Key expression: le jeu en vaut la chandelle — it's worth it / the
+    game is worth the candle
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · FR = French
+
+00:04  EN  Alan Turing racked his brains: can machines think?
+00:07  FR  Alan Turing se creusait la tête : les machines peuvent-elles
+           penser ?
+00:11  FR  Alan Turing se creusait la tête : les machines peuvent-elles
+           penser ?
+00:18  EN  Launched on November thirtieth, two thousand twenty-two,
+           ChatGPT was a smash hit.
+00:23  FR  Lancé le trente novembre deux mille vingt-deux, ChatGPT a
+           fait un tabac.
+00:27  FR  Lancé le trente novembre deux mille vingt-deux, ChatGPT a
+           fait un tabac.
+00:34  EN  Faced with ChatGPT, Google was feeling pretty nervous, hence
+           its code red.
+00:39  FR  Face à ChatGPT, Google n'en menait pas large, d'où son code
+           rouge.
+00:43  FR  Face à ChatGPT, Google n'en menait pas large, d'où son code
+           rouge.
+00:50  EN  Geoffrey Hinton, Nobel Prize in Physics? I was left
+           speechless.
+00:55  FR  Geoffrey Hinton, prix Nobel de physique ? J'en suis resté
+           bouche bée.
+01:01  FR  Geoffrey Hinton, prix Nobel de physique ? J'en suis resté
+           bouche bée.
+01:10  EN  In two thousand twenty-three, Sciences Po put a stop to
+           ChatGPT.
+01:14  FR  En deux mille vingt-trois, Sciences Po a mis le holà à
+           ChatGPT.
+01:18  FR  En deux mille vingt-trois, Sciences Po a mis le holà à
+           ChatGPT.
+01:24  EN  Sciences Po threatened to kick out anyone who cheated with
+           ChatGPT.
+01:28  FR  Sciences Po menaçait de mettre à la porte quiconque trichait
+           avec ChatGPT.
+01:33  FR  Sciences Po menaçait de mettre à la porte quiconque trichait
+           avec ChatGPT.
+01:40  EN  You have to admit that AI helps a lot of students revise.
+01:44  FR  Force est de constater que l'IA aide beaucoup d'élèves à
+           réviser.
+01:48  FR  Force est de constater que l'IA aide beaucoup d'élèves à
+           réviser.
+01:54  EN  For UNESCO, AI before age thirteen would be rushing things.
+01:58  FR  Pour l'UNESCO, l'IA avant treize ans, ce serait brûler les
+           étapes.
+02:02  FR  Pour l'UNESCO, l'IA avant treize ans, ce serait brûler les
+           étapes.
+02:09  EN  AI without trained teachers is putting the cart before the
+           horse.
+02:13  FR  L'IA sans profs formés, c'est mettre la charrue avant les
+           bœufs.
+02:16  FR  L'IA sans profs formés, c'est mettre la charrue avant les
+           bœufs.
+02:22  EN  MIA Seconde offers tailor-made exercises in maths and French.
+02:27  FR  MIA Seconde propose des exercices sur mesure en maths et en
+           français.
+02:31  FR  MIA Seconde propose des exercices sur mesure en maths et en
+           français.
+02:39  EN  Two hundred thousand high schoolers were to be the guinea
+           pigs for MIA Seconde.
+02:43  FR  Deux cent mille lycéens devaient essuyer les plâtres de MIA
+           Seconde.
+02:48  FR  Deux cent mille lycéens devaient essuyer les plâtres de MIA
+           Seconde.
+02:56  EN  With AI, some students risk no longer using their brains.
+03:00  FR  Avec l'IA, certains élèves risquent de ne plus faire
+           travailler leurs méninges.
+03:05  FR  Avec l'IA, certains élèves risquent de ne plus faire
+           travailler leurs méninges.
+03:12  EN  The IMF is sounding the alarm about AI and global employment.
+03:16  FR  Le FMI tire la sonnette d'alarme sur l'IA et l'emploi
+           mondial.
+03:21  FR  Le FMI tire la sonnette d'alarme sur l'IA et l'emploi
+           mondial.
+03:27  EN  According to the IMF, advanced economies are in the front row
+           for AI.
+03:32  FR  Selon le FMI, les économies avancées sont aux premières loges
+           de l'IA.
+03:37  FR  Selon le FMI, les économies avancées sont aux premières loges
+           de l'IA.
+03:45  EN  Georgieva talks about a slow-moving tsunami: she doesn't
+           mince her words.
+03:49  FR  Georgieva parle d'un tsunami au ralenti : elle ne mâche pas
+           ses mots.
+03:54  FR  Georgieva parle d'un tsunami au ralenti : elle ne mâche pas
+           ses mots.
+04:01  EN  Kristalina Georgieva warns that young people risk bearing the
+           brunt.
+04:05  FR  Kristalina Georgieva prévient : les jeunes risquent de payer
+           les pots cassés.
+04:10  FR  Kristalina Georgieva prévient : les jeunes risquent de payer
+           les pots cassés.
+04:18  EN  Hollywood screenwriters held firm through one hundred
+           forty-eight days of strike.
+04:22  FR  Les scénaristes d'Hollywood ont tenu bon pendant cent
+           quarante-huit jours de grève.
+04:27  FR  Les scénaristes d'Hollywood ont tenu bon pendant cent
+           quarante-huit jours de grève.
+04:34  EN  Hollywood screenwriters won their case against AI.
+04:37  FR  Les scénaristes d'Hollywood ont obtenu gain de cause face à
+           l'IA.
+04:41  FR  Les scénaristes d'Hollywood ont obtenu gain de cause face à
+           l'IA.
+04:48  EN  Aghion-Bouverot report: sitting idly by in the face of AI
+           would cost more.
+04:53  FR  Rapport Aghion-Bouverot : rester les bras croisés face à l'IA
+           coûterait plus cher.
+04:58  FR  Rapport Aghion-Bouverot : rester les bras croisés face à l'IA
+           coûterait plus cher.
+05:07  EN  Jason Allen beat the artists to the prize with an AI image.
+05:11  FR  Jason Allen a coiffé les artistes au poteau avec une image
+           d'IA.
+05:14  FR  Jason Allen a coiffé les artistes au poteau avec une image
+           d'IA.
+05:21  EN  The win of Théâtre D'opéra Spatial made artists furious.
+05:24  FR  Le sacre de « Théâtre D'opéra Spatial » a mis les artistes
+           hors d'eux.
+05:28  FR  Le sacre de « Théâtre D'opéra Spatial » a mis les artistes
+           hors d'eux.
+05:36  EN  Jason Allen had to try six hundred twenty-four times.
+05:39  FR  Jason Allen s'y est repris à six cent vingt-quatre fois.
+05:43  FR  Jason Allen s'y est repris à six cent vingt-quatre fois.
+05:48  EN  On copyright, Jason Allen came away empty-handed in the
+           United States.
+05:53  FR  Côté droit d'auteur, Jason Allen a fait chou blanc aux
+           États-Unis.
+05:57  FR  Côté droit d'auteur, Jason Allen a fait chou blanc aux
+           États-Unis.
+06:03  EN  In Théâtre D'opéra Spatial, AI took the lion's share.
+06:07  FR  Dans « Théâtre D'opéra Spatial », l'IA s'est taillé la part
+           du lion.
+06:11  FR  Dans « Théâtre D'opéra Spatial », l'IA s'est taillé la part
+           du lion.
+06:19  EN  That said, AI can also give artists a helping hand.
+06:22  FR  Cela dit, l'IA peut aussi donner un coup de pouce aux
+           artistes.
+06:26  FR  Cela dit, l'IA peut aussi donner un coup de pouce aux
+           artistes.
+06:33  EN  With the AI Act, the European Union is cracking down.
+06:37  FR  Avec le règlement sur l'IA, l'Union européenne serre la vis.
+06:41  FR  Avec le règlement sur l'IA, l'Union européenne serre la vis.
+06:48  EN  The AI Act draws a line under social scoring.
+06:51  FR  Le règlement sur l'IA tire un trait sur la notation sociale.
+06:54  FR  Le règlement sur l'IA tire un trait sur la notation sociale.
+07:00  EN  At the Paris summit, all the AI big shots were at the Grand
+           Palais.
+07:04  FR  Au sommet de Paris, tout le gratin de l'IA était au Grand
+           Palais.
+07:08  FR  Au sommet de Paris, tout le gratin de l'IA était au Grand
+           Palais.
+07:15  EN  With Mistral, France is finally playing in the big leagues.
+07:18  FR  Avec Mistral, la France joue enfin dans la cour des grands.
+07:22  FR  Avec Mistral, la France joue enfin dans la cour des grands.
+07:27  EN  If we regulate AI properly, it's worth it.
+07:30  FR  Si on encadre bien l'IA, le jeu en vaut la chandelle.
+07:34  FR  Si on encadre bien l'IA, le jeu en vaut la chandelle.
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app
