@@ -1344,6 +1344,23 @@
      }
     }
    }
+  },
+  "beginner-thai": {
+   "title": "Beginner Thai",
+   "language": "Thai",
+   "level": "A1",
+   "episodes": {
+    "ordering-street-food": {
+     "title": "Ordering Street Food",
+     "key": "2026-11-30-4",
+     "date": "2026-12-01",
+     "styles": {
+      "pimsleur": "https://youtu.be/LGbDghal324",
+      "glossika": "https://youtu.be/Eb9-Z2-uEEU",
+      "short": "https://youtube.com/shorts/VoPmfXgACho"
+     }
+    }
+   }
   }
  }
 }

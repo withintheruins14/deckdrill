@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-29 series · 110 episodes
+30 series · 111 episodes
 
 Cantonese
 ---------
@@ -112,6 +112,9 @@ Thanksgiving in Spanish (A2) · 1 episode
 
 Thai
 ----
+
+Beginner Thai (A1) · 1 episode
+  https://www.deckdrill.app/transcripts/beginner-thai
 
 Intermediate Thai (B1) · 4 episodes
   https://www.deckdrill.app/transcripts/intermediate-thai
