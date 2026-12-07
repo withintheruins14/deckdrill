@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-30 series · 111 episodes
+31 series · 112 episodes
 
 Cantonese
 ---------
@@ -76,6 +76,9 @@ Advanced Portuguese (B2–C1) · 1 episode
 
 Beginner Portuguese (A1) · 1 episode
   https://www.deckdrill.app/transcripts/beginner-portuguese
+
+Intermediate Portuguese (B1) · 1 episode
+  https://www.deckdrill.app/transcripts/intermediate-portuguese
 
 Spanish
 -------

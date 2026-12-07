@@ -1361,6 +1361,23 @@
      }
     }
    }
+  },
+  "intermediate-portuguese": {
+   "title": "Intermediate Portuguese",
+   "language": "Portuguese",
+   "level": "B1",
+   "episodes": {
+    "renting-an-apartment": {
+     "title": "Renting an Apartment",
+     "key": "2026-11-30-5",
+     "date": "2026-12-07",
+     "styles": {
+      "pimsleur": "https://youtu.be/53D0VYB3hzk",
+      "glossika": "https://youtu.be/jHMi_djxss0",
+      "short": "https://youtube.com/shorts/Z-hUP60ANWU"
+     }
+    }
+   }
   }
  }
 }
