@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-34 series · 122 episodes
+34 series · 123 episodes
 
 Cantonese
 ---------
@@ -32,7 +32,7 @@ French
 Advanced French (B2–C1) · 10 episodes
   https://www.deckdrill.app/transcripts/advanced-french
 
-Beginner French (A1) · 4 episodes
+Beginner French (A1) · 5 episodes
   https://www.deckdrill.app/transcripts/beginner-french
 
 Elementary French (A2) · 5 episodes
