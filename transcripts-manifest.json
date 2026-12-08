@@ -1430,6 +1430,23 @@
      }
     }
    }
+  },
+  "super-beginner-hungarian": {
+   "title": "Super Beginner Hungarian",
+   "language": "Hungarian",
+   "level": "Pre-A1",
+   "episodes": {
+    "greetings-and-goodbyes": {
+     "title": "Greetings and Goodbyes",
+     "key": "2026-12-07-4",
+     "date": "2026-12-08",
+     "styles": {
+      "pimsleur": "https://youtu.be/C8kkkBC0Olo",
+      "glossika": "https://youtu.be/UnR2EkztA8s",
+      "short": "https://youtube.com/shorts/DmItxJQ4iE4"
+     }
+    }
+   }
   }
  }
 }
