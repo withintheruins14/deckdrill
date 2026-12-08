@@ -1447,6 +1447,23 @@
      }
     }
    }
+  },
+  "advanced-vietnamese": {
+   "title": "Advanced Vietnamese",
+   "language": "Vietnamese",
+   "level": "B2–C1",
+   "episodes": {
+    "renting-an-apartment": {
+     "title": "Renting an Apartment",
+     "key": "2026-12-07-5",
+     "date": "2026-12-08",
+     "styles": {
+      "pimsleur": "https://youtu.be/hADBYI6tHfY",
+      "glossika": "https://youtu.be/mtkmlsbx6_4",
+      "short": "https://youtube.com/shorts/Y4WRhFD5O8A"
+     }
+    }
+   }
   }
  }
 }
