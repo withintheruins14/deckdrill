@@ -1464,6 +1464,23 @@
      }
     }
    }
+  },
+  "elementary-hungarian": {
+   "title": "Elementary Hungarian",
+   "language": "Hungarian",
+   "level": "A2",
+   "episodes": {
+    "riding-the-budapest-tram": {
+     "title": "Riding the Budapest Tram",
+     "key": "2026-11-29-4",
+     "date": "2026-12-08",
+     "styles": {
+      "pimsleur": "https://youtu.be/KMUtSU3Fsp8",
+      "glossika": "https://youtu.be/KHYgdDGOFx0",
+      "short": "https://youtube.com/shorts/mFicXUOdWqo"
+     }
+    }
+   }
   }
  }
 }
