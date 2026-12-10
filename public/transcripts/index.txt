@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-34 series · 124 episodes
+34 series · 125 episodes
 
 Cantonese
 ---------
@@ -47,7 +47,7 @@ Advanced Hungarian (B2–C1) · 1 episode
 Beginner Hungarian (A1) · 1 episode
   https://www.deckdrill.app/transcripts/beginner-hungarian
 
-Elementary Hungarian (A2) · 1 episode
+Elementary Hungarian (A2) · 2 episodes
   https://www.deckdrill.app/transcripts/elementary-hungarian
 
 Intermediate Hungarian (B1) · 1 episode
