@@ -1569,6 +1569,21 @@
      }
     }
    }
+  },
+  "intermediate-vietnamese": {
+   "title": "Intermediate Vietnamese",
+   "language": "Vietnamese",
+   "level": "B1",
+   "episodes": {
+    "riding-a-hanoi-grab-bike": {
+     "title": "Riding a Hanoi Grab Bike",
+     "key": "2026-12-11-4",
+     "date": "2026-12-11",
+     "styles": {
+      "short": "https://youtube.com/shorts/dMYiQw2sCyc"
+     }
+    }
+   }
   }
  }
 }
