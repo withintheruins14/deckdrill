@@ -1,0 +1,236 @@
+========================================================================
+Super Beginner Italian · Greetings and Introductions
+========================================================================
+
+Style:    Glossika-style shadowing drill, English → Italian
+Level:    Pre-A1 (everyday standard Italian)
+Video:    https://youtu.be/ndNivw-7euM
+Pimsleur: https://youtu.be/6duWOsysV0E
+Short:    https://youtube.com/shorts/yPmRZ7sX1AU
+Series:   https://www.deckdrill.app/transcripts/super-beginner-italian
+
+Learn 30 Italian greetings and introductions, from ciao and buongiorno
+to mi chiamo, piacere and a final arrivederci to Roma.
+
+The sentences (30)
+------------------
+
+ 1. Ciao!
+    Hi!
+    Key expression: Ciao — Hi / bye
+
+ 2. Ciao, Marco!
+    Hi, Marco!
+    Key expression: Ciao — Hi
+
+ 3. Ciao ciao!
+    Bye bye!
+    Key expression: Ciao — Bye
+
+ 4. Buongiorno!
+    Good morning!
+    Key expression: Buongiorno — Good morning
+
+ 5. Buongiorno, signora!
+    Good morning, madam!
+    Key expression: Buongiorno — Good morning
+
+ 6. Buongiorno, Marco!
+    Good morning, Marco!
+    Key expression: Buongiorno — Good morning
+
+ 7. Buonasera!
+    Good evening!
+    Key expression: Buonasera — Good evening
+
+ 8. Buonasera, signore!
+    Good evening, sir!
+    Key expression: Buonasera — Good evening
+
+ 9. Buonasera a tutti!
+    Good evening, everyone!
+    Key expression: Buonasera — Good evening
+
+10. Mi chiamo Marco.
+    My name is Marco.
+    Key expression: Mi chiamo — My name is
+
+11. Mi chiamo Giulia.
+    My name is Giulia.
+    Key expression: Mi chiamo — My name is
+
+12. Mi chiamo Luca.
+    My name is Luca.
+    Key expression: Mi chiamo — My name is
+
+13. Come ti chiami?
+    What's your name?
+    Key expression: Come ti chiami — What's your name?
+
+14. E tu, come ti chiami?
+    And you, what's your name?
+    Key expression: come ti chiami — What's your name?
+
+15. Come ti chiami, amico?
+    What's your name, friend?
+    Key expression: Come ti chiami — What's your name?
+
+16. Sono di Roma.
+    I'm from Rome.
+    Key expression: Sono di — I'm from
+
+17. Sono di Napoli.
+    I'm from Naples.
+    Key expression: Sono di — I'm from
+
+18. Sono di Londra.
+    I'm from London.
+    Key expression: Sono di — I'm from
+
+19. Piacere!
+    Nice to meet you!
+    Key expression: Piacere — Nice to meet you
+
+20. Piacere, Giulia!
+    Nice to meet you, Giulia!
+    Key expression: Piacere — Nice to meet you
+
+21. Piacere, signora!
+    Nice to meet you, madam!
+    Key expression: Piacere — Nice to meet you
+
+22. Grazie!
+    Thank you!
+    Key expression: Grazie — Thank you
+
+23. Grazie, Marco!
+    Thank you, Marco!
+    Key expression: Grazie — Thank you
+
+24. Grazie, signora!
+    Thank you, madam!
+    Key expression: Grazie — Thank you
+
+25. Prego!
+    You're welcome!
+    Key expression: Prego — You're welcome
+
+26. Prego, signore!
+    You're welcome, sir!
+    Key expression: Prego — You're welcome
+
+27. Prego, Marco!
+    You're welcome, Marco!
+    Key expression: Prego — You're welcome
+
+28. Arrivederci!
+    Goodbye!
+    Key expression: Arrivederci — Goodbye
+
+29. Arrivederci, signora!
+    Goodbye, madam!
+    Key expression: Arrivederci — Goodbye
+
+30. Arrivederci, Roma!
+    Goodbye, Rome!
+    Key expression: Arrivederci — Goodbye
+
+Full script, as spoken in the video
+-----------------------------------
+
+EN = English prompt · IT = Italian
+
+00:04  EN  Hi!
+00:04  IT  Ciao!
+00:06  IT  Ciao!
+00:08  EN  Hi, Marco!
+00:09  IT  Ciao, Marco!
+00:10  IT  Ciao, Marco!
+00:12  EN  Bye bye!
+00:13  IT  Ciao ciao!
+00:14  IT  Ciao ciao!
+00:16  EN  Good morning!
+00:17  IT  Buongiorno!
+00:19  IT  Buongiorno!
+00:21  EN  Good morning, madam!
+00:23  IT  Buongiorno, signora!
+00:24  IT  Buongiorno, signora!
+00:27  EN  Good morning, Marco!
+00:29  IT  Buongiorno, Marco!
+00:30  IT  Buongiorno, Marco!
+00:33  EN  Good evening!
+00:33  IT  Buonasera!
+00:35  IT  Buonasera!
+00:37  EN  Good evening, sir!
+00:38  IT  Buonasera, signore!
+00:41  IT  Buonasera, signore!
+00:45  EN  Good evening, everyone!
+00:47  IT  Buonasera a tutti!
+00:49  IT  Buonasera a tutti!
+00:52  EN  My name is Marco.
+00:53  IT  Mi chiamo Marco.
+00:55  IT  Mi chiamo Marco.
+00:57  EN  My name is Giulia.
+00:59  IT  Mi chiamo Giulia.
+01:00  IT  Mi chiamo Giulia.
+01:03  EN  My name is Luca.
+01:04  IT  Mi chiamo Luca.
+01:06  IT  Mi chiamo Luca.
+01:08  EN  What's your name?
+01:10  IT  Come ti chiami?
+01:11  IT  Come ti chiami?
+01:13  EN  And you, what's your name?
+01:15  IT  E tu, come ti chiami?
+01:17  IT  E tu, come ti chiami?
+01:19  EN  What's your name, friend?
+01:21  IT  Come ti chiami, amico?
+01:23  IT  Come ti chiami, amico?
+01:26  EN  I'm from Rome.
+01:27  IT  Sono di Roma.
+01:28  IT  Sono di Roma.
+01:31  EN  I'm from Naples.
+01:32  IT  Sono di Napoli.
+01:34  IT  Sono di Napoli.
+01:36  EN  I'm from London.
+01:37  IT  Sono di Londra.
+01:39  IT  Sono di Londra.
+01:41  EN  Nice to meet you!
+01:42  IT  Piacere!
+01:43  IT  Piacere!
+01:45  EN  Nice to meet you, Giulia!
+01:47  IT  Piacere, Giulia!
+01:49  IT  Piacere, Giulia!
+01:53  EN  Nice to meet you, madam!
+01:55  IT  Piacere, signora!
+01:57  IT  Piacere, signora!
+01:59  EN  Thank you!
+02:00  IT  Grazie!
+02:01  IT  Grazie!
+02:03  EN  Thank you, Marco!
+02:05  IT  Grazie, Marco!
+02:06  IT  Grazie, Marco!
+02:09  EN  Thank you, madam!
+02:10  IT  Grazie, signora!
+02:12  IT  Grazie, signora!
+02:16  EN  You're welcome!
+02:17  IT  Prego!
+02:18  IT  Prego!
+02:20  EN  You're welcome, sir!
+02:22  IT  Prego, signore!
+02:23  IT  Prego, signore!
+02:26  EN  You're welcome, Marco!
+02:27  IT  Prego, Marco!
+02:29  IT  Prego, Marco!
+02:31  EN  Goodbye!
+02:32  IT  Arrivederci!
+02:33  IT  Arrivederci!
+02:35  EN  Goodbye, madam!
+02:37  IT  Arrivederci, signora!
+02:39  IT  Arrivederci, signora!
+02:42  EN  Goodbye, Rome!
+02:43  IT  Arrivederci, Roma!
+02:45  IT  Arrivederci, Roma!
+
+========================================================================
+Made with deckdrill: your Anki deck as Pimsleur- and Glossika-style drills.
+https://www.deckdrill.app

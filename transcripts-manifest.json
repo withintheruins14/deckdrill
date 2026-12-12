@@ -1616,6 +1616,23 @@
      }
     }
    }
+  },
+  "super-beginner-italian": {
+   "title": "Super Beginner Italian",
+   "language": "Italian",
+   "level": "Pre-A1",
+   "episodes": {
+    "greetings-and-introductions": {
+     "title": "Greetings and Introductions",
+     "key": "2026-12-08-5",
+     "date": "2026-12-12",
+     "styles": {
+      "pimsleur": "https://youtu.be/6duWOsysV0E",
+      "glossika": "https://youtu.be/ndNivw-7euM",
+      "short": "https://youtube.com/shorts/yPmRZ7sX1AU"
+     }
+    }
+   }
   }
  }
 }
