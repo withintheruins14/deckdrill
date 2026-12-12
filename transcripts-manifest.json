@@ -1599,6 +1599,23 @@
      }
     }
    }
+  },
+  "advanced-welsh": {
+   "title": "Advanced Welsh",
+   "language": "Welsh",
+   "level": "B2–C1",
+   "episodes": {
+    "giving-a-work-presentation": {
+     "title": "Giving a Work Presentation",
+     "key": "2026-12-08-4",
+     "date": "2026-12-12",
+     "styles": {
+      "pimsleur": "https://youtu.be/2RTfVDm3JYU",
+      "glossika": "https://youtu.be/UgyqbOFUWts",
+      "short": "https://youtube.com/shorts/Xzt3T3JBzqY"
+     }
+    }
+   }
   }
  }
 }

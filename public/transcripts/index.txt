@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-36 series · 131 episodes
+37 series · 132 episodes
 
 Cantonese
 ---------
@@ -148,6 +148,9 @@ Super Beginner Vietnamese (Pre-A1) · 11 episodes
 
 Welsh
 -----
+
+Advanced Welsh (B2–C1) · 1 episode
+  https://www.deckdrill.app/transcripts/advanced-welsh
 
 Super Beginner Welsh (Pre-A1) · 4 episodes
   https://www.deckdrill.app/transcripts/super-beginner-welsh
