@@ -1584,6 +1584,21 @@
      }
     }
    }
+  },
+  "intermediate-cantonese": {
+   "title": "Intermediate Cantonese",
+   "language": "Cantonese",
+   "level": "B1",
+   "episodes": {
+    "riding-the-star-ferry": {
+     "title": "Riding the Star Ferry",
+     "key": "2026-12-12-5",
+     "date": "2026-12-12",
+     "styles": {
+      "short": "https://youtube.com/shorts/ieAoUgWdPxw"
+     }
+    }
+   }
   }
  }
 }
