@@ -1633,6 +1633,21 @@
      }
     }
    }
+  },
+  "intermediate-welsh": {
+   "title": "Intermediate Welsh",
+   "language": "Welsh",
+   "level": "B1",
+   "episodes": {
+    "riding-the-snowdon-railway": {
+     "title": "Riding the Snowdon Railway",
+     "key": "2026-12-12-4",
+     "date": "2026-12-13",
+     "styles": {
+      "short": "https://youtube.com/shorts/Jpp3I9cqhcM"
+     }
+    }
+   }
   }
  }
 }
