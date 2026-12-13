@@ -1678,6 +1678,23 @@
      }
     }
    }
+  },
+  "beginner-spanish": {
+   "title": "Beginner Spanish",
+   "language": "Spanish",
+   "level": "A1",
+   "episodes": {
+    "at-the-taco-stand": {
+     "title": "At the Taco Stand",
+     "key": "2026-12-10-5",
+     "date": "2026-12-13",
+     "styles": {
+      "pimsleur": "https://youtu.be/VzMdmffM_tk",
+      "glossika": "https://youtu.be/zNsfBTvKhc4",
+      "short": "https://youtube.com/shorts/MMb1LQSLP6c"
+     }
+    }
+   }
   }
  }
 }
