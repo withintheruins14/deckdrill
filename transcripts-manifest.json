@@ -1648,6 +1648,21 @@
      }
     }
    }
+  },
+  "intermediate-german": {
+   "title": "Intermediate German",
+   "language": "German",
+   "level": "B1",
+   "episodes": {
+    "riding-the-deutsche-bahn": {
+     "title": "Riding the Deutsche Bahn",
+     "key": "2026-12-13-4",
+     "date": "2026-12-13",
+     "styles": {
+      "short": "https://youtube.com/shorts/55X7atzJLAU"
+     }
+    }
+   }
   }
  }
 }
