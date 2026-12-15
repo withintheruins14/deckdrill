@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-42 series · 153 episodes
+43 series · 154 episodes
 
 Cantonese
 ---------
@@ -142,6 +142,9 @@ Thai
 
 Beginner Thai (A1) · 4 episodes
   https://www.deckdrill.app/transcripts/beginner-thai
+
+Elementary Thai (A2) · 1 episode
+  https://www.deckdrill.app/transcripts/elementary-thai
 
 Intermediate Thai (B1) · 4 episodes
   https://www.deckdrill.app/transcripts/intermediate-thai

@@ -1829,6 +1829,21 @@
      }
     }
    }
+  },
+  "elementary-thai": {
+   "title": "Elementary Thai",
+   "language": "Thai",
+   "level": "A2",
+   "episodes": {
+    "thai-aspect-markers": {
+     "title": "Thai Aspect Markers",
+     "key": "2026-12-15-5",
+     "date": "2026-12-15",
+     "styles": {
+      "short": "https://youtube.com/shorts/Ka09-mDPY7U"
+     }
+    }
+   }
   }
  }
 }
