@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-43 series · 154 episodes
+44 series · 155 episodes
 
 Cantonese
 ---------
@@ -67,6 +67,9 @@ Super Beginner Hungarian (Pre-A1) · 1 episode
 
 Irish
 -----
+
+Intermediate Irish (B1) · 1 episode
+  https://www.deckdrill.app/transcripts/intermediate-irish
 
 Super Beginner Irish (Pre-A1) · 4 episodes
   https://www.deckdrill.app/transcripts/super-beginner-irish

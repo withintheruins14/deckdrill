@@ -1844,6 +1844,21 @@
      }
     }
    }
+  },
+  "intermediate-irish": {
+   "title": "Intermediate Irish",
+   "language": "Irish",
+   "level": "B1",
+   "episodes": {
+    "conditional-mood-with-da": {
+     "title": "Conditional Mood With Dá",
+     "key": "2026-12-14-4",
+     "date": "2026-12-15",
+     "styles": {
+      "short": "https://youtube.com/shorts/huhQxpL07XM"
+     }
+    }
+   }
   }
  }
 }
