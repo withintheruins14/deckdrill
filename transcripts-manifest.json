@@ -1867,6 +1867,21 @@
      }
     }
    }
+  },
+  "beginner-german": {
+   "title": "Beginner German",
+   "language": "German",
+   "level": "A1",
+   "episodes": {
+    "where-is-wo-ist": {
+     "title": "Where Is …? (Wo ist …?)",
+     "key": "2026-12-16-5",
+     "date": "2026-12-17",
+     "styles": {
+      "short": "https://youtube.com/shorts/ScVbzR5QBws"
+     }
+    }
+   }
   }
  }
 }
