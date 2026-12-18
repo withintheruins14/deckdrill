@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-45 series · 162 episodes
+45 series · 163 episodes
 
 Cantonese
 ---------
@@ -44,7 +44,7 @@ Elementary French (A2) · 5 episodes
 German
 ------
 
-Beginner German (A1) · 1 episode
+Beginner German (A1) · 2 episodes
   https://www.deckdrill.app/transcripts/beginner-german
 
 Intermediate German (B1) · 1 episode
