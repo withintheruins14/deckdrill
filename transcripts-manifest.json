@@ -2002,6 +2002,21 @@
      }
     }
    }
+  },
+  "elementary-german": {
+   "title": "Elementary German",
+   "language": "German",
+   "level": "A2",
+   "episodes": {
+    "perfekt-with-haben-vs-sein": {
+     "title": "Perfekt with Haben vs Sein",
+     "key": "2026-12-18-5",
+     "date": "2026-12-21",
+     "styles": {
+      "short": "https://youtube.com/shorts/J6uM18hrGD4"
+     }
+    }
+   }
   }
  }
 }
