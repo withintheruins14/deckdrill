@@ -32,5 +32,8 @@ Vietnamese Sentence-Final Particles  (2026-12-14)
 Đã Đang Sẽ Tense Markers  (2026-12-21)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/a-ang-se-tense-markers-short.txt
 
+Vietnamese Classifiers  (2026-12-21)
+  Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/vietnamese-classifiers-short.txt
+
 ========================================================================
 https://www.deckdrill.app
