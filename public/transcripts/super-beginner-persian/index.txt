@@ -90,5 +90,8 @@ I Can / Can't (Mitunam)  (2026-12-23)
 I Have To (Bāyad)  (2026-12-23)
   Short     https://www.deckdrill.app/transcripts/super-beginner-persian/i-have-to-bayad-short.txt
 
+Persian Plurals (-hā / -ā)  (2026-12-23)
+  Short     https://www.deckdrill.app/transcripts/super-beginner-persian/persian-plurals-ha-a-short.txt
+
 ========================================================================
 https://www.deckdrill.app

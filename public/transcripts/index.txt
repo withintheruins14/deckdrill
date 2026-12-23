@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-46 series · 183 episodes
+46 series · 184 episodes
 
 Cantonese
 ---------
@@ -95,7 +95,7 @@ Super Beginner Māori (Pre-A1) · 1 episode
 Persian
 -------
 
-Super Beginner Persian (Pre-A1) · 27 episodes
+Super Beginner Persian (Pre-A1) · 28 episodes
   https://www.deckdrill.app/transcripts/super-beginner-persian
 
 Portuguese
