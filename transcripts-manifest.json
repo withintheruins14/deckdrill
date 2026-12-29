@@ -2231,6 +2231,21 @@
      }
     }
    }
+  },
+  "elementary-persian": {
+   "title": "Elementary Persian",
+   "language": "Persian",
+   "level": "A2",
+   "episodes": {
+    "persian-simple-past-tense": {
+     "title": "Persian Simple Past Tense",
+     "key": "2026-12-22-5",
+     "date": "2026-12-29",
+     "styles": {
+      "short": "https://youtube.com/shorts/ufVzGjQLyYE"
+     }
+    }
+   }
   }
  }
 }
