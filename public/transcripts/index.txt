@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-47 series · 190 episodes
+47 series · 191 episodes
 
 Cantonese
 ---------
@@ -170,7 +170,7 @@ Advanced Vietnamese (B2–C1) · 1 episode
 Elementary Vietnamese (A2) · 1 episode
   https://www.deckdrill.app/transcripts/elementary-vietnamese
 
-Intermediate Vietnamese (B1) · 17 episodes
+Intermediate Vietnamese (B1) · 18 episodes
   https://www.deckdrill.app/transcripts/intermediate-vietnamese
 
 Super Beginner Vietnamese (Pre-A1) · 11 episodes

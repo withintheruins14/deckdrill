@@ -53,6 +53,9 @@ Chỉ Thôi and Mới (Only)  (2026-12-29)
 Commands Hãy, Đừng, Đi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/commands-hay-ung-i-short.txt
 
+Khi, Trước Khi, Sau Khi  (2026-12-29)
+  Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/khi-truoc-khi-sau-khi-short.txt
+
 Vẫn, Còn, Nữa, Không Nữa  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/van-con-nua-khong-nua-short.txt
 
