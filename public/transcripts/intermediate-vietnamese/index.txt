@@ -53,6 +53,9 @@ Chỉ Thôi and Mới (Only)  (2026-12-29)
 Commands Hãy, Đừng, Đi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/commands-hay-ung-i-short.txt
 
+Duration: Được Bao Lâu Rồi  (2026-12-29)
+  Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/duration-uoc-bao-lau-roi-short.txt
+
 Khi, Trước Khi, Sau Khi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/khi-truoc-khi-sau-khi-short.txt
 
