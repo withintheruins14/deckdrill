@@ -59,6 +59,9 @@ Duration: Được Bao Lâu Rồi  (2026-12-29)
 Khi, Trước Khi, Sau Khi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/khi-truoc-khi-sau-khi-short.txt
 
+Modals Phải, Nên, Có Thể  (2026-12-29)
+  Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/modals-phai-nen-co-the-short.txt
+
 Vẫn, Còn, Nữa, Không Nữa  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/van-con-nua-khong-nua-short.txt
 
