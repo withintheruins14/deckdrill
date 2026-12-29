@@ -2176,6 +2176,21 @@
      }
     }
    }
+  },
+  "beginner-welsh": {
+   "title": "Beginner Welsh",
+   "language": "Welsh",
+   "level": "A1",
+   "episodes": {
+    "mae-gen-i-i-have": {
+     "title": "Mae Gen I: I Have",
+     "key": "2026-12-28-5",
+     "date": "2026-12-29",
+     "styles": {
+      "short": "https://youtube.com/shorts/qe8gsGfFd2A"
+     }
+    }
+   }
   }
  }
 }
