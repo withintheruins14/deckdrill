@@ -56,6 +56,9 @@ Commands Hãy, Đừng, Đi  (2026-12-29)
 Duration: Được Bao Lâu Rồi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/duration-uoc-bao-lau-roi-short.txt
 
+Intensifiers Rất, Lắm, Quá  (2026-12-29)
+  Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/intensifiers-rat-lam-qua-short.txt
+
 Khi, Trước Khi, Sau Khi  (2026-12-29)
   Short     https://www.deckdrill.app/transcripts/intermediate-vietnamese/khi-truoc-khi-sau-khi-short.txt
 
