@@ -2270,6 +2270,21 @@
      }
     }
    }
+  },
+  "elementary-portuguese": {
+   "title": "Elementary Portuguese",
+   "language": "Portuguese",
+   "level": "A2",
+   "episodes": {
+    "preterito-perfeito-past-tense": {
+     "title": "Pretérito Perfeito Past Tense",
+     "key": "2026-12-30-5",
+     "date": "2026-12-30",
+     "styles": {
+      "short": "https://youtube.com/shorts/xI8kF7ntnEE"
+     }
+    }
+   }
   }
  }
 }
