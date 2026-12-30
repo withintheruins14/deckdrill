@@ -14,5 +14,8 @@ Persian Object Marker Ro  (2026-12-30)
 Persian Present Tense Mi-  (2026-12-30)
   Short     https://www.deckdrill.app/transcripts/elementary-persian/persian-present-tense-mi-short.txt
 
+Persian Pronoun Suffixes  (2026-12-30)
+  Short     https://www.deckdrill.app/transcripts/elementary-persian/persian-pronoun-suffixes-short.txt
+
 ========================================================================
 https://www.deckdrill.app
