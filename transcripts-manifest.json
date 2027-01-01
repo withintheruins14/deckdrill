@@ -2357,6 +2357,21 @@
      }
     }
    }
+  },
+  "intermediate-persian": {
+   "title": "Intermediate Persian",
+   "language": "Persian",
+   "level": "B1",
+   "episodes": {
+    "persian-subjunctive-be": {
+     "title": "Persian Subjunctive Be-",
+     "key": "2027-01-01-5",
+     "date": "2027-01-01",
+     "styles": {
+      "short": "https://youtube.com/shorts/sEWtkv3Quds"
+     }
+    }
+   }
   }
  }
 }

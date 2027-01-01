@@ -6,7 +6,7 @@ Plain-text transcripts of every drill video on the deckdrill YouTube
 channel: each sentence with its English meaning and key expression, then
 the full script as spoken.
 
-50 series · 212 episodes
+51 series · 213 episodes
 
 Cantonese
 ---------
@@ -97,6 +97,9 @@ Persian
 
 Elementary Persian (A2) · 4 episodes
   https://www.deckdrill.app/transcripts/elementary-persian
+
+Intermediate Persian (B1) · 1 episode
+  https://www.deckdrill.app/transcripts/intermediate-persian
 
 Super Beginner Persian (Pre-A1) · 28 episodes
   https://www.deckdrill.app/transcripts/super-beginner-persian
